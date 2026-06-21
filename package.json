@@ -1,0 +1,33 @@
+{
+  "name": "sec-edgar-search-firefox",
+  "version": "1.0.0",
+  "description": "Firefox MV3 extension: search SEC EDGAR full-text filings from the address bar or a popup.",
+  "type": "module",
+  "license": "MIT",
+  "author": "smolkai <smolkai@users.noreply.github.com>",
+  "scripts": {
+    "build:popup": "vite build",
+    "build:bg": "node scripts/build-background.mjs",
+    "build": "npm run build:bg && npm run build:popup && node scripts/finalize.mjs",
+    "test": "vitest run --config vitest.config.ts",
+    "test:watch": "vitest --config vitest.config.ts",
+    "typecheck": "tsc --noEmit",
+    "zip": "node scripts/zip.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.1.0",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "esbuild": "^0.24.0",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}

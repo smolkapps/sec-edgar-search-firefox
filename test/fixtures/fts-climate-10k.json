@@ -1,0 +1,142 @@
+{
+  "took": 782,
+  "timed_out": false,
+  "hits": {
+    "total": {
+      "value": 2525,
+      "relation": "eq"
+    },
+    "max_score": 9.3264675,
+    "hits": [
+      {
+        "_index": "edgar_file",
+        "_id": "0000717423-24-000008:mur-20231231.htm",
+        "_score": 9.3264675,
+        "_source": {
+          "ciks": [
+            "0000717423"
+          ],
+          "period_ending": "2023-12-31",
+          "file_num": [
+            "001-08590"
+          ],
+          "display_names": [
+            "MURPHY OIL CORP  (MUR)  (CIK 0000717423)"
+          ],
+          "xsl": null,
+          "sequence": 1,
+          "root_forms": [
+            "10-K"
+          ],
+          "file_date": "2024-02-23",
+          "biz_states": [
+            "TX"
+          ],
+          "sics": [
+            "1311"
+          ],
+          "form": "10-K",
+          "adsh": "0000717423-24-000008",
+          "film_num": [
+            "24667171"
+          ],
+          "biz_locations": [
+            "Houston, TX"
+          ],
+          "file_type": "10-K",
+          "file_description": "10-K",
+          "inc_states": [
+            "DE"
+          ],
+          "items": []
+        }
+      },
+      {
+        "_index": "edgar_file",
+        "_id": "0001856485-24-000008:syl-20231231.htm",
+        "_score": 9.321892,
+        "_source": {
+          "ciks": [
+            "0001856485"
+          ],
+          "period_ending": "2023-12-31",
+          "file_num": [
+            "001-40718"
+          ],
+          "display_names": [
+            "Sylvamo Corp  (SLVM)  (CIK 0001856485)"
+          ],
+          "xsl": null,
+          "sequence": 1,
+          "root_forms": [
+            "10-K"
+          ],
+          "file_date": "2024-02-21",
+          "biz_states": [
+            "TN"
+          ],
+          "sics": [
+            "2621"
+          ],
+          "form": "10-K",
+          "adsh": "0001856485-24-000008",
+          "film_num": [
+            "24657904"
+          ],
+          "biz_locations": [
+            "Memphis, TN"
+          ],
+          "file_type": "10-K",
+          "file_description": "10-K",
+          "inc_states": [
+            "DE"
+          ],
+          "items": []
+        }
+      },
+      {
+        "_index": "edgar_file",
+        "_id": "0000821189-24-000011:eog-20231231.htm",
+        "_score": 9.206488,
+        "_source": {
+          "ciks": [
+            "0000821189"
+          ],
+          "period_ending": "2023-12-31",
+          "file_num": [
+            "001-09743"
+          ],
+          "display_names": [
+            "EOG RESOURCES INC  (EOG)  (CIK 0000821189)"
+          ],
+          "xsl": null,
+          "sequence": 1,
+          "root_forms": [
+            "10-K"
+          ],
+          "file_date": "2024-02-22",
+          "biz_states": [
+            "TX"
+          ],
+          "sics": [
+            "1311"
+          ],
+          "form": "10-K",
+          "adsh": "0000821189-24-000011",
+          "film_num": [
+            "24665597"
+          ],
+          "biz_locations": [
+            "Houston, TX"
+          ],
+          "file_type": "10-K",
+          "file_description": "10-K",
+          "inc_states": [
+            "DE"
+          ],
+          "items": []
+        }
+      }
+    ]
+  }
+}
