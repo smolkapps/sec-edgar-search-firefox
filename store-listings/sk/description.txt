@@ -1,0 +1,15 @@
+Prehľadávajte fulltextovú databázu výkazov a podaní EDGAR americkej Komisie pre cenné papiere a burzy (SEC) priamo z panela s adresou alebo z okna rozšírenia. Využíva verejné koncové body SEC bez účtu a bez kľúča API.
+
+Hlavné funkcie
+• Vyhľadávanie z panela s adresou: napíšte „edgar“, medzeru a dopyt na otvorenie výsledkov v EDGAR alebo rýchle zúženie podľa formulára.
+• Okno vyhľadávania s filtrami: zadajte kľúčové slová alebo presné frázy, vyberte formuláre SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) a zvoľte rozsah dátumov.
+• Operátory dopytov v paneli s adresou:
+  - form:10-K / forms:10-K,8-K — obmedzenie na jeden alebo viac kódov formulárov SEC
+  - cik:0000320193 — filtrovanie podľa identifikátora CIK emitenta
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — ohraničenie dátumu podania vo formáte YYYY-MM-DD
+  - "revenue recognition" — vyhľadanie presnej frázy v texte dokumentu
+• Súlad s pravidlami SEC Fair Access: voliteľný kontaktný e-mail pre hlavičku User-Agent uložený iba lokálne v prehliadači.
+
+Jazyk dokumentov: podania v systéme SEC EDGAR sú indexované v pôvodnom jazyku (prevažne v angličtine). Pri fulltextovom hľadaní používajte anglické finančné výrazy.
+
+Súkromie a upozornenie: Pripája sa výlučne k doménam sec.gov a efts.sec.gov bez telemetrie. Nezávislé rozšírenie bez prepojenia s U.S. SEC.

@@ -1,0 +1,1 @@
+Przeszukuj pełnotekstowo raporty SEC EDGAR z paska adresu (wpisz „edgar”) lub okna podręcznego przez publiczne API SEC.

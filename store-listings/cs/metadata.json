@@ -1,0 +1,16 @@
+{
+  "locale": "cs",
+  "bcp47": "cs",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "Hledání SEC EDGAR",
+  "summary": "Fulltextové vyhledávání v podáních US SEC EDGAR z adresního řádku (napište „edgar“) nebo vyskakovacího okna bez API klíče.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

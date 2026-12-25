@@ -1,0 +1,16 @@
+{
+  "locale": "gu",
+  "bcp47": "gu",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR શોધ",
+  "summary": "એડ્રેસ બાર (\"edgar\" લખો) અથવા પોપઅપમાંથી યુએસ SEC EDGAR ફાઇલિંગમાં પૂર્ણ-લખાણ શોધ કરો.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

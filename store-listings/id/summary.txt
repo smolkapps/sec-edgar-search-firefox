@@ -1,0 +1,1 @@
+Cari teks lengkap dokumen pelaporan U.S. SEC EDGAR dari bilah alamat (ketik "edgar") atau popup tanpa kunci API.

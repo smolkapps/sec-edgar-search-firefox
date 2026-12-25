@@ -1,0 +1,16 @@
+{
+  "locale": "my",
+  "bcp47": "my",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR ရှာဖွေရေး",
+  "summary": "လိပ်စာဘား (\"edgar\") သို့မဟုတ် ပေါ့ပ်အပ်မှ အမေရိကန် SEC EDGAR တင်သွင်းချက်များကို စာသားအပြည့် ရှာဖွေပါ။",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

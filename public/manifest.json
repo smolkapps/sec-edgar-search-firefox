@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "SEC EDGAR Search",
+  "default_locale": "en",
+  "name": "__MSG_appName__",
   "version": "1.0.0",
-  "description": "Search SEC EDGAR full-text filings and company filings from the address bar (type \"edgar\") or a popup. Uses SEC's public EDGAR search endpoints.",
+  "description": "__MSG_appDesc__",
   "homepage_url": "https://github.com/smolkapps/sec-edgar-search-firefox",
   "icons": {
     "48": "icons/icon-48.png",
@@ -19,7 +20,7 @@
     "keyword": "edgar"
   },
   "action": {
-    "default_title": "SEC EDGAR Search",
+    "default_title": "__MSG_actionTitle__",
     "default_popup": "popup/index.html",
     "default_icon": {
       "48": "icons/icon-48.png",

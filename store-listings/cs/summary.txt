@@ -1,0 +1,1 @@
+Fulltextové vyhledávání v podáních US SEC EDGAR z adresního řádku (napište „edgar“) nebo vyskakovacího okna bez API klíče.

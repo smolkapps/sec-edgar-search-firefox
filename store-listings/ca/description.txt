@@ -1,0 +1,15 @@
+Consulta la base de dades a text complet EDGAR de la Comissió de Borsa i Valors dels EUA (SEC) directament des de la barra d’adreces o la finestra emergent. Funciona amb els punts d’accés públics de la SEC sense compte ni clau d’API.
+
+Funcions principals
+• Cerca a la barra d’adreces: escriu «edgar», un espai i la teva consulta per obrir els resultats a EDGAR o filtrar per formulari.
+• Finestra emergent de cerca: introdueix paraules clau o frases exactes, selecciona formularis habituals (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) i defineix l’interval de dates.
+• Operadors de consulta a la barra d’adreces:
+  - form:10-K / forms:10-K,8-K — restringir a un o més tipus de formulari de la SEC
+  - cik:0000320193 — filtrar per l’identificador CIK de l’emissor
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — acotar les dates de presentació en format YYYY-MM-DD
+  - "revenue recognition" — cercar una frase exacta dins dels informes
+• Compliment d’accés equitatiu de la SEC: correu de contacte opcional per a la capçalera User-Agent, desat només al navegador.
+
+Idioma dels documents: els informes de SEC EDGAR s’indexen en la llengua original de presentació (principalment anglès). Fes servir termes financers en anglès per a les cerques.
+
+Privadesa i avís legal: Només es connecta a sec.gov i efts.sec.gov sense analítiques ni rastreig. Eina independent no afiliada a la SEC dels EUA.

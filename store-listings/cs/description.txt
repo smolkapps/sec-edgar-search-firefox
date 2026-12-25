@@ -1,0 +1,15 @@
+Prohledávejte fulltextovou databázi výkazů a podání EDGAR americké Komise pro cenné papíry a burzy (SEC) přímo z adresního řádku nebo z okna rozšíření. Využívá veřejné koncové body SEC bez účtu a bez API klíče.
+
+Hlavní funkce
+• Hledání z adresního řádku: napište „edgar“, mezeru a dotaz pro otevření výsledků v EDGAR nebo rychlé filtrování podle formuláře.
+• Vyskakovací okno s filtry: zadejte klíčová slova či přesné fráze, vyberte formuláře SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) a nastavte časové období.
+• Operátory dotazů v adresním řádku:
+  - form:10-K / forms:10-K,8-K — omezení na jeden nebo více kódů formulářů SEC
+  - cik:0000320193 — filtrování podle identifikátoru CIK emitenta
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — omezení data podání ve formátu YYYY-MM-DD
+  - "revenue recognition" — vyhledání přesné fráze v textu výkazu
+• Podpora pravidel SEC Fair Access: volitelný kontaktní e-mail pro hlavičku User-Agent uložený výhradně lokálně v prohlížeči.
+
+Jazyk dokumentů: výkazy v databázi SEC EDGAR jsou indexovány v původním znění (převážně v angličtině). Pro fulltextové dotazy používejte anglické finanční termíny.
+
+Soukromí a upozornění: Komunikuje výhradně s doménami sec.gov a efts.sec.gov bez telemetrie. Nezávislé rozšíření bez vazby na U.S. SEC.

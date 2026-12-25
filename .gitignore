@@ -9,3 +9,5 @@ coverage/
 .vscode/
 *.xpi
 test/fixtures-tmp-*.json
+__pycache__/
+*.pyc

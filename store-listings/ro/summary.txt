@@ -1,0 +1,1 @@
+Căutați integral în raportările U.S. SEC EDGAR din bara de adrese (tastați „edgar”) sau din fereastra pop-up fără cheie API.

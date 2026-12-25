@@ -1,0 +1,182 @@
+{
+  "appName": {
+    "message": "SEC EDGAR অনুসন্ধান",
+    "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
+  },
+  "appDesc": {
+    "message": "অ্যাড্রেস বার (\"edgar\" লিখুন) বা পপআপ থেকে মার্কিন SEC EDGAR ফাইলিংয়ে পূর্ণ-পাঠ্য অনুসন্ধান করুন।",
+    "description": "Extension short description in manifest.json and store summary (max 132 characters)."
+  },
+  "actionTitle": {
+    "message": "SEC EDGAR অনুসন্ধান",
+    "description": "Tooltip shown when hovering over the browser toolbar button."
+  },
+  "fullSiteLink": {
+    "message": "সম্পূর্ণ সাইট",
+    "description": "Compact header link opening the official SEC EDGAR full-text search web page."
+  },
+  "queryPlaceholder": {
+    "message": "যেমন \"climate change\" বা revenue recognition",
+    "description": "Placeholder text inside the main full-text search input box in the popup."
+  },
+  "queryAriaLabel": {
+    "message": "SEC EDGAR ফাইলিং অনুসন্ধান করুন",
+    "description": "Accessible aria-label for the main search query input."
+  },
+  "formTypesGroupLabel": {
+    "message": "ফর্মের ধরন",
+    "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
+  },
+  "dateAfterLabel": {
+    "message": "শুরুর তারিখ",
+    "description": "Label for the filing start-date filter input (inclusive lower date bound)."
+  },
+  "dateBeforeLabel": {
+    "message": "শেষ তারিখ",
+    "description": "Label for the filing end-date filter input (inclusive upper date bound)."
+  },
+  "searchButton": {
+    "message": "অনুসন্ধান",
+    "description": "Primary submit button label in the popup search form."
+  },
+  "searchingButton": {
+    "message": "খোঁজা হচ্ছে…",
+    "description": "Submit button label shown while an EDGAR search request is in flight."
+  },
+  "openOnEdgar": {
+    "message": "EDGAR-এ খুলুন ↗",
+    "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
+  },
+  "contactEmailSummary": {
+    "message": "যোগাযোগের ইমেইল (SEC কর্তৃক প্রস্তাবিত)",
+    "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
+  },
+  "contactEmailPlaceholder": {
+    "message": "you@example.com",
+    "description": "Placeholder example address for the optional SEC User-Agent contact email field."
+  },
+  "contactEmailHint": {
+    "message": "SEC স্বয়ংক্রিয় টুলগুলোকে পরিচয় দিতে অনুরোধ করে। আপনার ইমেইল User-Agent হেডারে পাঠানো হয় এবং শুধু এই ব্রাউজারেই সংরক্ষিত থাকে।",
+    "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
+  },
+  "resultsMatchedOne": {
+    "message": "$COUNT$টি ফাইলিং পাওয়া গেছে",
+    "description": "Result count summary when exactly 1 SEC filing matches the query.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "resultsMatchedOther": {
+    "message": "$COUNT$টি ফাইলিং পাওয়া গেছে",
+    "description": "Result count summary when 0 or 2+ SEC filings match the query.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2,525"
+      }
+    }
+  },
+  "resultsShowingFirst": {
+    "message": "(প্রথম $LIMIT$টি দেখানো হচ্ছে)",
+    "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "filingIndexLink": {
+    "message": "ফাইলিং সূচি",
+    "description": "Link on each search result card opening the SEC Archives index page for that filing."
+  },
+  "footerDisclaimer": {
+    "message": "তথ্যসূত্র: U.S. SEC EDGAR (পাবলিক)। SEC-এর সাথে যুক্ত নয়।",
+    "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
+  },
+  "searchFailedHttp": {
+    "message": "EDGAR অনুসন্ধান ব্যর্থ: HTTP $STATUS$",
+    "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
+    "placeholders": {
+      "status": {
+        "content": "$1",
+        "example": "429"
+      }
+    }
+  },
+  "omniboxIdleHint": {
+    "message": "SEC EDGAR পূর্ণ-পাঠ্য অনুসন্ধান — শব্দগুচ্ছ লিখুন, যেমন “revenue recognition” form:10-K",
+    "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
+  },
+  "omniboxDefaultSuggestion": {
+    "message": "SEC EDGAR-এ খুঁজুন — $SUMMARY$",
+    "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
+    "placeholders": {
+      "summary": {
+        "content": "$1",
+        "example": "“buyback” • forms: 10-K"
+      }
+    }
+  },
+  "omniboxAllFilings": {
+    "message": "(সব ফাইলিং)",
+    "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
+  },
+  "omniboxFormsFilter": {
+    "message": "ফর্ম: $FORMS$",
+    "description": "Omnibox summary segment listing active SEC form filters.",
+    "placeholders": {
+      "forms": {
+        "content": "$1",
+        "example": "10-K, 8-K"
+      }
+    }
+  },
+  "omniboxCikFilter": {
+    "message": "CIK: $CIKS$",
+    "description": "Omnibox summary segment listing active SEC Central Index Key (CIK) filters.",
+    "placeholders": {
+      "ciks": {
+        "content": "$1",
+        "example": "0000320193"
+      }
+    }
+  },
+  "omniboxAfterDate": {
+    "message": "$DATE$-এর পরে",
+    "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "2024-01-01"
+      }
+    }
+  },
+  "omniboxBeforeDate": {
+    "message": "$DATE$-এর আগে",
+    "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "2024-12-31"
+      }
+    }
+  },
+  "omniboxNarrowToForm": {
+    "message": "$FORM$-এ সীমাবদ্ধ করুন — $QUERY$",
+    "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
+    "placeholders": {
+      "form": {
+        "content": "$1",
+        "example": "10-K"
+      },
+      "query": {
+        "content": "$2",
+        "example": "revenue recognition"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+Otsi USA väärtpaberi- ja börsikomisjoni (SEC) EDGARi täistekstiandmebaasist otse brauseri aadressiribalt või tööriistariba hüpikaknast. Kasutab SEC-i avalikke liideseid ilma konto ja API-võtmeta.
+
+Põhifunktsioonid
+• Aadressiriba otsing: kirjuta "edgar", tühik ja päring, et avada EDGARi tulemused või piirata otsingut vormi järgi.
+• Hüpikakna otsing: märksõnad ja täpsed fraasid, levinud SEC-i vormide kiirfiltrid (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) ning kuupäevavahemik.
+• Päringuoperaatorid aadressiribal:
+  - form:10-K / forms:10-K,8-K — piira ühe või mitme SEC-i vormikoodiga
+  - cik:0000320193 — filtreeri ettevõtte CIK-tunnuse alusel
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — piira esitamiskuupäevi vormingus YYYY-MM-DD
+  - "revenue recognition" — otsi dokumendi tekstist täpset fraasi
+• SEC Fair Accessi tugi: valikuline kontakte-post User-Agent päises, mis salvestatakse üksnes kohalikus brauseris.
+
+Märkus keele kohta: SEC EDGARi dokumendid on indekseeritud esitamise algkeeles (peamiselt inglise keeles). Kasuta otsingus ingliskeelseid finantstermineid.
+
+Privaatsus ja teave: Ühendub ainult aadressidega sec.gov ja efts.sec.gov ilma telemeetriata. Sõltumatu laiendus, ei ole seotud USA SEC-iga.

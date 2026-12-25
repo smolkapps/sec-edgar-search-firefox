@@ -1,0 +1,15 @@
+Interroga l’archivio a testo intero EDGAR della Securities and Exchange Commission (SEC) statunitense direttamente dalla barra degli indirizzi o dal popup. Basato sugli endpoint pubblici della SEC, senza account né chiave API.
+
+Funzionalità principali
+• Ricerca dalla barra degli indirizzi: digita "edgar" seguito da uno spazio e dalla query per aprire i risultati su EDGAR o restringere per modulo.
+• Popup di ricerca: inserisci parole chiave o frasi tra virgolette, seleziona i moduli societari (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) e imposta un intervallo di date.
+• Operatori rapidi nella barra degli indirizzi:
+  - form:10-K / forms:10-K,8-K — limita a uno o più codici di modulo SEC
+  - cik:0000320193 — filtra per codice CIK dell’emittente
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — delimita le date di deposito in formato YYYY-MM-DD
+  - "revenue recognition" — cerca una corrispondenza esatta nel testo del documento
+• Rispetto delle linee guida SEC Fair Access: possibilità di indicare un’email di contatto nell’header User-Agent, memorizzata solo localmente.
+
+Lingua dei documenti: i depositi SEC EDGAR sono indicizzati nella lingua originale di invio (prevalentemente inglese). Usa termini finanziari in inglese per la ricerca nel testo.
+
+Privacy e note legali: Connessioni dirette solo verso sec.gov ed efts.sec.gov, senza tracciamento. Strumento indipendente non affiliato alla U.S. SEC.

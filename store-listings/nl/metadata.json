@@ -1,0 +1,16 @@
+{
+  "locale": "nl",
+  "bcp47": "nl",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR Zoeken",
+  "summary": "Doorzoek Amerikaanse SEC EDGAR-deponeringen in volledige tekst via de adresbalk (typ \"edgar\") of de pop-up zonder API-sleutel.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

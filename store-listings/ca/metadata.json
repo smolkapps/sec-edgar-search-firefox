@@ -1,0 +1,16 @@
+{
+  "locale": "ca",
+  "bcp47": "ca",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "Cerca SEC EDGAR",
+  "summary": "Cerca a text complet els registres de la SEC a EDGAR des de la barra d’adreces (escriu «edgar») o la finestra emergent.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

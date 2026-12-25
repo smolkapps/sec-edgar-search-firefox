@@ -1,0 +1,15 @@
+Interrogez la base de dépôts réglementaires en texte intégral EDGAR de la Securities and Exchange Commission (SEC) américaine directement depuis la barre d’adresse ou la fenêtre de l’extension. Fonctionne sur les points d’accès publics de la SEC, sans compte ni clé API.
+
+Fonctionnalités principales
+• Recherche depuis la barre d’adresse : tapez « edgar » suivi d’un espace et de votre requête pour ouvrir les résultats EDGAR ou filtrer par formulaire.
+• Fenêtre de recherche rapide : saisissez des mots-clés ou expressions exactes, cochez les formulaires courants (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) et filtrez par plage de dates.
+• Opérateurs de requête dans la barre d’adresse :
+  - form:10-K / forms:10-K,8-K — limiter à un ou plusieurs formulaires SEC
+  - cik:0000320193 — filtrer par identifiant CIK de l’émetteur
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — encadrer les dates de dépôt au format YYYY-MM-DD
+  - "revenue recognition" — rechercher une expression exacte dans les rapports
+• Respect de la politique d’accès équitable de la SEC : ajout facultatif d’un e-mail de contact dans l’en-tête User-Agent, conservé uniquement en local.
+
+Langue des dépôts : les documents déposés auprès de la SEC sont indexés dans leur langue d’origine (principalement l’anglais). Utilisez des termes comptables et financiers anglais pour vos recherches.
+
+Confidentialité et mention légale : Requêtes directes vers sec.gov et efts.sec.gov uniquement, sans suivi ni télémétrie. Outil indépendant non affilié à l’U.S. SEC.

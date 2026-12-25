@@ -1,0 +1,15 @@
+Consulta la base de datos de texto completo EDGAR de la Comisión de Bolsa y Valores de EE. UU. (SEC) directamente desde la barra de direcciones o desde la ventana emergente. Utiliza los puntos de acceso públicos de la SEC sin cuenta ni clave de API.
+
+Funciones principales
+• Búsqueda desde la barra de direcciones: escribe "edgar", un espacio y tu consulta para abrir los resultados en EDGAR o acotar por tipo de formulario.
+• Ventana emergente de búsqueda: introduce términos o frases exactas, filtra por formularios habituales (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) y acota por intervalo de fechas.
+• Operadores de consulta en la barra de direcciones:
+  - form:10-K / forms:10-K,8-K — limitar a uno o varios tipos de formulario de la SEC
+  - cik:0000320193 — filtrar por identificador CIK de la entidad
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — acotar fechas de presentación en formato YYYY-MM-DD
+  - "revenue recognition" — buscar una frase exacta dentro del documento
+• Cumplimiento de acceso equitativo de la SEC: opción para añadir un correo de contacto en la cabecera User-Agent, guardado únicamente en tu navegador.
+
+Idioma de los documentos: los registros de SEC EDGAR están indexados en su idioma original de presentación (principalmente inglés). Utiliza términos financieros en inglés para las búsquedas de texto.
+
+Privacidad y aviso legal: Solo se conecta a sec.gov y efts.sec.gov, sin telemetría ni rastreo. Herramienta independiente no afiliada ni respaldada por la SEC de EE. UU.

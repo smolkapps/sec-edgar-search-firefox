@@ -1,0 +1,16 @@
+{
+  "locale": "ml",
+  "bcp47": "ml",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR തിരയൽ",
+  "summary": "വിലാസ ബാറിൽ (\"edgar\") നിന്നോ പോപ്പ്അപ്പിൽ നിന്നോ യു.എസ്. SEC EDGAR ഫയലിംഗുകളിൽ പൂർണ്ണ-വാചക തിരയൽ നടത്തുക.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

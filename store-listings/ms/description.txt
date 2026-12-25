@@ -1,0 +1,15 @@
+Cari pangkalan data pemfailan teks penuh EDGAR Suruhanjaya Sekuriti dan Bursa AS (SEC) terus dari bar alamat pelayar atau tetingkap timbul bar alat. Dibina atas titik akhir awam SEC tanpa akaun atau kunci API.
+
+Ciri utama
+• Carian kata kunci bar alamat: taip "edgar" diikuti ruang dan pertanyaan anda untuk membuka keputusan EDGAR atau menapis mengikut borang.
+• Tetingkap carian pantas: masukkan kata kunci atau frasa tepat, pilih cip borang SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) dan julat tarikh pemfailan.
+• Pengendali pertanyaan dalam bar alamat:
+  - form:10-K / forms:10-K,8-K — hadkan keputusan kepada satu atau lebih kod borang SEC
+  - cik:0000320193 — tapis mengikut nombor CIK syarikat
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — tetapkan julat tarikh pemfailan dalam format YYYY-MM-DD
+  - "revenue recognition" — padankan frasa tepat dalam teks laporan
+• Pematuhan akses saksama SEC: pilihan e-mel hubungan untuk pengepala User-Agent yang disimpan secara setempat sahaja.
+
+Nota bahasa dokumen: pemfailan SEC EDGAR diindeks dalam bahasa asal penyerahan (kebanyakannya bahasa Inggeris). Gunakan istilah kewangan bahasa Inggeris untuk carian teks penuh.
+
+Privasi & penafian: Hanya bersambung ke sec.gov dan efts.sec.gov tanpa penjejakan. Sambungan bebas yang tidak bergabung dengan U.S. SEC.

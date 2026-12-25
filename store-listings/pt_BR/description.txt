@@ -1,0 +1,15 @@
+Pesquise em texto completo os arquivamentos regulatórios do sistema EDGAR da SEC dos EUA diretamente pela barra de endereços ou pelo popup da barra de ferramentas. Usa apenas endpoints públicos da SEC, sem cadastro e sem chave de API.
+
+Recursos principais
+• Busca na barra de endereços: digite "edgar", espaço e sua consulta para abrir os resultados no EDGAR ou restringir rapidamente a um formulário.
+• Popup de pesquisa: combine termos livres ou frases entre aspas com filtros rápidos de formulário (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) e intervalo de datas.
+• Operadores de consulta na barra de endereços:
+  - form:10-K / forms:10-K,8-K — restringir a um ou mais códigos de formulário SEC
+  - cik:0000320193 — filtrar pelo código CIK da companhia
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — definir limites de data no formato YYYY-MM-DD
+  - "revenue recognition" — buscar correspondência exata de frase nos documentos
+• Identificação User-Agent solicitada pela SEC: campo opcional de e-mail de contato armazenado somente localmente no navegador.
+
+Idioma dos documentos: os arquivamentos do SEC EDGAR são indexados no idioma original enviado à SEC (majoritariamente inglês). Pesquise termos contábeis e financeiros em inglês.
+
+Privacidade e aviso: Conecta-se exclusivamente a sec.gov e efts.sec.gov, sem telemetria. Ferramenta independente, sem afiliação ou endosso da U.S. SEC.

@@ -1,0 +1,15 @@
+Søg direkte i det amerikanske børstilsyn SEC's fuldtekstdatabase EDGAR fra adresselinjen eller værktøjslinjens popup. Bygget på SEC's offentlige slutpunkter uden krav om konto eller API-nøgle.
+
+Hovedfunktioner
+• Søgning i adresselinjen: skriv "edgar" efterfulgt af et mellemrum og din forespørgsel for at åbne resultater i EDGAR eller vælge hurtige formularfiltre.
+• Popup-søgning: kombiner søgeord eller eksakte sætninger med formularchips (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) og datointerval.
+• Søgeoperatorer i adresselinjen:
+  - form:10-K / forms:10-K,8-K — begræns til en eller flere SEC-formulartyper
+  - cik:0000320193 — filtrer efter selskabets CIK-nummer
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — afgræns indberetningsdatoer i formatet YYYY-MM-DD
+  - "revenue recognition" — søg efter en nøjagtig sætning i dokumenterne
+• SEC Fair Access-understøttelse: valgfri kontakt-e-mail i User-Agent-headeren, gemt udelukkende lokalt i browseren.
+
+Bemærkning om sprog: SEC EDGAR-dokumenter er indekseret på originalsproget (overvejende engelsk). Brug engelske regnskabs- og finanstermer i dine søgninger.
+
+Privatliv og ansvarsfraskrivelse: Sender kun forespørgsler til sec.gov og efts.sec.gov uden sporing. Uafhængig udvidelse uden tilknytning til U.S. SEC.

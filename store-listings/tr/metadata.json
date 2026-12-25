@@ -1,0 +1,16 @@
+{
+  "locale": "tr",
+  "bcp47": "tr",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR Arama",
+  "summary": "ABD SEC EDGAR tam metin ve şirket bildirimlerini adres çubuğundan (\"edgar\" yazın) veya açılır pencereden arayın.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

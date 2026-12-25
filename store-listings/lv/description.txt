@@ -1,0 +1,15 @@
+Meklējiet ASV Vērtspapīru un biržu komisijas (SEC) EDGAR pilnteksta datubāzē tieši no pārlūka adreses joslas vai rīkjoslas uznirstošā loga. Izmanto publiskos SEC galapunktus bez konta un bez API atslēgas.
+
+Galvenās iespējas
+• Meklēšana adreses joslā: ierakstiet "edgar", atstarpi un vaicājumu, lai atvērtu rezultātus EDGAR vai filtrētu pēc veidlapas.
+• Uznirstošais meklēšanas logs: ievadiet atslēgvārdus vai precīzas frāzes, atlasiet SEC veidlapas (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) un datumu diapazonu.
+• Vaicājumu operatori adreses joslā:
+  - form:10-K / forms:10-K,8-K — ierobežot ar vienu vai vairākiem SEC veidlapu kodiem
+  - cik:0000320193 — filtrēt pēc uzņēmuma CIK identifikatora
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — iesniegšanas datumu robežas YYYY-MM-DD formātā
+  - "revenue recognition" — precīzas frāzes meklēšana pārskata tekstā
+• SEC Fair Access atbilstība: neobligāts kontakta e-pasts User-Agent galvenei, kas tiek saglabāts tikai lokāli pārlūkā.
+
+Piezīme par valodu: SEC EDGAR dokumenti tiek indeksēti oriģinālvalodā (galvenokārt angļu valodā). Pilnteksta vaicājumiem izmantojiet angļu finanšu terminus.
+
+Privātums un atruna: Savienojas tikai ar sec.gov un efts.sec.gov bez telemetrijas. Neatkarīgs paplašinājums, nav saistīts ar U.S. SEC.

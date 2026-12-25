@@ -1,0 +1,15 @@
+Przeszukuj pełnotekstową bazę raportów i zgłoszeń EDGAR amerykańskiej komisji SEC bezpośrednio z paska adresu lub okna rozszerzenia. Korzysta z publicznych punktów końcowych SEC — bez konta i bez klucza API.
+
+Najważniejsze funkcje
+• Wyszukiwanie z paska adresu: wpisz „edgar”, spację i zapytanie, aby otworzyć wyniki w EDGAR lub szybko zawęzić je do wybranego formularza.
+• Okno wyszukiwania z filtrami: wpisz słowa kluczowe lub dokładne frazy, zaznacz formularze SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) i określ zakres dat.
+• Operatory zapytań w pasku adresu:
+  - form:10-K / forms:10-K,8-K — ograniczenie wyników do jednego lub kilku formularzy SEC
+  - cik:0000320193 — filtrowanie po numerze CIK emitenta
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — zakres dat złożenia raportu w formacie YYYY-MM-DD
+  - "revenue recognition" — wyszukiwanie dokładnego wyrażenia w treści dokumentu
+• Zgodność z polityką SEC Fair Access: opcjonalny adres e-mail w nagłówku User-Agent przechowywany wyłącznie lokalnie w przeglądarce.
+
+Język dokumentów: raporty w systemie SEC EDGAR są indeksowane w języku oryginału (głównie po angielsku). Do zapytań pełnotekstowych używaj angielskich terminów finansowych.
+
+Prywatność i zastrzeżenia: Połączenia odbywają się wyłącznie z domenami sec.gov i efts.sec.gov, bez telemetrii. Niezależne narzędzie niepowiązane z U.S. SEC.

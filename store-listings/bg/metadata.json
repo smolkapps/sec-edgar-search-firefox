@@ -1,0 +1,16 @@
+{
+  "locale": "bg",
+  "bcp47": "bg",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "Търсене в SEC EDGAR",
+  "summary": "Пълнотекстово търсене в отчети на U.S. SEC EDGAR от адресната лента (въведете „edgar“) или изскачащия прозорец.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

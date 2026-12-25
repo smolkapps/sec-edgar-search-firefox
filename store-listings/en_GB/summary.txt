@@ -1,0 +1,1 @@
+Search US SEC EDGAR full-text and company filings from the address bar (type "edgar") or pop-up via public SEC endpoints.

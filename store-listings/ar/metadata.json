@@ -1,0 +1,16 @@
+{
+  "locale": "ar",
+  "bcp47": "ar",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "بحث SEC EDGAR",
+  "summary": "ابحث نصيًا في إيداعات SEC EDGAR الأمريكية من شريط العناوين (اكتب \"edgar\") أو النافذة المنبثقة عبر واجهات SEC العامة.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

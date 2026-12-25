@@ -1,0 +1,15 @@
+Search the US Securities and Exchange Commission (SEC) EDGAR full-text filing database straight from the address bar or toolbar pop-up. Built on public SEC EDGAR endpoints — no account or API key required.
+
+Key capabilities
+• Address-bar keyword search: type "edgar" followed by a space and your query to open EDGAR full-text results or select one-click form filters.
+• Toolbar pop-up search: enter keywords or exact phrases, toggle common SEC form chips (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K), and set a filing date range.
+• Inline query operators in the address bar:
+  - form:10-K / forms:10-K,8-K — restrict results to one or more SEC form codes
+  - cik:0000320193 — filter by SEC Central Index Key (CIK)
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — filter filing dates using ISO YYYY-MM-DD bounds
+  - "revenue recognition" — match an exact phrase within filing documents
+• SEC fair-access User-Agent compliance: optionally provide a contact email stored locally in your browser.
+
+Note on filing language: SEC EDGAR filings are indexed in their original submitted language (predominantly English). Use English accounting or legal terms when running full-text searches.
+
+Privacy & disclosure: Connects solely to sec.gov and efts.sec.gov with zero analytics or tracking. Any contact email entered stays in local browser storage for the SEC User-Agent header. Independent extension; not affiliated with or endorsed by the US SEC.

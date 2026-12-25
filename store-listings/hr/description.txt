@@ -1,0 +1,15 @@
+Pretražujte bazu regulatornih izvješća i podnesaka EDGAR američke komisije SEC u punom tekstu izravno iz adresne trake ili skočnog prozora. Koristi javne SEC krajnje točke bez računa i bez API ključa.
+
+Glavne značajke
+• Pretraga u adresnoj traci: upišite "edgar", razmak i upit za otvaranje rezultata na EDGAR-u ili brzo filtriranje po obrascu.
+• Skočni prozor s filtrima: unesite ključne riječi ili točne izraze, odaberite SEC obrasce (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) i raspon datuma.
+• Operatori upita u adresnoj traci:
+  - form:10-K / forms:10-K,8-K — ograničavanje na jedan ili više SEC obrazaca
+  - cik:0000320193 — filtriranje prema CIK oznaci izdavatelja
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — raspon datuma objave u formatu YYYY-MM-DD
+  - "revenue recognition" — pretraživanje točnog izraza u tekstu dokumenta
+• Usklađenost sa SEC Fair Access pravilima: izborna kontakt e-pošta za zaglavlje User-Agent pohranjena isključivo lokalno.
+
+Jezik dokumenata: SEC EDGAR podnesci indeksirani su na izvornom jeziku predaje (pretežno engleskom). Za pretragu punog teksta koristite engleske financijske pojmove.
+
+Privatnost i napomena: Spaja se isključivo na sec.gov i efts.sec.gov bez telemetrije. Neovisno proširenje koje nije povezano s U.S. SEC-om.

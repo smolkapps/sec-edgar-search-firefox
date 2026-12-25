@@ -1,0 +1,16 @@
+{
+  "locale": "ta",
+  "bcp47": "ta",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR தேடல்",
+  "summary": "முகவரிப் பட்டை (\"edgar\") அல்லது பாப்-அப் வழியாக அமெரிக்க SEC EDGAR ஆவணங்களில் முழு-உரைத் தேடல் செய்யுங்கள்.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

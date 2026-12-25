@@ -1,0 +1,1 @@
+Sök i amerikanska SEC EDGAR-inlämningar i fulltext från adressfältet (skriv "edgar") eller popupen via öppna SEC-slutpunkter.

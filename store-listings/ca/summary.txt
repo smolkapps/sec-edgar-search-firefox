@@ -1,0 +1,1 @@
+Cerca a text complet els registres de la SEC a EDGAR des de la barra d’adreces (escriu «edgar») o la finestra emergent.

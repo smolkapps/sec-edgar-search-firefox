@@ -1,0 +1,16 @@
+{
+  "locale": "he",
+  "bcp47": "he",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "חיפוש SEC EDGAR",
+  "summary": "חיפוש טקסט מלא בדיווחי SEC EDGAR האמריקאיים משורת הכתובת (הקלידו \"edgar\") או מהחלונית דרך ממשקי SEC ציבוריים.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

@@ -1,0 +1,15 @@
+Ieškokite JAV Vertybinių popierių ir biržų komisijos (SEC) EDGAR visatekstėje duomenų bazėje tiesiai iš adreso juostos arba įrankių juostos lango. Naudojami viešieji SEC galiniai taškai be paskyros ir be API rakto.
+
+Pagrindinės galimybės
+• Paieška adreso juostoje: įveskite „edgar“, tarpą ir užklausą, kad atidarytumėte EDGAR rezultatus arba filtruotumėte pagal formą.
+• Iškylantysis paieškos langas: įveskite reikšminius žodžius ar tikslias frazes, pasirinkite SEC formas (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) ir datų intervalą.
+• Užklausų operatoriai adreso juostoje:
+  - form:10-K / forms:10-K,8-K — apriboti viena ar keliomis SEC formomis
+  - cik:0000320193 — filtruoti pagal emitento CIK kodą
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — pateikimo datų ribos YYYY-MM-DD formatu
+  - "revenue recognition" — tikslios frazės paieška dokumento tekste
+• SEC Fair Access atitiktis: pasirenkamas kontaktinis el. paštas User-Agent antraštei, saugomas tik vietoje naršyklėje.
+
+Pastaba dėl kalbos: SEC EDGAR ataskaitos indeksuojamos originalo (daugiausia anglų) kalba. Visatekstei paieškai naudokite angliškus finansinius terminus.
+
+Privatumas ir pastaba: Jungiamasi tik prie sec.gov ir efts.sec.gov be telemetrijos. Nepriklausomas plėtinys, nesusijęs su U.S. SEC.

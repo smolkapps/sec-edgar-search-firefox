@@ -1,0 +1,16 @@
+{
+  "locale": "zh_CN",
+  "bcp47": "zh-CN",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR 申报检索",
+  "summary": "从地址栏（输入“edgar”）或弹窗全文检索美国 SEC EDGAR 公司公告与申报文件，无需 API 密钥。",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

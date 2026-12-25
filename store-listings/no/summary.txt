@@ -1,0 +1,1 @@
+Søk i amerikanske SEC EDGAR-rapporter i fulltekst fra adressefeltet (skriv "edgar") eller sprettoppvinduet uten API-nøkkel.

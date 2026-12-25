@@ -1,0 +1,1 @@
+Recherchez en texte intégral les dépôts SEC EDGAR depuis la barre d’adresse (tapez « edgar ») ou le menu contextuel.

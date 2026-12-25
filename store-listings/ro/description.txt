@@ -1,0 +1,15 @@
+Interogați baza de date cu text integral EDGAR a Comisiei pentru Valori Mobiliare și Burse din SUA (SEC) direct din bara de adrese sau din fereastra pop-up. Folosește endpoint-urile publice SEC, fără cont și fără cheie API.
+
+Funcționalități principale
+• Căutare din bara de adrese: tastați „edgar”, un spațiu și interogarea pentru a deschide rezultatele EDGAR sau a filtra rapid după formular.
+• Fereastră pop-up cu filtre: introduceți cuvinte-cheie sau expresii exacte, selectați formulare SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) și intervalul de date.
+• Operatori de căutare în bara de adrese:
+  - form:10-K / forms:10-K,8-K — restrângere la unul sau mai multe coduri de formular SEC
+  - cik:0000320193 — filtrare după codul CIK al emitentului
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — delimitarea datelor de depunere în format YYYY-MM-DD
+  - "revenue recognition" — căutarea unei expresii exacte în conținutul raportului
+• Respectarea politicii SEC Fair Access: adresă de e-mail opțională pentru antetul User-Agent, salvată exclusiv local în browser.
+
+Limba documentelor: raportările din SEC EDGAR sunt indexate în limba originală a depunerii (predominant engleză). Folosiți termeni financiari în engleză pentru interogări.
+
+Confidențialitate și mențiuni: Se conectează exclusiv la sec.gov și efts.sec.gov, fără telemetrie. Extensie independentă, neafiliată cu U.S. SEC.

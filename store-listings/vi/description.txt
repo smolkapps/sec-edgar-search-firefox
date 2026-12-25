@@ -1,0 +1,15 @@
+Tra cứu cơ sở dữ liệu hồ sơ công bố toàn văn EDGAR của Ủy ban Chứng khoán và Giao dịch Hoa Kỳ (SEC) ngay từ thanh địa chỉ hoặc cửa sổ tiện ích. Sử dụng trực tiếp các điểm cuối công khai của SEC, không cần tài khoản hay khóa API.
+
+Tính năng chính
+• Tìm nhanh trên thanh địa chỉ: gõ "edgar", dấu cách và nội dung truy vấn để mở kết quả EDGAR hoặc chọn bộ lọc biểu mẫu chỉ với một cú nhấp.
+• Cửa sổ tìm kiếm trực quan: nhập từ khóa hoặc cụm từ chính xác trong dấu ngoặc kép, lọc theo biểu mẫu SEC phổ biến (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) và khoảng thời gian nộp.
+• Toán tử truy vấn trên thanh địa chỉ:
+  - form:10-K / forms:10-K,8-K — giới hạn kết quả theo một hoặc nhiều mã biểu mẫu SEC
+  - cik:0000320193 — lọc theo mã CIK của doanh nghiệp phát hành
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — giới hạn ngày nộp hồ sơ theo định dạng YYYY-MM-DD
+  - "revenue recognition" — tìm cụm từ khớp chính xác trong văn bản báo cáo
+• Tuân thủ chính sách truy cập công bằng của SEC: tùy chọn thêm email liên hệ vào tiêu đề User-Agent, chỉ lưu trữ cục bộ trong trình duyệt.
+
+Lưu ý về ngôn ngữ hồ sơ: báo cáo trên SEC EDGAR được lập chỉ mục bằng ngôn ngữ nộp gốc (chủ yếu là tiếng Anh). Hãy dùng thuật ngữ tài chính tiếng Anh khi tìm kiếm toàn văn.
+
+Quyền riêng tư & tuyên bố: Chỉ kết nối trực tiếp tới sec.gov và efts.sec.gov, không thu thập dữ liệu sử dụng. Tiện ích độc lập, không trực thuộc U.S. SEC.

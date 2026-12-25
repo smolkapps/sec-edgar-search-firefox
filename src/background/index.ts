@@ -8,6 +8,7 @@
 
 import {
   buildDefaultSuggestion,
+  buildIdleSuggestion,
   buildSuggestions,
   resolveOpenUrl,
 } from "./omnibox";
@@ -22,12 +23,18 @@ interface WebExtBrowser {
     setDefaultSuggestion(s: { description: string }): void;
     onInputChanged: {
       addListener(
-        cb: (text: string, suggest: (items: Array<{ content: string; description: string }>) => void) => void
+        cb: (
+          text: string,
+          suggest: (items: Array<{ content: string; description: string }>) => void
+        ) => void
       ): void;
     };
     onInputEntered: {
       addListener(
-        cb: (text: string, disposition: "currentTab" | "newForegroundTab" | "newBackgroundTab") => void
+        cb: (
+          text: string,
+          disposition: "currentTab" | "newForegroundTab" | "newBackgroundTab"
+        ) => void
       ): void;
     };
   };
@@ -38,16 +45,18 @@ interface WebExtBrowser {
 }
 
 const api: WebExtBrowser | undefined =
-  typeof browser !== "undefined" ? browser : typeof chrome !== "undefined" ? chrome : undefined;
+  typeof browser !== "undefined"
+    ? browser
+    : typeof chrome !== "undefined"
+      ? chrome
+      : undefined;
 
 function init(b: WebExtBrowser): void {
-  b.omnibox.setDefaultSuggestion({
-    description: "Search SEC EDGAR full-text filings — type a phrase, e.g. “revenue recognition” form:10-K",
-  });
+  b.omnibox.setDefaultSuggestion(buildIdleSuggestion());
 
   b.omnibox.onInputChanged.addListener((text, suggest) => {
     const def = buildDefaultSuggestion(text);
-    if (def) b.omnibox.setDefaultSuggestion(def);
+    b.omnibox.setDefaultSuggestion(def ?? buildIdleSuggestion());
     suggest(buildSuggestions(text));
   });
 

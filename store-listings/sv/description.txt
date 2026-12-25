@@ -1,0 +1,15 @@
+Sök direkt i den amerikanska finansinspektionen SEC:s fulltextdatabas EDGAR från webbläsarens adressfält eller verktygsfältets popup. Använder SEC:s offentliga slutpunkter utan konto eller API-nyckel.
+
+Viktiga funktioner
+• Sökning i adressfältet: skriv "edgar", ett mellanslag och din fråga för att öppna träffar på EDGAR eller filtrera på formulärtyp.
+• Sökpopup med snabbfilter: sök på nyckelord eller exakta fraser, välj vanliga SEC-formulär (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) och ange datumintervall.
+• Sökoperatorer i adressfältet:
+  - form:10-K / forms:10-K,8-K — begränsa till en eller flera SEC-formulärkoder
+  - cik:0000320193 — filtrera på bolagets CIK-nummer
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — avgränsa inlämningsdatum i formatet YYYY-MM-DD
+  - "revenue recognition" — matcha en exakt fras i rapporttexten
+• Stöd för SEC Fair Access: valfri kontaktmejladress i User-Agent-huvudet som lagras lokalt i webbläsaren.
+
+Språk i rapporterna: handlingar i SEC EDGAR indexeras på originalspråket (huvudsakligen engelska). Använd engelska finans- och redovisningstermer vid fulltextsökning.
+
+Integritet och upplysning: Ansluter enbart till sec.gov och efts.sec.gov utan spårning. Oberoende tillägg utan koppling till U.S. SEC.

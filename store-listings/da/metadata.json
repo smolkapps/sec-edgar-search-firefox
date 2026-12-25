@@ -1,0 +1,16 @@
+{
+  "locale": "da",
+  "bcp47": "da",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR-søgning",
+  "summary": "Søg i amerikanske SEC EDGAR-indberetninger i fuldtekst fra adresselinjen (skriv \"edgar\") eller popuppen uden API-nøgle.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

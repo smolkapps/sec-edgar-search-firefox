@@ -1,0 +1,1 @@
+Søg i amerikanske SEC EDGAR-indberetninger i fuldtekst fra adresselinjen (skriv "edgar") eller popuppen uden API-nøgle.

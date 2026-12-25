@@ -1,0 +1,1 @@
+Fulltextové vyhľadávanie v podaniach US SEC EDGAR z panela s adresou (napíšte „edgar“) alebo vyskakovacieho okna.

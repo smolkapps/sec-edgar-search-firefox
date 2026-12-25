@@ -1,0 +1,1 @@
+Maghanap ng buong teksto ng mga filing sa U.S. SEC EDGAR mula sa address bar (i-type ang "edgar") o popup nang walang API key.

@@ -40,17 +40,21 @@ All public, documented EDGAR endpoints:
 ## Project layout
 
 ```
+_locales/             WebExtension i18n message catalogs across 50 locales (incl. my)
 src/
   lib/edgar.ts        Pure query logic: URL builders, command parser,
                       response parser, ticker resolver (no I/O — fully tested)
   lib/client.ts       Thin fetch wrapper (injectable fetch; sets User-Agent)
+  lib/i18n.ts         WebExtension i18n bridge (browser/chrome.i18n + data-i18n + RTL)
   background/omnibox.ts  Pure omnibox suggestion/route logic
   background/index.ts    Wires omnibox logic to browser.omnibox (the entry point)
   popup/              React popup (App.tsx, main.tsx, index.html, styles.css)
 public/
-  manifest.json       Manifest V3 (Firefox / gecko)
+  manifest.json       Manifest V3 (Firefox / gecko, default_locale: "en")
   icons/              Toolbar + store icons
+store-listings/       Localized AMO & Chrome Web Store descriptions (50 locales)
 test/                 Vitest unit tests + saved EDGAR fixtures
+tests/                Python WebExtension i18n & store-metadata verification suite
 scripts/              Build (esbuild background + vite popup), finalize, zip
 ```
 
@@ -61,6 +65,7 @@ Requires Node 18+ (developed on Node 24).
 ```bash
 npm install
 npm test          # vitest unit tests
+npm run test:i18n # python3 WebExtension i18n & character-limit verification
 npm run build     # -> dist/  (loadable unpacked extension)
 npm run zip       # -> web-ext-artifacts/sec-edgar-search-firefox-<version>.zip
 ```

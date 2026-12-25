@@ -1,0 +1,182 @@
+{
+  "appName": {
+    "message": "חיפוש SEC EDGAR",
+    "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
+  },
+  "appDesc": {
+    "message": "חיפוש טקסט מלא בדיווחי SEC EDGAR האמריקאיים משורת הכתובת (הקלידו \"edgar\") או מהחלונית דרך ממשקי SEC ציבוריים.",
+    "description": "Extension short description in manifest.json and store summary (max 132 characters)."
+  },
+  "actionTitle": {
+    "message": "חיפוש SEC EDGAR",
+    "description": "Tooltip shown when hovering over the browser toolbar button."
+  },
+  "fullSiteLink": {
+    "message": "לאתר המלא",
+    "description": "Compact header link opening the official SEC EDGAR full-text search web page."
+  },
+  "queryPlaceholder": {
+    "message": "למשל \"climate change\" או revenue recognition",
+    "description": "Placeholder text inside the main full-text search input box in the popup."
+  },
+  "queryAriaLabel": {
+    "message": "חיפוש בדיווחי SEC EDGAR",
+    "description": "Accessible aria-label for the main search query input."
+  },
+  "formTypesGroupLabel": {
+    "message": "סוגי טפסים",
+    "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
+  },
+  "dateAfterLabel": {
+    "message": "אחרי",
+    "description": "Label for the filing start-date filter input (inclusive lower date bound)."
+  },
+  "dateBeforeLabel": {
+    "message": "לפני",
+    "description": "Label for the filing end-date filter input (inclusive upper date bound)."
+  },
+  "searchButton": {
+    "message": "חיפוש",
+    "description": "Primary submit button label in the popup search form."
+  },
+  "searchingButton": {
+    "message": "מחפש…",
+    "description": "Submit button label shown while an EDGAR search request is in flight."
+  },
+  "openOnEdgar": {
+    "message": "פתיחה ב-EDGAR ↗",
+    "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
+  },
+  "contactEmailSummary": {
+    "message": "אימייל ליצירת קשר (מומלץ על ידי ה-SEC)",
+    "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
+  },
+  "contactEmailPlaceholder": {
+    "message": "you@example.com",
+    "description": "Placeholder example address for the optional SEC User-Agent contact email field."
+  },
+  "contactEmailHint": {
+    "message": "רשות ה-SEC מבקשת מכלים אוטומטיים להזדהות. כתובת האימייל נשלחת בכותרת User-Agent ונשמרת בדפדפן זה בלבד.",
+    "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
+  },
+  "resultsMatchedOne": {
+    "message": "נמצא דיווח אחד ($COUNT$)",
+    "description": "Result count summary when exactly 1 SEC filing matches the query.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "resultsMatchedOther": {
+    "message": "נמצאו $COUNT$ דיווחים",
+    "description": "Result count summary when 0 or 2+ SEC filings match the query.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2,525"
+      }
+    }
+  },
+  "resultsShowingFirst": {
+    "message": "(מוצגים $LIMIT$ הראשונים)",
+    "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "filingIndexLink": {
+    "message": "אינדקס הדיווח",
+    "description": "Link on each search result card opening the SEC Archives index page for that filing."
+  },
+  "footerDisclaimer": {
+    "message": "נתונים: U.S. SEC EDGAR (ציבורי). אינו קשור לרשות ה-SEC.",
+    "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
+  },
+  "searchFailedHttp": {
+    "message": "חיפוש EDGAR נכשל: HTTP $STATUS$",
+    "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
+    "placeholders": {
+      "status": {
+        "content": "$1",
+        "example": "429"
+      }
+    }
+  },
+  "omniboxIdleHint": {
+    "message": "חיפוש טקסט מלא ב-SEC EDGAR — הקלידו ביטוי, למשל “revenue recognition” form:10-K",
+    "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
+  },
+  "omniboxDefaultSuggestion": {
+    "message": "חיפוש ב-SEC EDGAR — $SUMMARY$",
+    "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
+    "placeholders": {
+      "summary": {
+        "content": "$1",
+        "example": "“buyback” • forms: 10-K"
+      }
+    }
+  },
+  "omniboxAllFilings": {
+    "message": "(כל הדיווחים)",
+    "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
+  },
+  "omniboxFormsFilter": {
+    "message": "טפסים: $FORMS$",
+    "description": "Omnibox summary segment listing active SEC form filters.",
+    "placeholders": {
+      "forms": {
+        "content": "$1",
+        "example": "10-K, 8-K"
+      }
+    }
+  },
+  "omniboxCikFilter": {
+    "message": "CIK: $CIKS$",
+    "description": "Omnibox summary segment listing active SEC Central Index Key (CIK) filters.",
+    "placeholders": {
+      "ciks": {
+        "content": "$1",
+        "example": "0000320193"
+      }
+    }
+  },
+  "omniboxAfterDate": {
+    "message": "אחרי $DATE$",
+    "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "2024-01-01"
+      }
+    }
+  },
+  "omniboxBeforeDate": {
+    "message": "לפני $DATE$",
+    "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "2024-12-31"
+      }
+    }
+  },
+  "omniboxNarrowToForm": {
+    "message": "צמצום לטופס $FORM$ — $QUERY$",
+    "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
+    "placeholders": {
+      "form": {
+        "content": "$1",
+        "example": "10-K"
+      },
+      "query": {
+        "content": "$2",
+        "example": "revenue recognition"
+      }
+    }
+  }
+}

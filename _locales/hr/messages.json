@@ -1,0 +1,182 @@
+{
+  "appName": {
+    "message": "SEC EDGAR pretraga",
+    "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
+  },
+  "appDesc": {
+    "message": "Pretražujte cjeloviti tekst podnesaka U.S. SEC EDGAR iz adresne trake (upišite \"edgar\") ili skočnog prozora bez API ključa.",
+    "description": "Extension short description in manifest.json and store summary (max 132 characters)."
+  },
+  "actionTitle": {
+    "message": "SEC EDGAR pretraga",
+    "description": "Tooltip shown when hovering over the browser toolbar button."
+  },
+  "fullSiteLink": {
+    "message": "cijela stranica",
+    "description": "Compact header link opening the official SEC EDGAR full-text search web page."
+  },
+  "queryPlaceholder": {
+    "message": "npr. \"climate change\" ili revenue recognition",
+    "description": "Placeholder text inside the main full-text search input box in the popup."
+  },
+  "queryAriaLabel": {
+    "message": "Pretraži SEC EDGAR podneske",
+    "description": "Accessible aria-label for the main search query input."
+  },
+  "formTypesGroupLabel": {
+    "message": "Vrste obrazaca",
+    "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
+  },
+  "dateAfterLabel": {
+    "message": "Nakon",
+    "description": "Label for the filing start-date filter input (inclusive lower date bound)."
+  },
+  "dateBeforeLabel": {
+    "message": "Prije",
+    "description": "Label for the filing end-date filter input (inclusive upper date bound)."
+  },
+  "searchButton": {
+    "message": "Pretraži",
+    "description": "Primary submit button label in the popup search form."
+  },
+  "searchingButton": {
+    "message": "Pretraživanje…",
+    "description": "Submit button label shown while an EDGAR search request is in flight."
+  },
+  "openOnEdgar": {
+    "message": "Otvori na EDGAR-u ↗",
+    "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
+  },
+  "contactEmailSummary": {
+    "message": "Kontakt e-pošta (preporučuje SEC)",
+    "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
+  },
+  "contactEmailPlaceholder": {
+    "message": "vi@primjer.hr",
+    "description": "Placeholder example address for the optional SEC User-Agent contact email field."
+  },
+  "contactEmailHint": {
+    "message": "SEC traži da se automatizirani alati identificiraju. Vaša e-pošta šalje se u zaglavlju User-Agent i sprema samo u ovom pregledniku.",
+    "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
+  },
+  "resultsMatchedOne": {
+    "message": "Pronađeno podnesaka: $COUNT$",
+    "description": "Result count summary when exactly 1 SEC filing matches the query.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "resultsMatchedOther": {
+    "message": "Pronađeno podnesaka: $COUNT$",
+    "description": "Result count summary when 0 or 2+ SEC filings match the query.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2,525"
+      }
+    }
+  },
+  "resultsShowingFirst": {
+    "message": "(prikazano prvih $LIMIT$)",
+    "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "filingIndexLink": {
+    "message": "indeks podneska",
+    "description": "Link on each search result card opening the SEC Archives index page for that filing."
+  },
+  "footerDisclaimer": {
+    "message": "Podaci: U.S. SEC EDGAR (javni). Nije povezano sa SEC-om.",
+    "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
+  },
+  "searchFailedHttp": {
+    "message": "EDGAR pretraga nije uspjela: HTTP $STATUS$",
+    "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
+    "placeholders": {
+      "status": {
+        "content": "$1",
+        "example": "429"
+      }
+    }
+  },
+  "omniboxIdleHint": {
+    "message": "Pretraga punog teksta SEC EDGAR — upišite izraz, npr. “revenue recognition” form:10-K",
+    "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
+  },
+  "omniboxDefaultSuggestion": {
+    "message": "Pretraži SEC EDGAR — $SUMMARY$",
+    "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
+    "placeholders": {
+      "summary": {
+        "content": "$1",
+        "example": "“buyback” • forms: 10-K"
+      }
+    }
+  },
+  "omniboxAllFilings": {
+    "message": "(svi podnesci)",
+    "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
+  },
+  "omniboxFormsFilter": {
+    "message": "obrasci: $FORMS$",
+    "description": "Omnibox summary segment listing active SEC form filters.",
+    "placeholders": {
+      "forms": {
+        "content": "$1",
+        "example": "10-K, 8-K"
+      }
+    }
+  },
+  "omniboxCikFilter": {
+    "message": "CIK: $CIKS$",
+    "description": "Omnibox summary segment listing active SEC Central Index Key (CIK) filters.",
+    "placeholders": {
+      "ciks": {
+        "content": "$1",
+        "example": "0000320193"
+      }
+    }
+  },
+  "omniboxAfterDate": {
+    "message": "nakon $DATE$",
+    "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "2024-01-01"
+      }
+    }
+  },
+  "omniboxBeforeDate": {
+    "message": "prije $DATE$",
+    "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
+    "placeholders": {
+      "date": {
+        "content": "$1",
+        "example": "2024-12-31"
+      }
+    }
+  },
+  "omniboxNarrowToForm": {
+    "message": "Suzi na $FORM$ — $QUERY$",
+    "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
+    "placeholders": {
+      "form": {
+        "content": "$1",
+        "example": "10-K"
+      },
+      "query": {
+        "content": "$2",
+        "example": "revenue recognition"
+      }
+    }
+  }
+}

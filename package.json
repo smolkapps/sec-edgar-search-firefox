@@ -10,6 +10,7 @@
     "build:bg": "node scripts/build-background.mjs",
     "build": "npm run build:bg && npm run build:popup && node scripts/finalize.mjs",
     "test": "vitest run --config vitest.config.ts",
+    "test:i18n": "python3 -m unittest discover -s tests -v",
     "test:watch": "vitest --config vitest.config.ts",
     "typecheck": "tsc --noEmit",
     "zip": "node scripts/zip.mjs"

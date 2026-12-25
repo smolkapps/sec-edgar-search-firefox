@@ -5,6 +5,7 @@ import {
   buildSearchPageUrl,
 } from "../lib/edgar";
 import { searchFilings, buildUserAgent } from "../lib/client";
+import { formatCount, initDocumentLocale, t } from "../lib/i18n";
 
 const CONTACT_KEY = "edgar_contact_email";
 
@@ -30,6 +31,14 @@ function cleanCompanyName(name: string): string {
     .trim();
 }
 
+function localizeErrorMessage(raw: string): string {
+  const httpMatch = raw.match(/^EDGAR full-text search failed: HTTP (\d+)$/);
+  if (httpMatch) {
+    return t("searchFailedHttp", [httpMatch[1]]);
+  }
+  return raw;
+}
+
 export default function App() {
   const [q, setQ] = useState("");
   const [selectedForms, setSelectedForms] = useState<string[]>([]);
@@ -41,6 +50,10 @@ export default function App() {
   const [total, setTotal] = useState(0);
   const [hits, setHits] = useState<SearchHit[]>([]);
   const abortRef = useRef<AbortController | null>(null);
+
+  useEffect(() => {
+    initDocumentLocale();
+  }, []);
 
   useEffect(() => {
     try {
@@ -95,22 +108,34 @@ export default function App() {
       setStatus("done");
     } catch (err) {
       if ((err as { name?: string })?.name === "AbortError") return;
-      setError(err instanceof Error ? err.message : String(err));
+      const raw = err instanceof Error ? err.message : String(err);
+      setError(localizeErrorMessage(raw));
       setStatus("error");
     }
   }
 
+  const formattedTotal = formatCount(total);
+  const matchedSummary =
+    total === 1
+      ? t("resultsMatchedOne", [formattedTotal])
+      : t("resultsMatchedOther", [formattedTotal]);
+  const showingFirstSummary =
+    total > hits.length
+      ? ` ${t("resultsShowingFirst", [formatCount(hits.length)])}`
+      : "";
+
   return (
     <div className="app">
       <header>
-        <h1>SEC EDGAR Search</h1>
+        <h1 data-i18n="appName">{t("appName")}</h1>
         <a
           className="ftslink"
           href="https://www.sec.gov/edgar/search/"
           target="_blank"
           rel="noreferrer"
+          data-i18n="fullSiteLink"
         >
-          full site
+          {t("fullSiteLink")}
         </a>
       </header>
 
@@ -118,13 +143,21 @@ export default function App() {
         <input
           className="query"
           type="search"
-          placeholder='e.g. "climate change" or revenue recognition'
+          placeholder={t("queryPlaceholder")}
+          aria-label={t("queryAriaLabel")}
+          data-i18n-placeholder="queryPlaceholder"
+          data-i18n-aria-label="queryAriaLabel"
           value={q}
           onChange={(e) => setQ(e.target.value)}
           autoFocus
         />
 
-        <div className="forms" role="group" aria-label="Form types">
+        <div
+          className="forms"
+          role="group"
+          aria-label={t("formTypesGroupLabel")}
+          data-i18n-aria-label="formTypesGroupLabel"
+        >
           {COMMON_FORMS.map((f) => (
             <button
               type="button"
@@ -140,7 +173,7 @@ export default function App() {
 
         <div className="dates">
           <label>
-            After
+            <span data-i18n="dateAfterLabel">{t("dateAfterLabel")}</span>
             <input
               type="date"
               value={startdt}
@@ -148,7 +181,7 @@ export default function App() {
             />
           </label>
           <label>
-            Before
+            <span data-i18n="dateBeforeLabel">{t("dateBeforeLabel")}</span>
             <input
               type="date"
               value={enddt}
@@ -159,7 +192,7 @@ export default function App() {
 
         <div className="actions">
           <button type="submit" className="primary" disabled={!canSearch}>
-            {status === "loading" ? "Searching…" : "Search"}
+            {status === "loading" ? t("searchingButton") : t("searchButton")}
           </button>
           {fullPageUrl && (
             <a
@@ -167,24 +200,28 @@ export default function App() {
               href={fullPageUrl}
               target="_blank"
               rel="noreferrer"
+              data-i18n="openOnEdgar"
             >
-              Open on EDGAR ↗
+              {t("openOnEdgar")}
             </a>
           )}
         </div>
       </form>
 
       <details className="ua">
-        <summary>Contact email (recommended by SEC)</summary>
+        <summary data-i18n="contactEmailSummary">
+          {t("contactEmailSummary")}
+        </summary>
         <input
           type="email"
-          placeholder="you@example.com"
+          dir="ltr"
+          placeholder={t("contactEmailPlaceholder")}
+          data-i18n-placeholder="contactEmailPlaceholder"
           value={contact}
           onChange={(e) => setContact(e.target.value)}
         />
-        <p className="hint">
-          SEC asks automated tools to identify themselves. Your email is sent in
-          the User-Agent header and stored only in this browser.
+        <p className="hint" data-i18n="contactEmailHint">
+          {t("contactEmailHint")}
         </p>
       </details>
 
@@ -192,27 +229,34 @@ export default function App() {
         {status === "error" && <p className="err">⚠ {error}</p>}
         {status === "done" && (
           <p className="count">
-            {total.toLocaleString()} filing{total === 1 ? "" : "s"} matched
-            {total > hits.length && ` (showing first ${hits.length})`}
+            {matchedSummary}
+            {showingFirstSummary}
           </p>
         )}
         <ul>
           {hits.map((h) => (
             <li key={h.accession + h.file}>
               <a href={h.documentUrl} target="_blank" rel="noreferrer">
-                <span className="form">{h.form}</span>
+                <span className="form" dir="ltr">
+                  {h.form}
+                </span>
                 <span className="name">{cleanCompanyName(h.companyName)}</span>
               </a>
               <div className="meta">
-                <span>{h.fileDate}</span>
-                {h.ticker && <span className="ticker">{h.ticker}</span>}
+                <span dir="ltr">{h.fileDate}</span>
+                {h.ticker && (
+                  <span className="ticker" dir="ltr">
+                    {h.ticker}
+                  </span>
+                )}
                 <a
                   className="idx"
                   href={h.filingIndexUrl}
                   target="_blank"
                   rel="noreferrer"
+                  data-i18n="filingIndexLink"
                 >
-                  filing index
+                  {t("filingIndexLink")}
                 </a>
               </div>
             </li>
@@ -221,9 +265,7 @@ export default function App() {
       </section>
 
       <footer>
-        <span>
-          Data: U.S. SEC EDGAR (public). Not affiliated with the SEC.
-        </span>
+        <span data-i18n="footerDisclaimer">{t("footerDisclaimer")}</span>
       </footer>
     </div>
   );

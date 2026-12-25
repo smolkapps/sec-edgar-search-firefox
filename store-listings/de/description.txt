@@ -1,0 +1,15 @@
+Durchsuchen Sie die Volltextdatenbank EDGAR der US-Börsenaufsicht SEC direkt über die Adressleiste oder das Symbolleisten-Popup. Nutzt ausschließlich die öffentlichen SEC-EDGAR-Schnittstellen – ohne Benutzerkonto und ohne API-Schlüssel.
+
+Funktionen im Überblick
+• Adressleisten-Suche: Tippen Sie „edgar“, ein Leerzeichen und Ihre Suchanfrage, um EDGAR-Ergebnisse zu öffnen oder direkt auf bestimmte Formulare einzugrenzen.
+• Kompaktes Such-Popup: Kombinieren Sie Stichwörter oder exakte Phrasen mit Formularfiltern (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) und Datumsbereichen.
+• Suchoperatoren in der Adressleiste:
+  - form:10-K / forms:10-K,8-K — Ergebnisse auf einen oder mehrere SEC-Formulartypen beschränken
+  - cik:0000320193 — nach Central Index Key (CIK) des Emittenten filtern
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — Einreichungszeitraum im Format YYYY-MM-DD eingrenzen
+  - "revenue recognition" — exakte Wortfolge im Dokumenttext suchen
+• SEC-Fair-Access-Konformität: Optionale Kontakt-E-Mail für den User-Agent-Header, ausschließlich lokal in Ihrem Browser gespeichert.
+
+Hinweis zur Dokumentsprache: Pflichtmitteilungen in SEC EDGAR sind im Originalwortlaut (überwiegend Englisch) indexiert. Verwenden Sie für Volltextabfragen englische Finanz- und Rechtsbegriffe.
+
+Datenschutz & Hinweis: Direkte Abfragen ausschließlich an sec.gov und efts.sec.gov, keine Telemetrie oder Drittserver. Unabhängige Erweiterung, nicht mit der U.S. SEC verbunden.

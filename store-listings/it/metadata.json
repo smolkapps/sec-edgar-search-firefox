@@ -1,0 +1,16 @@
+{
+  "locale": "it",
+  "bcp47": "it",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "Ricerca SEC EDGAR",
+  "summary": "Cerca a testo intero nei depositi SEC EDGAR dalla barra degli indirizzi (digita \"edgar\") o dal popup tramite API pubbliche.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

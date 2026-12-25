@@ -1,0 +1,1 @@
+Tìm kiếm toàn văn hồ sơ công bố U.S. SEC EDGAR từ thanh địa chỉ (gõ "edgar") hoặc cửa sổ bật lên qua API công khai.

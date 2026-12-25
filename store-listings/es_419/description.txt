@@ -1,0 +1,15 @@
+Consulta la base de datos pública EDGAR de la Comisión de Bolsa y Valores de EE. UU. (SEC) directamente desde la barra de direcciones o el panel emergente. Funciona con los servicios públicos de EDGAR sin necesidad de cuenta ni clave de API.
+
+Características principales
+• Búsqueda rápida en la barra de direcciones: ingresa "edgar" seguido de un espacio y tu consulta para ver sugerencias y abrir resultados en EDGAR.
+• Panel emergente con filtros: busca palabras clave o frases exactas, selecciona formularios regulatorios (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) y define rangos de fechas.
+• Operadores disponibles en la barra de direcciones:
+  - form:10-K / forms:10-K,8-K — filtrar por uno o más formularios regulatorios
+  - cik:0000320193 — filtrar por número CIK de la emisora
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — delimitar fechas de presentación en formato YYYY-MM-DD
+  - "revenue recognition" — buscar una frase exacta en los estados y reportes
+• Política de acceso justo de la SEC: permite configurar un correo de contacto para el encabezado User-Agent almacenado localmente en el navegador.
+
+Nota sobre el idioma: los reportes presentados ante la SEC están redactados e indexados principalmente en inglés; usa términos contables o financieros en inglés en tus consultas.
+
+Privacidad y descargo: Las consultas van directamente a sec.gov y efts.sec.gov sin analíticas ni servidores intermedios. Extensión independiente, no afiliada a la SEC de EE. UU.

@@ -1,0 +1,15 @@
+Iščite po polno-tekstovni zbirki regulatornih objav EDGAR ameriške komisije za vrednostne papirje in borzo (SEC) neposredno iz naslovne vrstice ali pojavnega okna. Temelji na javnih končnih točkah SEC brez računa in ključa API.
+
+Glavne zmožnosti
+• Iskanje v naslovni vrstici: vtipkajte "edgar", presledek in poizvedbo za odpiranje rezultatov v EDGAR ali hitro filtriranje po obrazcu.
+• Pojavno iskalno okno: vnesite ključne besede ali natančne besedne zveze, izberite obrazce SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) in določite časovno obdobje.
+• Iskalni operatorji v naslovni vrstici:
+  - form:10-K / forms:10-K,8-K — omejitev na eno ali več oznak obrazcev SEC
+  - cik:0000320193 — filtriranje po številki CIK izdajatelja
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — omejitev datumov objave v zapisu YYYY-MM-DD
+  - "revenue recognition" — iskanje natančne besedne zveze v besedilu poročila
+• Skladnost s pravili SEC Fair Access: izbirni kontaktni e-poštni naslov za glavo User-Agent, shranjen izključno lokalno v brskalniku.
+
+Opomba o jeziku dokumentov: objave v SEC EDGAR so indeksirane v izvirnem jeziku oddaje (večinoma v angleščini). Za iskanje po besedilu uporabite angleške finančne izraze.
+
+Zasebnost in razkritje: Povezuje se samo s sec.gov in efts.sec.gov brez telemetrije. Neodvisna razširitev, ki ni povezana z U.S. SEC.

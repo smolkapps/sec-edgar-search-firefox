@@ -1,0 +1,16 @@
+{
+  "locale": "es_419",
+  "bcp47": "es-419",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "Búsqueda SEC EDGAR",
+  "summary": "Busca reportes y presentaciones de SEC EDGAR a texto completo desde la barra de direcciones (\"edgar\") o el panel emergente.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

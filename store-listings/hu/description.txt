@@ -1,0 +1,15 @@
+Keressen közvetlenül az Egyesült Államok Értékpapír- és Tőzsdefelügyeletének (SEC) teljes szövegű EDGAR-adatbázisában a böngésző címsorából vagy az eszköztár felugró ablakából. Nyilvános SEC-végpontokat használ fiók és API-kulcs nélkül.
+
+Főbb funkciók
+• Címsoros keresés: írja be az "edgar" szót, egy szóközt és a lekérdezést az EDGAR-találatok megnyitásához vagy azonnali űrlapszűréshez.
+• Felugró keresőablak: kulcsszavak és pontos kifejezések keresése, gyakori SEC-űrlapok (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) kijelölése és dátumtartomány megadása.
+• Címsorban használható operátorok:
+  - form:10-K / forms:10-K,8-K — szűkítés egy vagy több SEC-űrlapkódra
+  - cik:0000320193 — szűrés a kibocsátó CIK-azonosítója alapján
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — benyújtási dátumok szűrése YYYY-MM-DD formátumban
+  - "revenue recognition" — pontos kifejezés keresése a jelentés szövegében
+• SEC Fair Access megfelelés: opcionális kapcsolattartási e-mail-cím a User-Agent fejlécben, kizárólag helyben tárolva.
+
+Megjegyzés a dokumentumok nyelvéről: a SEC EDGAR-beadványok eredeti (túlnyomórészt angol) nyelven vannak indexelve. Használjon angol pénzügyi és számviteli kifejezéseket a kereséshez.
+
+Adatvédelem és jogi nyilatkozat: Kizárólag a sec.gov és efts.sec.gov kiszolgálókhoz csatlakozik, telemetria nélkül. Független bővítmény, nem áll kapcsolatban az amerikai SEC-kel.

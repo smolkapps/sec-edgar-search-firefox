@@ -1,0 +1,1 @@
+Pilnteksta meklēšana ASV SEC EDGAR iesniegumos no adreses joslas (ierakstiet "edgar") vai uznirstošā loga bez API atslēgas.

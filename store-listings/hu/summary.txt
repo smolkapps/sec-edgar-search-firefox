@@ -1,0 +1,1 @@
+Teljes szövegű keresés az amerikai SEC EDGAR-beadványokban a címsorból (írja be: "edgar") vagy a felugró ablakból.

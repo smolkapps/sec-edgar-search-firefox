@@ -1,0 +1,1 @@
+Durchsuchen Sie US-SEC-EDGAR-Einreichungen im Volltext über die Adressleiste („edgar“) oder das Popup ohne API-Schlüssel.

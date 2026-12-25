@@ -1,0 +1,1 @@
+Visatekstė paieška JAV SEC EDGAR ataskaitose iš adreso juostos (įveskite „edgar“) arba iškylančiojo lango be API rakto.

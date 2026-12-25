@@ -1,0 +1,16 @@
+{
+  "locale": "te",
+  "bcp47": "te",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR శోధన",
+  "summary": "అడ్రస్ బార్ (\"edgar\" టైప్ చేయండి) లేదా పాప్అప్ ద్వారా అమెరికా SEC EDGAR ఫైలింగ్స్‌లో పూర్తి-పాఠ్య శోధన చేయండి.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "locale": "th",
+  "bcp47": "th",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "ค้นหา SEC EDGAR",
+  "summary": "ค้นหาเอกสารยื่นต่อ SEC สหรัฐฯ บน EDGAR แบบข้อความเต็มจากแถบที่อยู่ (พิมพ์ \"edgar\") หรือป๊อปอัปโดยไม่ต้องใช้คีย์ API",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

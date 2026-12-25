@@ -1,0 +1,1 @@
+Polno-tekstovno iskanje po prijavah U.S. SEC EDGAR iz naslovne vrstice (vnesite "edgar") ali pojavnega okna brez ključa API.

@@ -1,0 +1,1 @@
+Busca registros de la SEC en EDGAR a texto completo desde la barra de direcciones ("edgar") o la ventana emergente.

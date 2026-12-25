@@ -15,6 +15,7 @@ import {
   ParsedCommand,
   COMMON_FORMS,
 } from "../lib/edgar";
+import { t } from "../lib/i18n";
 
 export interface OmniboxSuggestion {
   content: string; // what gets committed if chosen
@@ -31,15 +32,30 @@ export function escapeXml(s: string): string {
     .replace(/'/g, "&apos;");
 }
 
+/** Build the idle default suggestion description shown right after typing `edgar `. */
+export function buildIdleSuggestion(): { description: string } {
+  return {
+    description: escapeXml(t("omniboxIdleHint")),
+  };
+}
+
 /** Human-readable summary of the parsed command, for the suggestion text. */
 export function describeCommand(parsed: ParsedCommand): string {
   const bits: string[] = [];
   if (parsed.q) bits.push(`“${parsed.q}”`);
-  else bits.push("(all filings)");
-  if (parsed.forms?.length) bits.push(`forms: ${parsed.forms.join(", ")}`);
-  if (parsed.ciks?.length) bits.push(`CIK: ${parsed.ciks.join(", ")}`);
-  if (parsed.startdt) bits.push(`after ${parsed.startdt}`);
-  if (parsed.enddt) bits.push(`before ${parsed.enddt}`);
+  else bits.push(t("omniboxAllFilings"));
+  if (parsed.forms?.length) {
+    bits.push(t("omniboxFormsFilter", [parsed.forms.join(", ")]));
+  }
+  if (parsed.ciks?.length) {
+    bits.push(t("omniboxCikFilter", [parsed.ciks.join(", ")]));
+  }
+  if (parsed.startdt) {
+    bits.push(t("omniboxAfterDate", [parsed.startdt]));
+  }
+  if (parsed.enddt) {
+    bits.push(t("omniboxBeforeDate", [parsed.enddt]));
+  }
   return bits.join("  •  ");
 }
 
@@ -52,8 +68,9 @@ export function buildDefaultSuggestion(input: string): {
 } | null {
   const parsed = parseCommand(input);
   if (!parsed.q && !parsed.forms && !parsed.ciks) return null;
+  const summary = describeCommand(parsed);
   return {
-    description: `Search SEC EDGAR — ${escapeXml(describeCommand(parsed))}`,
+    description: escapeXml(t("omniboxDefaultSuggestion", [summary])),
   };
 }
 
@@ -69,7 +86,7 @@ export function buildSuggestions(input: string): OmniboxSuggestion[] {
     for (const form of ["10-K", "10-Q", "8-K", "DEF 14A"]) {
       out.push({
         content: `${input.trim()} form:${form}`,
-        description: `Narrow to ${escapeXml(form)} — ${escapeXml(parsed.q)}`,
+        description: escapeXml(t("omniboxNarrowToForm", [form, parsed.q])),
       });
     }
   }

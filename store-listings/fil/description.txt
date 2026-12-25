@@ -1,0 +1,15 @@
+Maghanap sa full-text filing database na EDGAR ng U.S. Securities and Exchange Commission (SEC) direkta mula sa address bar o toolbar popup. Gumagamit ng pampublikong SEC endpoint nang walang account o API key.
+
+Mga pangunahing tampok
+• Paghahanap sa address bar: i-type ang "edgar" na sinundan ng space at ng iyong query para buksan ang resulta sa EDGAR o mag-filter ayon sa form.
+• Popup sa paghahanap: maglagay ng mga keyword o eksaktong parirala, pumili ng mga karaniwang SEC form (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K), at magtakda ng saklaw ng petsa.
+• Mga inline operator sa address bar:
+  - form:10-K / forms:10-K,8-K — limitahan ang resulta sa isa o higit pang SEC form code
+  - cik:0000320193 — mag-filter gamit ang CIK ng kompanya
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — magtakda ng petsa ng filing sa format na YYYY-MM-DD
+  - "revenue recognition" — hanapin ang eksaktong parirala sa loob ng dokumento
+• Pagsunod sa SEC Fair Access: opsyonal na contact email para sa User-Agent header na lokal lang na nakaimbak sa iyong browser.
+
+Paalala sa wika ng dokumento: naka-index ang mga filing sa SEC EDGAR sa orihinal na wikang isinumite (karamihan ay Ingles). Gumamit ng mga terminong pinansyal sa Ingles sa paghahanap.
+
+Privacy at paunawa: Kumokonekta lamang sa sec.gov at efts.sec.gov nang walang tracking. Independiyenteng extension at hindi kaakibat ng U.S. SEC.

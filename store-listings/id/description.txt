@@ -1,0 +1,15 @@
+Telusuri basis data teks lengkap pelaporan perusahaan EDGAR milik Komisi Sekuritas dan Bursa AS (SEC) langsung dari bilah alamat atau popup bilah alat. Menggunakan endpoint publik SEC tanpa akun dan tanpa kunci API.
+
+Fitur utama
+• Pencarian bilah alamat: ketik "edgar" diikuti spasi dan kueri Anda untuk membuka hasil EDGAR atau mempersempit berdasarkan jenis formulir.
+• Popup pencarian cepat: masukkan kata kunci atau frasa bertanda kutip, pilih chip formulir SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K), dan atur rentang tanggal pelaporan.
+• Operator kueri langsung di bilah alamat:
+  - form:10-K / forms:10-K,8-K — membatasi hasil ke satu atau beberapa kode formulir SEC
+  - cik:0000320193 — memfilter berdasarkan nomor CIK emiten
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — membatasi tanggal pelaporan dalam format YYYY-MM-DD
+  - "revenue recognition" — mencari kecocokan frasa persis di dalam isi laporan
+• Kepatuhan akses wajar SEC: opsi email kontak untuk header User-Agent yang hanya disimpan secara lokal di browser Anda.
+
+Catatan bahasa dokumen: laporan di SEC EDGAR diindeks dalam bahasa asli penyampaiannya (terutama bahasa Inggris). Gunakan istilah keuangan berbahasa Inggris saat mencari teks lengkap.
+
+Privasi & penafian: Hanya terhubung ke sec.gov dan efts.sec.gov tanpa telemetri atau pelacakan. Ekstensi independen, tidak berafiliasi dengan U.S. SEC.

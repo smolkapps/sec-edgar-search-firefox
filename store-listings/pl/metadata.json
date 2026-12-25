@@ -1,0 +1,16 @@
+{
+  "locale": "pl",
+  "bcp47": "pl",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "Wyszukiwarka SEC EDGAR",
+  "summary": "Przeszukuj pełnotekstowo raporty SEC EDGAR z paska adresu (wpisz „edgar”) lub okna podręcznego przez publiczne API SEC.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

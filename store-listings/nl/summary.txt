@@ -1,0 +1,1 @@
+Doorzoek Amerikaanse SEC EDGAR-deponeringen in volledige tekst via de adresbalk (typ "edgar") of de pop-up zonder API-sleutel.

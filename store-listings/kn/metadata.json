@@ -1,0 +1,16 @@
+{
+  "locale": "kn",
+  "bcp47": "kn",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR ಹುಡುಕಾಟ",
+  "summary": "ವಿಳಾಸ ಪಟ್ಟಿ (\"edgar\" ಟೈಪ್ ಮಾಡಿ) ಅಥವಾ ಪಾಪ್‌ಅಪ್ ಮೂಲಕ ಯುಎಸ್ SEC EDGAR ಫೈಲಿಂಗ್‌ಗಳಲ್ಲಿ ಪೂರ್ಣ-ಪಠ್ಯ ಹುಡುಕಿ.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

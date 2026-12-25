@@ -1,0 +1,15 @@
+Hae Yhdysvaltain arvopaperimarkkinavalvojan (SEC) EDGAR-tietokannan yhtiöilmoituksia kokotekstihaulla suoraan osoiteriviltä tai työkalupalkin ponnahdusikkunasta. Käyttää SEC:n julkisia rajapintoja ilman tiliä tai API-avainta.
+
+Keskeiset ominaisuudet
+• Osoiterivihaku: kirjoita "edgar", välilyönti ja hakuehto avataksesi EDGAR-tulokset tai rajataksesi haun yhdellä napsautuksella lomaketyyppiin.
+• Ponnahdusikkunahaku: syötä hakusanoja tai tarkkoja fraaseja lainausmerkeissä, suodata yleisillä SEC-lomakkeilla (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) ja rajaa päivämääräväli.
+• Osoiterivin hakuoperaattorit:
+  - form:10-K / forms:10-K,8-K — rajaa yhteen tai useampaan SEC-lomakekoodiin
+  - cik:0000320193 — suodata yhtiön CIK-tunnisteella
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — rajaa jättöpäivämäärät muodossa YYYY-MM-DD
+  - "revenue recognition" — hae tarkkaa sanamuotoa asiakirjatekstistä
+• SEC Fair Access -käytäntö: vapaaehtoinen yhteyssähköposti User-Agent-otsakkeeseen, tallennetaan ainoastaan paikallisesti selaimeen.
+
+Huomautus kielestä: SEC EDGAR -asiakirjat on indeksoitu alkuperäisellä kielellään (pääosin englanniksi). Käytä kokotekstihaussa englanninkielisiä talous- ja tilinpäätöstermejä.
+
+Tietosuoja ja vastuuvapaus: Yhteydet muodostetaan vain osoitteisiin sec.gov ja efts.sec.gov ilman analytiikkaa. Riippumaton laajennus, ei sidoksissa Yhdysvaltain SEC:hen.

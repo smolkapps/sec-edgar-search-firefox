@@ -1,0 +1,1 @@
+Cerca a testo intero nei depositi SEC EDGAR dalla barra degli indirizzi (digita "edgar") o dal popup tramite API pubbliche.

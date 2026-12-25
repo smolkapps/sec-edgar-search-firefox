@@ -1,0 +1,15 @@
+Doorzoek de volledige tekst van deponeringen in de Amerikaanse SEC EDGAR-database rechtstreeks vanuit de adresbalk of via de werkbalk-pop-up. Werkt met de openbare SEC EDGAR-eindpunten, zonder account of API-sleutel.
+
+Belangrijkste functies
+• Zoeken via de adresbalk: typ "edgar" gevolgd door een spatie en je zoekopdracht om resultaten op EDGAR te openen of direct op formulier te filteren.
+• Zoekvenster in de werkbalk: voer trefwoorden of exacte zinsdelen in, filter op veelgebruikte SEC-formulieren (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) en stel een datumbereik in.
+• Zoekoperatoren in de adresbalk:
+  - form:10-K / forms:10-K,8-K — beperken tot een of meer SEC-formuliercodes
+  - cik:0000320193 — filteren op het CIK-nummer van de onderneming
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — deponeringsdatums begrenzen in YYYY-MM-DD-notatie
+  - "revenue recognition" — zoeken op een exacte woordcombinatie in het verslag
+• SEC Fair Access-ondersteuning: optioneel e-mailadres voor de User-Agent-header, uitsluitend opgeslagen in je eigen browser.
+
+Taal van verslagen: SEC EDGAR-documenten zijn geïndexeerd in de oorspronkelijke indieningstaal (overwegend Engels). Gebruik Engelse financiële termen voor tekstzoekopdrachten.
+
+Privacy & kennisgeving: Maakt uitsluitend verbinding met sec.gov en efts.sec.gov zonder tracking of telemetrie. Onafhankelijke extensie, niet gelieerd aan de Amerikaanse SEC.

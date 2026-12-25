@@ -1,0 +1,15 @@
+ABD Menkul Kıymetler ve Borsa Komisyonu (SEC) EDGAR tam metin bildirim veritabanında doğrudan adres çubuğundan veya araç çubuğu açılır penceresinden arama yapın. Kamuya açık SEC uç noktalarını kullanır; hesap veya API anahtarı gerektirmez.
+
+Temel özellikler
+• Adres çubuğu araması: "edgar" yazıp boşluk bırakarak sorgunuzu girin; EDGAR sonuçlarını açın veya tek tıkla form filtreleri uygulayın.
+• Açılır arama penceresi: anahtar kelimeler veya tırnak içinde tam ifadeler girin, sık kullanılan SEC formlarını (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) seçin ve tarih aralığı belirleyin.
+• Adres çubuğu sorgu operatörleri:
+  - form:10-K / forms:10-K,8-K — sonuçları bir veya birden fazla SEC form koduyla sınırlandırın
+  - cik:0000320193 — şirketin CIK numarasıyla filtreleyin
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — YYYY-MM-DD biçiminde bildirim tarih aralığı belirleyin
+  - "revenue recognition" — rapor metninde tam ifade eşleşmesi arayın
+• SEC adil erişim uyumu: User-Agent başlığı için yalnızca tarayıcınızda yerel olarak saklanan isteğe bağlı iletişim e-postası.
+
+Belge dili notu: SEC EDGAR bildirimleri sunulduğu özgün dilde (çoğunlukla İngilizce) dizine eklenir. Tam metin aramalarında İngilizce finans ve muhasebe terimleri kullanın.
+
+Gizlilik ve yasal uyarı: Yalnızca sec.gov ve efts.sec.gov adreslerine bağlanır; izleme veya telemetri içermez. Bağımsız bir araçtır, ABD SEC ile bağlantılı değildir.

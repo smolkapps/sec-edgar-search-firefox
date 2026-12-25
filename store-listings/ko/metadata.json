@@ -1,0 +1,16 @@
+{
+  "locale": "ko",
+  "bcp47": "ko",
+  "policy_revision": "2026-12-25-public-edgar-v1",
+  "name": "SEC EDGAR 검색",
+  "summary": "주소창(\"edgar\" 입력)이나 팝업에서 미국 SEC EDGAR 공시 서류 원문을 바로 검색합니다. API 키 불필요.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}
