@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
 import {
+  COMMON_FORMS,
   normalizeForms,
   normalizeCik,
   isRealIsoDate,
@@ -12,7 +13,15 @@ import {
   buildFilingIndexUrl,
   FTS_API,
   FTS_UI,
+  EDGAR_MIN_DATE,
 } from "../src/lib/edgar";
+
+describe("COMMON_FORMS", () => {
+  it("uses real SEC form 424B5 instead of non-existent 424B", () => {
+    expect(COMMON_FORMS).toContain("424B5");
+    expect(COMMON_FORMS as readonly string[]).not.toContain("424B");
+  });
+});
 
 describe("normalizeForms", () => {
   it("returns undefined for nullish", () => {
@@ -70,6 +79,20 @@ describe("buildSearchApiUrl", () => {
     expect(u.searchParams.get("q")).toBe('"climate change"');
     expect(u.searchParams.get("forms")).toBe("10-K");
   });
+  it("expands SC 13D and SC 13G aliases to include post-2024 SCHEDULE 13D/13G forms", () => {
+    const u13d = new URL(buildSearchApiUrl({ q: "shares", forms: ["SC 13D"] }));
+    expect(u13d.searchParams.get("forms")).toBe("SC 13D,SCHEDULE 13D");
+    const u13g = new URL(buildSearchApiUrl({ q: "shares", forms: ["SC 13G", "SC 13D/A"] }));
+    expect(u13g.searchParams.get("forms")).toBe("SC 13G,SCHEDULE 13G,SC 13D/A,SCHEDULE 13D/A");
+  });
+  it("normalizes reversed date ranges so startdt <= enddt", () => {
+    const u = new URL(
+      buildSearchApiUrl({ q: "x", startdt: "2024-12-31", enddt: "2024-01-01" })
+    );
+    expect(u.searchParams.get("dateRange")).toBe("custom");
+    expect(u.searchParams.get("startdt")).toBe("2024-01-01");
+    expect(u.searchParams.get("enddt")).toBe("2024-12-31");
+  });
   it("adds dateRange=custom when dates are present", () => {
     const url = buildSearchApiUrl({
       q: "x",
@@ -81,10 +104,22 @@ describe("buildSearchApiUrl", () => {
     expect(u.searchParams.get("enddt")).toBe("2024-03-31");
     expect(u.searchParams.get("dateRange")).toBe("custom");
   });
-  it("ignores malformed dates", () => {
-    const url = buildSearchApiUrl({ q: "x", startdt: "garbage" });
+  it("pairs one-sided startdt or enddt with a default bound so SEC applies dateRange=custom", () => {
+    const startOnly = new URL(buildSearchApiUrl({ q: "x", startdt: "2024-01-01" }));
+    expect(startOnly.searchParams.get("dateRange")).toBe("custom");
+    expect(startOnly.searchParams.get("startdt")).toBe("2024-01-01");
+    expect(startOnly.searchParams.get("enddt")).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+
+    const endOnly = new URL(buildSearchApiUrl({ q: "x", enddt: "2020-12-31" }));
+    expect(endOnly.searchParams.get("dateRange")).toBe("custom");
+    expect(endOnly.searchParams.get("startdt")).toBe(EDGAR_MIN_DATE);
+    expect(endOnly.searchParams.get("enddt")).toBe("2020-12-31");
+  });
+  it("ignores malformed or impossible calendar dates", () => {
+    const url = buildSearchApiUrl({ q: "x", startdt: "garbage", enddt: "2023-02-29" });
     const u = new URL(url);
     expect(u.searchParams.has("startdt")).toBe(false);
+    expect(u.searchParams.has("enddt")).toBe(false);
     expect(u.searchParams.has("dateRange")).toBe(false);
   });
   it("normalizes ciks", () => {
@@ -100,16 +135,47 @@ describe("buildSearchApiUrl", () => {
 });
 
 describe("buildSearchPageUrl", () => {
-  it("builds the hash-routed FTS SPA URL", () => {
-    const url = buildSearchPageUrl({ q: '"net loss"', forms: ["10-Q"] });
+  it("builds the hash-routed FTS SPA URL using %20 encoding (not +)", () => {
+    const url = buildSearchPageUrl({
+      q: '"net loss"',
+      forms: ["DEF 14A"],
+      startdt: "2024-01-01",
+    });
     expect(url.startsWith(FTS_UI + "#/")).toBe(true);
     const hash = url.split("#/")[1];
+    expect(hash).not.toContain("+");
+    expect(hash).toContain("q=%22net%20loss%22");
+    expect(hash).toContain("category=custom");
+    expect(hash).toContain("forms=DEF%2014A");
+    expect(hash).toContain("dateRange=custom");
+    expect(hash).toContain("startdt=2024-01-01");
     const params = new URLSearchParams(hash);
     expect(params.get("q")).toBe('"net loss"');
-    expect(params.get("forms")).toBe("10-Q");
+    expect(params.get("forms")).toBe("DEF 14A");
+    expect(params.get("enddt")).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   });
-  it("throws on empty query", () => {
+  it("supports filter-only searches without q", () => {
+    const url = buildSearchPageUrl({
+      q: "",
+      forms: ["10-K"],
+      ciks: ["320193"],
+    });
+    const hash = url.split("#/")[1];
+    const params = new URLSearchParams(hash);
+    expect(params.get("q")).toBeNull();
+    expect(params.get("category")).toBe("custom");
+    expect(params.get("forms")).toBe("10-K");
+    expect(params.get("ciks")).toBe("0000320193");
+  });
+  it("expands SC 13D / SC 13G aliases in the SPA hash URL", () => {
+    const url = buildSearchPageUrl({ q: "shares", forms: ["SC 13D"] });
+    const params = new URLSearchParams(url.split("#/")[1]);
+    expect(params.get("category")).toBe("custom");
+    expect(params.get("forms")).toBe("SC 13D,SCHEDULE 13D");
+  });
+  it("throws when both query and structured filters are empty", () => {
     expect(() => buildSearchPageUrl({ q: "" })).toThrow(/empty/);
+    expect(() => buildSearchPageUrl({ q: "   ", startdt: "2023-02-29" })).toThrow(/empty/);
   });
 });
 
@@ -128,17 +194,102 @@ describe("parseCommand", () => {
     expect(p.q).toBe("buyback");
     expect(p.forms).toEqual(["10-K", "8-K"]);
   });
-  it("extracts forms: csv operator", () => {
+  it("extracts forms: csv operator including multi-word SEC forms", () => {
     const p = parseCommand("dividend forms:10-K,DEF 14A");
-    // "DEF" then "14A" split — only 10-K and DEF survive as tokens; verify 10-K present
-    expect(p.forms).toContain("10-K");
+    expect(p.q).toBe("dividend");
+    expect(p.forms).toEqual(["10-K", "DEF 14A"]);
   });
-  it("extracts cik: and dates", () => {
+  it("extracts unquoted multi-word SEC form codes without leaking suffix into q", () => {
+    expect(parseCommand("merger form:DEF 14A")).toEqual({
+      q: "merger",
+      forms: ["DEF 14A"],
+    });
+    expect(parseCommand("activist form:SC 13D/A form:SC 13G")).toEqual({
+      q: "activist",
+      forms: ["SC 13D/A", "SC 13G"],
+    });
+    expect(parseCommand("activist form:SCHEDULE 13D form:NT 10-K")).toEqual({
+      q: "activist",
+      forms: ["SCHEDULE 13D", "NT 10-K"],
+    });
+    expect(parseCommand("forms:DEF 14A,SC 13D")).toEqual({
+      q: "",
+      forms: ["DEF 14A", "SC 13D"],
+    });
+    expect(parseCommand("buyback forms:10-K, 8-K")).toEqual({
+      q: "buyback",
+      forms: ["10-K", "8-K"],
+    });
+    expect(parseCommand("buyback forms:10-K, DEF 14A")).toEqual({
+      q: "buyback",
+      forms: ["10-K", "DEF 14A"],
+    });
+  });
+  it("extracts quoted form operator values including multi-form and mixed comma lists", () => {
+    expect(parseCommand('merger form:"DEF 14A"')).toEqual({
+      q: "merger",
+      forms: ["DEF 14A"],
+    });
+    expect(parseCommand('merger form:"DEF 14A",10-K')).toEqual({
+      q: "merger",
+      forms: ["DEF 14A", "10-K"],
+    });
+    expect(parseCommand('merger form:"DEF 14A", 10-K')).toEqual({
+      q: "merger",
+      forms: ["DEF 14A", "10-K"],
+    });
+    expect(parseCommand('merger form:"DEF 14A","SC 13D"')).toEqual({
+      q: "merger",
+      forms: ["DEF 14A", "SC 13D"],
+    });
+    expect(parseCommand('merger form:"DEF 14A", "SC 13D"')).toEqual({
+      q: "merger",
+      forms: ["DEF 14A", "SC 13D"],
+    });
+    expect(parseCommand('merger form:"DEF 14A",SC 13D')).toEqual({
+      q: "merger",
+      forms: ["DEF 14A", "SC 13D"],
+    });
+    expect(parseCommand('merger form:10-K,"DEF 14A"')).toEqual({
+      q: "merger",
+      forms: ["10-K", "DEF 14A"],
+    });
+    expect(parseCommand('dividend forms:"10-K, DEF 14A"')).toEqual({
+      q: "dividend",
+      forms: ["10-K", "DEF 14A"],
+    });
+  });
+  it("does not swallow ordinary search words after a trailing comma on form:", () => {
+    expect(parseCommand("form:10-K, revenue recognition")).toEqual({
+      q: "revenue recognition",
+      forms: ["10-K"],
+    });
+    expect(parseCommand('form:10-K, "revenue recognition"')).toEqual({
+      q: '"revenue recognition"',
+      forms: ["10-K"],
+    });
+  });
+  it("does not swallow unrelated search words after a prefix token", () => {
+    expect(parseCommand("form:DEF merger")).toEqual({
+      q: "merger",
+      forms: ["DEF"],
+    });
+  });
+  it("extracts cik: (single and comma-separated) and dates", () => {
     const p = parseCommand("goodwill cik:320193 after:2023-01-01 before:2024-01-01");
     expect(p.q).toBe("goodwill");
     expect(p.ciks).toEqual(["0000320193"]);
     expect(p.startdt).toBe("2023-01-01");
     expect(p.enddt).toBe("2024-01-01");
+
+    expect(parseCommand("buyback cik:320193,789019")).toEqual({
+      q: "buyback",
+      ciks: ["0000320193", "0000789019"],
+    });
+    expect(parseCommand("buyback cik:320193, 789019")).toEqual({
+      q: "buyback",
+      ciks: ["0000320193", "0000789019"],
+    });
   });
   it("ignores malformed operator dates but keeps the query", () => {
     const p = parseCommand("merger after:nope");
@@ -158,10 +309,13 @@ describe("parseCommand", () => {
 });
 
 describe("extractTicker", () => {
-  it("pulls ticker before the CIK group", () => {
+  it("pulls single and multi-class tickers before the CIK group", () => {
     expect(extractTicker("Apple Inc.  (AAPL)  (CIK 0000320193)")).toBe("AAPL");
     expect(extractTicker("MURPHY OIL CORP  (MUR)  (CIK 0000717423)")).toBe(
       "MUR"
+    );
+    expect(extractTicker("MOOG INC.  (MOG-A, MOG-B)  (CIK 0000067887)")).toBe(
+      "MOG-A, MOG-B"
     );
   });
   it("returns null when there's no ticker", () => {
@@ -175,7 +329,7 @@ describe("URL builders", () => {
     expect(cikToArchivesPath("0000320193")).toBe("320193");
     expect(cikToArchivesPath("320193")).toBe("320193");
   });
-  it("buildDocumentUrl assembles the archives path", () => {
+  it("buildDocumentUrl assembles the archives path and optional xsl segment", () => {
     const url = buildDocumentUrl(
       "0000320193",
       "0000320193-24-000123",
@@ -183,6 +337,15 @@ describe("URL builders", () => {
     );
     expect(url).toBe(
       "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20231230.htm"
+    );
+    const xslUrl = buildDocumentUrl(
+      "0000320193",
+      "0000320193-24-000123",
+      "form4.xml",
+      "xslF345X06"
+    );
+    expect(xslUrl).toBe(
+      "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/xslF345X06/form4.xml"
     );
   });
   it("buildFilingIndexUrl assembles the index path", () => {

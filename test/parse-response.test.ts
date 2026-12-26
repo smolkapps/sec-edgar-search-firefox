@@ -27,8 +27,9 @@ const tickers: unknown = JSON.parse(
 describe("parseSearchResponse (live fixture)", () => {
   const result = parseSearchResponse(fts);
 
-  it("reads the real total hit count", () => {
+  it("reads the real total hit count and relation", () => {
     expect(result.total).toBe(2525);
+    expect(result.totalRelation).toBe("eq");
   });
 
   it("parses every hit in the fixture", () => {
@@ -67,7 +68,54 @@ describe("parseSearchResponse (live fixture)", () => {
 
 describe("parseSearchResponse (degenerate inputs)", () => {
   it("returns empty result for an empty object", () => {
-    expect(parseSearchResponse({})).toEqual({ total: 0, hits: [] });
+    expect(parseSearchResponse({})).toEqual({
+      total: 0,
+      totalRelation: "eq",
+      hits: [],
+    });
+  });
+  it("preserves gte totalRelation when SEC caps results at 10,000", () => {
+    const r = parseSearchResponse({
+      hits: { total: { value: 10000, relation: "gte" }, hits: [] },
+    });
+    expect(r.total).toBe(10000);
+    expect(r.totalRelation).toBe("gte");
+  });
+  it("inserts _source.xsl into Form 4 / 13F-HR document URLs and ignores invalid xsl", () => {
+    const r = parseSearchResponse({
+      hits: {
+        total: { value: 2, relation: "eq" },
+        hits: [
+          {
+            _id: "0001193125-26-000001:form4.xml",
+            _source: {
+              ciks: ["0000320193"],
+              display_names: ["MOOG INC.  (MOG-A, MOG-B)  (CIK 0000067887)"],
+              form: "4",
+              file_date: "2026-04-01",
+              xsl: "xslF345X06",
+            },
+          },
+          {
+            _id: "0001193125-26-000002:bad.xml",
+            _source: {
+              ciks: ["0000320193"],
+              display_names: ["Apple Inc.  (AAPL)  (CIK 0000320193)"],
+              form: "4",
+              file_date: "2026-04-01",
+              xsl: "../evil/path",
+            },
+          },
+        ],
+      },
+    });
+    expect(r.hits[0].documentUrl).toBe(
+      "https://www.sec.gov/Archives/edgar/data/320193/000119312526000001/xslF345X06/form4.xml"
+    );
+    expect(r.hits[0].ticker).toBe("MOG-A, MOG-B");
+    expect(r.hits[1].documentUrl).toBe(
+      "https://www.sec.gov/Archives/edgar/data/320193/000119312526000002/bad.xml"
+    );
   });
   it("tolerates hits with missing _source fields", () => {
     const r = parseSearchResponse({

@@ -13,7 +13,7 @@ await build({
   outfile: resolve(root, "dist/background/index.js"),
   bundle: true,
   format: "iife",
-  target: "firefox115",
+  target: ["firefox140", "chrome115"],
   platform: "browser",
   legalComments: "none",
   logLevel: "info",

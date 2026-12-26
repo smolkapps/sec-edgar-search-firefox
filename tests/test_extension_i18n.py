@@ -37,6 +37,7 @@ MANIFEST_PATH = REPO_ROOT / "public" / "manifest.json"
 LOCALES_DIR = REPO_ROOT / "_locales"
 STORE_DIR = REPO_ROOT / "store-listings"
 DIST_DIR = REPO_ROOT / "dist"
+DIST_CHROMIUM_DIR = REPO_ROOT / "dist-chromium"
 
 REQUIRED_LOCALES = {
     "en", "en_GB", "es", "es_419", "pt_BR", "pt_PT", "fr", "de", "it", "nl",
@@ -74,7 +75,7 @@ EXPECTED_SCRIPT_PREFIXES: dict[str, tuple[str, ...]] = {
     "zh_TW": ("CJK",),
 }
 
-BANNED_AI_TELLS = (
+BANNED_PROMO_PHRASES = (
     "delve",
     "supercharge",
     "unleash",
@@ -136,6 +137,20 @@ class ExtensionI18nTest(unittest.TestCase):
         self.assertEqual(
             self.manifest.get("omnibox", {}).get("keyword"),
             "edgar",
+        )
+        self.assertNotIn("tabs", self.manifest.get("permissions", []))
+        self.assertEqual(
+            self.manifest.get("host_permissions"),
+            ["https://efts.sec.gov/*"],
+        )
+        self.assertEqual(
+            self.manifest.get("browser_specific_settings", {})
+            .get("gecko", {})
+            .get("data_collection_permissions"),
+            {
+                "required": ["searchTerms"],
+                "optional": ["personallyIdentifyingInfo"],
+            },
         )
 
         # Every __MSG_<key>__ token in manifest.json must exist in en catalog.
@@ -344,17 +359,21 @@ class ExtensionI18nTest(unittest.TestCase):
                 self.assertEqual(meta.get("summary"), summary_txt)
 
                 lower_blob = f"{name_txt} {summary_txt} {desc_txt}".lower()
-                for banned in BANNED_AI_TELLS:
+                for banned in BANNED_PROMO_PHRASES:
                     self.assertIsNone(
                         re.search(rf"\b{re.escape(banned)}\b", lower_blob),
-                        f"[{loc}] banned AI-tell {banned!r} found in store copy",
+                        f"[{loc}] banned promotional phrase {banned!r} found in store copy",
                     )
 
     def test_dist_bundle_parity_when_built(self) -> None:
         if not (DIST_DIR / "manifest.json").exists():
-            return
+            self.skipTest("dist/ not built; run npm run build first")
         dist_manifest = load_json_strict(DIST_DIR / "manifest.json")
         self.assertEqual(dist_manifest, self.manifest)
+        self.assertEqual(
+            dist_manifest.get("host_permissions"),
+            ["https://efts.sec.gov/*"],
+        )
         dist_locales = sorted(
             p.name for p in (DIST_DIR / "_locales").iterdir() if p.is_dir()
         )
@@ -362,6 +381,25 @@ class ExtensionI18nTest(unittest.TestCase):
         for loc in self.locale_dirs:
             dist_cat = load_json_strict(DIST_DIR / "_locales" / loc / "messages.json")
             self.assertEqual(dist_cat, self.catalogs[loc])
+
+        if not (DIST_CHROMIUM_DIR / "manifest.json").exists():
+            self.skipTest("dist-chromium/ not built; run npm run build first")
+        cr_manifest = load_json_strict(DIST_CHROMIUM_DIR / "manifest.json")
+        self.assertNotIn("browser_specific_settings", cr_manifest)
+        self.assertNotIn("tabs", cr_manifest.get("permissions", []))
+        self.assertEqual(
+            cr_manifest.get("host_permissions"),
+            ["https://efts.sec.gov/*"],
+        )
+        self.assertEqual(
+            cr_manifest.get("background", {}).get("service_worker"),
+            "background/index.js",
+        )
+        self.assertEqual(cr_manifest.get("version"), self.manifest.get("version"))
+        cr_locales = sorted(
+            p.name for p in (DIST_CHROMIUM_DIR / "_locales").iterdir() if p.is_dir()
+        )
+        self.assertEqual(cr_locales, self.locale_dirs)
 
 
 if __name__ == "__main__":

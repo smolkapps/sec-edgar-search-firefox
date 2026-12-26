@@ -12,6 +12,7 @@ import {
   buildSuggestions,
   resolveOpenUrl,
 } from "./omnibox";
+import { isChromiumRuntime } from "../lib/runtime";
 
 // The WebExtension namespace differs by browser; `browser` in Firefox,
 // `chrome` in Chromium. We declare a minimal shape to stay type-safe.
@@ -39,10 +40,12 @@ interface WebExtBrowser {
     };
   };
   tabs: {
-    create(props: { url: string }): Promise<unknown>;
+    create(props: { url: string; active?: boolean }): Promise<unknown>;
     update(props: { url: string }): Promise<unknown>;
   };
 }
+
+const isChromium = isChromiumRuntime();
 
 const api: WebExtBrowser | undefined =
   typeof browser !== "undefined"
@@ -51,19 +54,21 @@ const api: WebExtBrowser | undefined =
       ? chrome
       : undefined;
 
-function init(b: WebExtBrowser): void {
-  b.omnibox.setDefaultSuggestion(buildIdleSuggestion());
+function init(b: WebExtBrowser, escapeMarkup: boolean): void {
+  b.omnibox.setDefaultSuggestion(buildIdleSuggestion(escapeMarkup));
 
   b.omnibox.onInputChanged.addListener((text, suggest) => {
-    const def = buildDefaultSuggestion(text);
-    b.omnibox.setDefaultSuggestion(def ?? buildIdleSuggestion());
-    suggest(buildSuggestions(text));
+    const def = buildDefaultSuggestion(text, escapeMarkup);
+    b.omnibox.setDefaultSuggestion(def ?? buildIdleSuggestion(escapeMarkup));
+    suggest(buildSuggestions(text, escapeMarkup));
   });
 
   b.omnibox.onInputEntered.addListener((text, disposition) => {
     const url = resolveOpenUrl(text);
     if (disposition === "currentTab") {
       void b.tabs.update({ url });
+    } else if (disposition === "newBackgroundTab") {
+      void b.tabs.create({ url, active: false });
     } else {
       void b.tabs.create({ url });
     }
@@ -71,5 +76,5 @@ function init(b: WebExtBrowser): void {
 }
 
 if (api) {
-  init(api);
+  init(api, isChromium);
 }

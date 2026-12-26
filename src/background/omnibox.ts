@@ -14,6 +14,7 @@ import {
   buildSearchPageUrl,
   ParsedCommand,
   COMMON_FORMS,
+  FTS_UI,
 } from "../lib/edgar";
 import { t } from "../lib/i18n";
 
@@ -22,7 +23,11 @@ export interface OmniboxSuggestion {
   description: string; // shown in the dropdown
 }
 
-/** Escape XML entities for omnibox description markup (Firefox uses XML). */
+/**
+ * Escape XML entities for Chromium's omnibox description markup.
+ * Firefox treats omnibox descriptions as plain text and displays entities
+ * literally, so callers only enable escaping on Chromium.
+ */
 export function escapeXml(s: string): string {
   return s
     .replace(/&/g, "&amp;")
@@ -32,10 +37,16 @@ export function escapeXml(s: string): string {
     .replace(/'/g, "&apos;");
 }
 
+function formatDescription(text: string, escapeMarkup: boolean): string {
+  return escapeMarkup ? escapeXml(text) : text;
+}
+
 /** Build the idle default suggestion description shown right after typing `edgar `. */
-export function buildIdleSuggestion(): { description: string } {
+export function buildIdleSuggestion(escapeMarkup = false): {
+  description: string;
+} {
   return {
-    description: escapeXml(t("omniboxIdleHint")),
+    description: formatDescription(t("omniboxIdleHint"), escapeMarkup),
   };
 }
 
@@ -63,14 +74,28 @@ export function describeCommand(parsed: ParsedCommand): string {
  * Build the default suggestion (the highlighted first row) for the current
  * input text. Returns null if there's nothing to search yet.
  */
-export function buildDefaultSuggestion(input: string): {
+export function buildDefaultSuggestion(
+  input: string,
+  escapeMarkup = false
+): {
   description: string;
 } | null {
   const parsed = parseCommand(input);
-  if (!parsed.q && !parsed.forms && !parsed.ciks) return null;
+  if (
+    !parsed.q &&
+    !parsed.forms &&
+    !parsed.ciks &&
+    !parsed.startdt &&
+    !parsed.enddt
+  ) {
+    return null;
+  }
   const summary = describeCommand(parsed);
   return {
-    description: escapeXml(t("omniboxDefaultSuggestion", [summary])),
+    description: formatDescription(
+      t("omniboxDefaultSuggestion", [summary]),
+      escapeMarkup
+    ),
   };
 }
 
@@ -78,7 +103,10 @@ export function buildDefaultSuggestion(input: string): {
  * Build the list of inline suggestions shown beneath the default row.
  * We offer quick form-type narrowings if the user hasn't picked a form yet.
  */
-export function buildSuggestions(input: string): OmniboxSuggestion[] {
+export function buildSuggestions(
+  input: string,
+  escapeMarkup = false
+): OmniboxSuggestion[] {
   const parsed = parseCommand(input);
   if (!parsed.q) return [];
   const out: OmniboxSuggestion[] = [];
@@ -86,7 +114,10 @@ export function buildSuggestions(input: string): OmniboxSuggestion[] {
     for (const form of ["10-K", "10-Q", "8-K", "DEF 14A"]) {
       out.push({
         content: `${input.trim()} form:${form}`,
-        description: escapeXml(t("omniboxNarrowToForm", [form, parsed.q])),
+        description: formatDescription(
+          t("omniboxNarrowToForm", [form, parsed.q]),
+          escapeMarkup
+        ),
       });
     }
   }
@@ -95,14 +126,27 @@ export function buildSuggestions(input: string): OmniboxSuggestion[] {
 
 /**
  * Resolve the URL to open for a committed omnibox input.
- * Falls back to a plain full-text search of the whole string if parsing yields
- * no query (e.g. user typed only operators).
+ * - Empty input opens the EDGAR full-text search landing page.
+ * - Operator-only input (e.g. `form:10-K cik:320193`) opens the filtered view
+ *   without putting raw operator text into `q`.
+ * - Unrecognized-only input (e.g. `after:nope`) falls back to searching the
+ *   trimmed input verbatim.
  */
 export function resolveOpenUrl(input: string): string {
-  const parsed = parseCommand(input);
-  const q = parsed.q || input.trim();
+  const trimmed = (input ?? "").trim();
+  if (!trimmed) return FTS_UI;
+  const parsed = parseCommand(trimmed);
+  const hasFilters = Boolean(
+    parsed.forms?.length ||
+      parsed.ciks?.length ||
+      parsed.startdt ||
+      parsed.enddt
+  );
+  if (!parsed.q && !hasFilters) {
+    return buildSearchPageUrl({ q: trimmed });
+  }
   return buildSearchPageUrl({
-    q,
+    q: parsed.q,
     forms: parsed.forms,
     ciks: parsed.ciks,
     startdt: parsed.startdt,

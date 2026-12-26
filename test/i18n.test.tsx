@@ -171,7 +171,7 @@ describe("WebExtension i18n runtime bridge", () => {
     expect(document.documentElement.dir).toBe("ltr");
   });
 
-  it("escapes XML special characters in localized omnibox descriptions", () => {
+  it("keeps plain text by default (Firefox) and escapes XML entities on Chromium", () => {
     g.browser = {
       i18n: {
         getMessage: (key: string, subs?: string | string[]) => {
@@ -184,12 +184,19 @@ describe("WebExtension i18n runtime bridge", () => {
       },
     };
     expect(buildIdleSuggestion().description).toBe(
+      'Search R&D <10-K> "filings"'
+    );
+    expect(buildIdleSuggestion(true).description).toBe(
       "Search R&amp;D &lt;10-K&gt; &quot;filings&quot;"
     );
     expect(buildDefaultSuggestion("M&A")?.description).toContain(
+      "SEC & EDGAR"
+    );
+    expect(buildDefaultSuggestion("M&A")?.description).not.toContain("&amp;");
+    expect(buildDefaultSuggestion("M&A", true)?.description).toContain(
       "SEC &amp; EDGAR"
     );
-    expect(buildDefaultSuggestion("M&A")?.description).toContain("M&amp;A");
+    expect(buildDefaultSuggestion("M&A", true)?.description).toContain("M&amp;A");
   });
 
   it("renders popup and omnibox cleanly across the 5 structural canary catalogs (en, de, ja, ar, my)", () => {

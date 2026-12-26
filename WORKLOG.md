@@ -1,46 +1,46 @@
-# WORKLOG — SEC EDGAR Search (Firefox / WebExtension)
+# WORKLOG — SEC EDGAR Search (WebExtension)
 
 ## Goal
 
-Execute full global WebExtension localization (`_locales/<locale>/messages.json` + `store-listings/<locale>/`) and deterministic CI verification (`tests/test_extension_i18n.py`) for `sec-edgar-search-firefox`, adhering to the Modular Cross-Portfolio App & Store Localization Playbook (Adapter E: Browser Extensions) and the UI/copy restraint guidelines.
+Maintain and release `sec-edgar-search-firefox` (Firefox MV3 and Chromium MV3) with accurate SEC EDGAR full-text query behavior, minimal permissions, 50-locale UI support, and deterministic build/test verification.
 
 ## Actions & Results
 
-1. **Codebase & Layer-1 Semantics Audit**
-   - Inspected `public/manifest.json`, `src/popup/{App.tsx,main.tsx,index.html,styles.css}`, `src/background/{index.ts,omnibox.ts}`, `src/lib/{edgar.ts,client.ts}`, `scripts/{build-background.mjs,finalize.mjs,zip.mjs}`, and existing Vitest unit tests (`70/70` baseline pass).
-   - Identified that the original hardcoded `manifest.json` `description` was 144 characters (exceeding Chrome Web Store / AMO's 132-character limit) and that `.meta .idx` used physical `margin-left: auto` rather than logical RTL-safe CSS.
-   - Separated localizable human UI copy (29 message keys) from immutable SEC EDGAR protocol tokens (`edgar` omnibox keyword, `form:`, `forms:`, `cik:`, `after:YYYY-MM-DD`, `before:YYYY-MM-DD`, `CIK`, `User-Agent`, `HTTP`, and filing form codes `10-K`, `10-Q`, `8-K`, `S-1`, `DEF 14A`, `13F-HR`, `4`, `3`, `SC 13D`, `SC 13G`, `424B`, `20-F`, `6-K`).
+### v1.0.0 — Global WebExtension Localization & Verification
+- Wired `_locales/<locale>/messages.json` across 50 WebExtension locales (46 languages, including `my` and RTL locales `ar`/`he`) with `src/lib/i18n.ts`, `data-i18n*` hydration, `Intl.NumberFormat` locale normalization, and logical RTL-safe CSS.
+- Generated localized Firefox Add-ons (AMO) listing drafts under `store-listings/<locale>/` with `policy_revision.json` parity.
+- Added `tests/test_extension_i18n.py` and `test/i18n.test.tsx` covering duplicate-free JSON, 100% key/placeholder parity across all 50 locales, character budgets (`<= 45` name / `<= 132` summary), technical operator preservation, ASCII digits, script purity, and built-bundle parity.
 
-2. **WebExtension i18n Wiring (`manifest.json`, `src/lib/i18n.ts`, Popup, Omnibox, Build)**
-   - Updated `public/manifest.json` to set `"default_locale": "en"`, `"name": "__MSG_appName__"`, `"description": "__MSG_appDesc__"`, and `"action.default_title": "__MSG_actionTitle__"`.
-   - Added `src/lib/i18n.ts` bridging `browser.i18n.getMessage` / `chrome.i18n.getMessage` with single-pass `$PLACEHOLDER$` & `$1`..`$9` fallback resolution against `_locales/en/messages.json` (preserving literal `$` characters inside user queries such as `"$100M"`), `applyDataI18n` DOM hydration (`data-i18n`, `data-i18n-placeholder`, `data-i18n-title`, `data-i18n-aria-label`), `Intl.NumberFormat` locale tag normalization (`es_419` -> `es-419`), and `<html lang dir>` RTL detection (`ar`, `he`, `fa`, `ur`).
-   - Wired `src/popup/index.html`, `src/popup/main.tsx`, `src/popup/App.tsx`, `src/background/omnibox.ts` (with `escapeXml` applied after message substitution so Firefox's XML omnibox parser stays safe across all localized punctuation), and `src/background/index.ts`.
-   - Updated `src/popup/styles.css` to use logical `margin-inline-start: auto`, `dir="ltr"` isolation on form chips, dates, tickers, and email input, comfortable `1.4–1.45` vertical line height for tall scripts (`my`, `th`, Indic), and `flex-wrap: wrap` for `+35%` horizontal expansion (`de`, `ru`, `el`, `fi`, `ta`, `ml`).
-   - Updated `scripts/finalize.mjs` to copy `_locales/` into `dist/_locales/` and assert `default_locale === "en"` and `dist/_locales/en/messages.json` presence during every build.
+### v1.1.0 — SEC API/URL Fixes, Dual-Browser Packaging, Permissions & UI Polish
+- **SEC fair-access User-Agent & retry (`src/lib/client.ts`):** Replaced the default GitHub-URL `User-Agent` (which `efts.sec.gov` rejected with HTTP 403) with `SEC-EDGAR-Search/1.1 hello@smolkapps.com`, restricted custom contact emails to printable ASCII so `Headers` cannot throw `TypeError`, and added one abort-aware retry (`650ms` backoff) for transient 5xx responses.
+- **SEC query, form-alias, XSL, and date fixes (`src/lib/edgar.ts`):**
+  - Switched hash-routed SPA URLs (`buildSearchPageUrl`) to `%20` percent-encoding with `category=custom` for form filters.
+  - Auto-paired one-sided `startdt`/`enddt` bounds (`2001-01-01` or today) and normalized reversed ranges so SEC applies `dateRange=custom`.
+  - Expanded `SC 13D`, `SC 13G`, `SC 13D/A`, and `SC 13G/A` to include SEC's post-December-2024 `SCHEDULE 13D`/`SCHEDULE 13G` XML form names.
+  - Added multi-word SEC form parsing (`DEF 14A`, `SC 13D`, `SCHEDULE 13D`, `NT 10-K`), comma-space lists (`forms:10-K, 8-K`), and quoted form lists (`form:"DEF 14A",10-K`).
+  - Inserted `_source.xsl` into Form 4 / 13F-HR document URLs so links open SEC's rendered HTML view instead of raw XML.
+  - Preserved `hits.total.relation` (`"eq" | "gte"`) so capped results display `10,000+` and extracted multi-ticker parentheticals (`MOG-A, MOG-B`).
+  - Replaced the non-existent `424B` quick chip with `424B5`.
+- **Omnibox, popup & permissions (`src/background/`, `src/popup/`, `public/manifest.json`):**
+  - Kept omnibox descriptions as plain text on Firefox (avoiding literal `&quot;`/`&amp;`) while XML-escaping on Chromium.
+  - Dropped unused `tabs` permission and unused `https://www.sec.gov/*` host permission (only `https://efts.sec.gov/*` remains).
+  - Updated Firefox `strict_min_version` to `140.0` with `data_collection_permissions: { required: ["searchTerms"], optional: ["personallyIdentifyingInfo"] }` and requested optional email consent non-blockingly on submit (running immediately with `DEFAULT_UA` and recording the prompt so declined users are not re-prompted).
+  - Hid the contact-email setting on Chromium where custom `User-Agent` headers are dropped in `fetch()` (Chromium issue 571722).
+  - Regenerated crisp `16`/`32`/`48`/`96`/`128` PNG icons from `public/icons/icon.svg`, added light mode (`prefers-color-scheme: light`), removed horizontal overflow, cleared stale hits on search errors, guarded empty document/index URLs, and removed decorative warning emoji.
+- **Dual-browser packaging (`scripts/`):** Updated `scripts/build-background.mjs` (`firefox140`, `chrome115`), `scripts/finalize.mjs` (`dist/` Firefox MV3 + `dist-chromium/` Chromium MV3), and `scripts/zip.mjs` (version verification + `web-ext-artifacts/SHA256SUMS.txt`).
+- **Runtime detection (`src/lib/runtime.ts`):** Separated Firefox (`moz-extension:`) and Chromium (`chrome-extension:`) via `runtime.getURL("")` / `location.protocol` because modern Chromium builds expose `globalThis.browser` alongside `chrome`.
 
-3. **50-Locale Catalog & Storefront Metadata Generation**
-   - Generated `_locales/<locale>/messages.json` across 50 global WebExtension locales (all 45 required locales including Burmese `my`, plus `bg`, `et`, `fil`, `lt`, `lv`):
-     `ar`, `bg`, `bn`, `ca`, `cs`, `da`, `de`, `el`, `en`, `en_GB`, `es`, `es_419`, `et`, `fi`, `fil`, `fr`, `gu`, `he`, `hi`, `hr`, `hu`, `id`, `it`, `ja`, `kn`, `ko`, `lt`, `lv`, `ml`, `mr`, `ms`, `my`, `nl`, `no`, `pl`, `pt_BR`, `pt_PT`, `ro`, `ru`, `sk`, `sl`, `sv`, `ta`, `te`, `th`, `tr`, `uk`, `vi`, `zh_CN`, `zh_TW`.
-   - Generated matching localized store listings under `store-listings/<locale>/{name.txt,summary.txt,description.txt,metadata.json}` and `store-listings/policy_revision.json` (`policy_revision: "2026-12-25-public-edgar-v1"`), documenting Layer-1 filing language honesty (SEC EDGAR filings are indexed primarily in their original English text), local-only `User-Agent` email storage, and SEC non-affiliation.
+## Verification (v1.1.0)
 
-4. **Verification Suite (`tests/test_extension_i18n.py` & `test/i18n.test.tsx`)**
-   - Added `tests/test_extension_i18n.py` (`npm run test:i18n`) verifying strict duplicate-free JSON, `"default_locale": "en"`, 45+ locale coverage including `my`, 100% key and placeholder parity across all 50 locales (1,450 message entries), `len(appName) <= 45` & `len(appDesc) <= 132` in both Unicode code points and UTF-16 code units, technical operator preservation, ASCII numeral integrity, Unicode script purity, store-listing `policy_revision` parity, and `dist/` bundle parity.
-   - Added `test/i18n.test.tsx` covering Firefox/Chromium `i18n` bridge priority, literal `$` safety in substitutions, `data-i18n*` DOM hydration, RTL document direction, XML escaping in omnibox descriptions, and full popup + omnibox rendering across the 5 structural canary catalogs (`en`, `de`, `ja`, `ar`, `my`).
-
-## Decisions & Rationale
-
-- **Single-pass template tokenization in `formatCatalogMessage`:** Prevents user queries containing `$100M` from being re-parsed as positional `$100` placeholders after named `$QUERY$` substitution.
-- **Canonical `_locales/` at repository root copied by `scripts/finalize.mjs` into `dist/_locales/`:** Eliminates duplicate checked-in locale trees while ensuring both unpacked `dist/` and `web-ext-artifacts/*.zip` have `_locales/` at the WebExtension package root.
-- **Layer-1 capability honesty in localized store descriptions:** Every non-English store listing explicitly notes that SEC EDGAR filings are indexed in their original submitted text (primarily English), preventing user confusion when searching localized UI against English regulatory filings.
-
-## Current State & Verification
-
-- `npm run typecheck` — PASS (0 TypeScript errors)
-- `npm test` — PASS (6 test files, 79/79 Vitest tests)
-- `npm run test:i18n` — PASS (7/7 Python `unittest` checks across 50 locales)
-- `npm run build` — PASS (`dist/` verified with `manifest.json`, `_locales/`, `background/index.js`, `popup/`, `icons/`)
-- `npm run zip` — PASS (`web-ext-artifacts/sec-edgar-search-firefox-1.0.0.zip`, 59 files)
+- `npm run typecheck` — PASS (0 errors)
+- `npm test` — PASS (6 test files, 109/109 Vitest tests)
+- `npm run build` — PASS (`dist/` Firefox MV3 and `dist-chromium/` Chromium MV3 verified)
+- `npm run test:i18n` — PASS (7/7 Python checks across 50 locales, manifests, and built bundles)
+- `npm run zip` — PASS (`sec-edgar-search-firefox-1.1.0.zip`, `sec-edgar-search-chromium-1.1.0.zip`, `SHA256SUMS.txt` verified)
+- `web-ext@9.1.0 lint --source-dir=dist` — PASS (0 errors, 0 notices; 2 standard React DOM `innerHTML` warnings)
+- Live browser checks — Chromium 159 MV3 live popup searches (`10-K`, `DEF 14A`, `SC 13D` -> `SCHEDULE 13D/A`, Form `4` XSL HTML HTTP 200, hidden Chromium contact-email disclosure, dark/light screenshots, 320px RTL zero overflow) and Gecko 156 live temporary add-on install, toolbar popup render, non-blocking search during consent prompt, and native Allow/Deny consent flows passed.
 
 ## Next Steps
 
-- Submit the packaged `web-ext-artifacts/sec-edgar-search-firefox-1.0.0.zip` and per-locale `store-listings/<locale>/` metadata to Firefox Add-ons (AMO) and, if targeting Chromium browsers, add a Chromium `background.service_worker` manifest variant using the same `_locales/` tree.
+- Complete independent pre-release review and publish `v1.1.0` on GitHub Releases.
+- Refresh all 50 `store-listings/` drafts atomically before any future Firefox Add-ons (AMO) or Chrome Web Store submission.
