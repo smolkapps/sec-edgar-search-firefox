@@ -1,7 +1,7 @@
 {
   "appName": {
     "message": "SEC EDGAR Search",
-    "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
+    "description": "Extension name shown in browser add-on manager, store listing, and pop-up header (max 45 characters)."
   },
   "appDesc": {
     "message": "Search US SEC EDGAR full-text and company filings from the address bar (type \"edgar\") or pop-up via public SEC endpoints.",
@@ -17,7 +17,7 @@
   },
   "queryPlaceholder": {
     "message": "e.g. \"climate change\" or revenue recognition",
-    "description": "Placeholder text inside the main full-text search input box in the popup."
+    "description": "Placeholder text inside the main full-text search input box in the pop-up."
   },
   "queryAriaLabel": {
     "message": "Search SEC EDGAR filings",
@@ -37,7 +37,7 @@
   },
   "searchButton": {
     "message": "Search",
-    "description": "Primary submit button label in the popup search form."
+    "description": "Primary submit button label in the pop-up search form."
   },
   "searchingButton": {
     "message": "Searching…",
@@ -48,7 +48,7 @@
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "Contact email (recommended by SEC)",
+    "message": "Contact email (recommended by the SEC)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -113,7 +113,7 @@
   },
   "omniboxDefaultSuggestion": {
     "message": "Search SEC EDGAR — $SUMMARY$",
-    "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
+    "description": "Primary address-bar omnibox suggestion summarising the parsed query and filters.",
     "placeholders": {
       "summary": {
         "content": "$1",

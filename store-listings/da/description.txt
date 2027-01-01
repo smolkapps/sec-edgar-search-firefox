@@ -1,15 +1,15 @@
-Søg direkte i det amerikanske børstilsyn SEC's fuldtekstdatabase EDGAR fra adresselinjen eller værktøjslinjens popup. Bygget på SEC's offentlige slutpunkter uden krav om konto eller API-nøgle.
+Søg direkte i det amerikanske børstilsyns (U.S. Securities and Exchange Commission, SEC) fuldtekstdatabase EDGAR fra browserens adresselinje eller pop op-vinduet i værktøjslinjen. Søgninger sendes direkte til SEC EDGAR's offentlige API uden krav om konto eller API-nøgle.
 
-Hovedfunktioner
-• Søgning i adresselinjen: skriv "edgar" efterfulgt af et mellemrum og din forespørgsel for at åbne resultater i EDGAR eller vælge hurtige formularfiltre.
-• Popup-søgning: kombiner søgeord eller eksakte sætninger med formularchips (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) og datointerval.
-• Søgeoperatorer i adresselinjen:
-  - form:10-K / forms:10-K,8-K — begræns til en eller flere SEC-formulartyper
-  - cik:0000320193 — filtrer efter selskabets CIK-nummer
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — afgræns indberetningsdatoer i formatet YYYY-MM-DD
-  - "revenue recognition" — søg efter en nøjagtig sætning i dokumenterne
-• SEC Fair Access-understøttelse: valgfri kontakt-e-mail i User-Agent-headeren, gemt udelukkende lokalt i browseren.
+Vigtigste funktioner
+• Søgning med nøgleord i adresselinjen: skriv "edgar" efterfulgt af et mellemrum og dine søgeord for at åbne fuldtekstresultater i EDGAR eller afgrænse til en bestemt formular med ét klik.
+• Søgning fra pop op-vinduet i værktøjslinjen: indtast søgeord eller udtryk i anførselstegn, slå hurtigfiltre til for gængse SEC-formulartyper (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G inklusive SCHEDULE 13D/13G efter 2024, 424B5, 20-F, 6-K), filtrer efter datointerval, åbn formaterede HTML-visninger for Form 4 og 13F-HR og følg automatisk systemets lyse eller mørke tilstand.
+• Søgeoperatorer direkte i adresselinjen:
+  - form:10-K / forms:10-K,8-K — afgræns resultaterne til én eller flere SEC-formularkoder (herunder flerordsformularer som DEF 14A eller SC 13D)
+  - cik:0000320193 — filtrer efter selskabets SEC Central Index Key (CIK), både 10-cifret og uden foranstillede nuller
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — afgræns indberetningsdatoer med ISO-datoer i formatet YYYY-MM-DD
+  - "revenue recognition" — match et nøjagtigt udtryk i indberetningsteksten
+• Understøttelse af SEC's User-Agent-krav (fair access): sender automatisk en gyldig standard-User-Agent; i Firefox kan du valgfrit angive din egen kontakt-e-mail, som kun gemmes lokalt i din browser.
 
-Bemærkning om sprog: SEC EDGAR-dokumenter er indekseret på originalsproget (overvejende engelsk). Brug engelske regnskabs- og finanstermer i dine søgninger.
+Bemærkning om indberetningssprog: Indberetninger i SEC EDGAR er indekseret i deres indsendte originaltekst (overvejende på engelsk). Brug engelske finans-, regnskabs- og juridiske udtryk i dine fuldtekstsøgninger.
 
-Privatliv og ansvarsfraskrivelse: Sender kun forespørgsler til sec.gov og efts.sec.gov uden sporing. Uafhængig udvidelse uden tilknytning til U.S. SEC.
+Privatliv og oplysninger: Beder kun om værtsadgang til efts.sec.gov (ingen tilladelse til browserhistorik eller faner). Ingen telemetri, brugsstatistik eller eksterne servere ud over sec.gov og efts.sec.gov. En eventuel valgfri kontakt-e-mail (Firefox) forbliver i browserens lokale lager og sendes kun til efts.sec.gov i User-Agent-headeren. Uafhængigt værktøj — hverken tilknyttet eller godkendt af det amerikanske børstilsyn (SEC).

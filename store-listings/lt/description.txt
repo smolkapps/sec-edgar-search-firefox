@@ -1,15 +1,15 @@
-Ieškokite JAV Vertybinių popierių ir biržų komisijos (SEC) EDGAR visatekstėje duomenų bazėje tiesiai iš adreso juostos arba įrankių juostos lango. Naudojami viešieji SEC galiniai taškai be paskyros ir be API rakto.
+Ieškokite JAV Vertybinių popierių ir biržų komisijos (SEC) EDGAR bendrovių ataskaitų ir teikiamų dokumentų viso teksto duomenų bazėje tiesiai iš naršyklės adreso juostos arba įrankių juostos plėtinio langelio. Užklausos vykdomos tiesiogiai per viešąją SEC EDGAR prieigą — be paskyros ir be API rakto.
 
 Pagrindinės galimybės
-• Paieška adreso juostoje: įveskite „edgar“, tarpą ir užklausą, kad atidarytumėte EDGAR rezultatus arba filtruotumėte pagal formą.
-• Iškylantysis paieškos langas: įveskite reikšminius žodžius ar tikslias frazes, pasirinkite SEC formas (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) ir datų intervalą.
+• Paieška adreso juostoje: įveskite „edgar“, tarpą ir paieškos užklausą, kad iš karto atidarytumėte EDGAR viso teksto paieškos rezultatus arba vienu spustelėjimu pasirinktumėte formos filtrą (pvz., „Filtruoti pagal 10-K“).
+• Paieška įrankių juostos plėtinio langelyje: įveskite reikšminius žodžius arba tikslias frazes kabutėse, pasirinkite dažniausių SEC formų filtrus (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, įskaitant po 2024 m. naudojamas SCHEDULE 13D/13G, taip pat 424B5, 20-F, 6-K), nustatykite pateikimo datų intervalą („Nuo“ ir „Iki“), atidarykite suformatuotą HTML peržiūrą Form 4 ir 13F-HR dokumentams arba pereikite į oficialią paiešką nuoroda „Atidaryti EDGAR svetainėje ↗“. Sąsaja automatiškai prisitaiko prie šviesios arba tamsios sistemos temos.
 • Užklausų operatoriai adreso juostoje:
-  - form:10-K / forms:10-K,8-K — apriboti viena ar keliomis SEC formomis
-  - cik:0000320193 — filtruoti pagal emitento CIK kodą
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — pateikimo datų ribos YYYY-MM-DD formatu
-  - "revenue recognition" — tikslios frazės paieška dokumento tekste
-• SEC Fair Access atitiktis: pasirenkamas kontaktinis el. paštas User-Agent antraštei, saugomas tik vietoje naršyklėje.
+  - form:10-K / forms:10-K,8-K — apriboti rezultatus vienu ar keliais SEC formų kodais (įskaitant kelių dalių kodus, pvz., DEF 14A arba SC 13D)
+  - cik:0000320193 — filtruoti pagal 10 skaitmenų arba be pradinių nulių įvestą emitento SEC centrinio indekso raktą (Central Index Key, CIK)
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — apriboti dokumentų pateikimo datas ISO YYYY-MM-DD formatu
+  - "revenue recognition" — rasti tikslią frazę dokumento tekste
+• SEC sąžiningos prieigos (Fair Access) User-Agent palaikymas: plėtinys automatiškai siunčia reikalavimus atitinkančią numatytąją HTTP User-Agent antraštę, o „Firefox“ naršyklėje skiltyje „Kontaktinis el. paštas (rekomenduoja SEC)“ galite pasirinktinai nurodyti savo el. pašto adresą, saugomą tik vietoje jūsų naršyklėje.
 
-Pastaba dėl kalbos: SEC EDGAR ataskaitos indeksuojamos originalo (daugiausia anglų) kalba. Visatekstei paieškai naudokite angliškus finansinius terminus.
+Pastaba dėl dokumentų kalbos: SEC EDGAR dokumentai ir ataskaitos indeksuojami originalo (daugiausia anglų) kalba. Viso teksto užklausoms naudokite angliškus finansinius arba teisinius terminus.
 
-Privatumas ir pastaba: Jungiamasi tik prie sec.gov ir efts.sec.gov be telemetrijos. Nepriklausomas plėtinys, nesusijęs su U.S. SEC.
+Privatumas ir atsakomybės ribojimas: plėtinys prašo prieigos tik prie efts.sec.gov srities (neprašo naršymo istorijos ar atvertų kortelių leidimų). Nėra jokios telemetrijos, analitikos ar išorinių serverių, išskyrus sec.gov ir efts.sec.gov. Pasirinktinai įvestas kontaktinis el. pašto adresas („Firefox“ naršyklėje) lieka vietinėje naršyklės saugykloje ir siunčiamas tik efts.sec.gov serveriui User-Agent antraštėje. Nepriklausomas įrankis — nesusijęs su JAV Vertybinių popierių ir biržų komisija (SEC) ir jos nepatvirtintas.

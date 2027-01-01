@@ -1,9 +1,9 @@
 {
   "locale": "zh_TW",
   "bcp47": "zh-TW",
-  "policy_revision": "2026-12-25-public-edgar-v1",
-  "name": "SEC EDGAR 申報檢索",
-  "summary": "從網址列（輸入「edgar」）或彈出視窗全文檢索美國 SEC EDGAR 公司申報文件，免帳號與 API 金鑰。",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
+  "name": "SEC EDGAR 搜尋",
+  "summary": "從網址列（輸入「edgar」）或彈出視窗，透過美國 SEC 公開端點搜尋 EDGAR 全文與公司申報文件，免帳號、免 API 金鑰。",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

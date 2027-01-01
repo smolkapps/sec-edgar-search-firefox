@@ -1,1 +1,1 @@
-Hae Yhdysvaltain SEC EDGAR -ilmoituksia kokotekstihaulla osoiteriviltä (kirjoita "edgar") tai ponnahdusikkunasta.
+Kokotekstihaku USA:n SEC EDGAR -ilmoituksiin osoiterivillä (kirjoita "edgar") tai ponnahdusikkunassa julkisista SEC-rajapinnoista.

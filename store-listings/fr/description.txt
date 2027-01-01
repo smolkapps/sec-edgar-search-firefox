@@ -1,15 +1,15 @@
-Interrogez la base de dépôts réglementaires en texte intégral EDGAR de la Securities and Exchange Commission (SEC) américaine directement depuis la barre d’adresse ou la fenêtre de l’extension. Fonctionne sur les points d’accès publics de la SEC, sans compte ni clé API.
+Recherchez en plein texte dans la base EDGAR des dépôts réglementaires de la Securities and Exchange Commission (SEC) américaine, directement depuis la barre d’adresse du navigateur ou la fenêtre de l’extension dans la barre d’outils. Les requêtes interrogent directement les points d’accès publics SEC EDGAR, sans création de compte ni clé API.
 
 Fonctionnalités principales
-• Recherche depuis la barre d’adresse : tapez « edgar » suivi d’un espace et de votre requête pour ouvrir les résultats EDGAR ou filtrer par formulaire.
-• Fenêtre de recherche rapide : saisissez des mots-clés ou expressions exactes, cochez les formulaires courants (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) et filtrez par plage de dates.
-• Opérateurs de requête dans la barre d’adresse :
-  - form:10-K / forms:10-K,8-K — limiter à un ou plusieurs formulaires SEC
-  - cik:0000320193 — filtrer par identifiant CIK de l’émetteur
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — encadrer les dates de dépôt au format YYYY-MM-DD
-  - "revenue recognition" — rechercher une expression exacte dans les rapports
-• Respect de la politique d’accès équitable de la SEC : ajout facultatif d’un e-mail de contact dans l’en-tête User-Agent, conservé uniquement en local.
+• Recherche par mot-clé dans la barre d’adresse : tapez « edgar » suivi d’un espace et de votre requête pour ouvrir les résultats plein texte EDGAR ou limiter la recherche à un type de formulaire en un clic.
+• Fenêtre de l’extension dans la barre d’outils : saisissez des mots-clés ou des expressions entre guillemets, sélectionnez les formulaires SEC courants (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G y compris les formulaires SCHEDULE 13D/13G depuis fin 2024, 424B5, 20-F, 6-K), filtrez par dates de dépôt (« À partir du » et « Jusqu’au »), lancez « Rechercher », ouvrez directement le document déposé (avec affichage HTML mis en forme pour Form 4 et 13F-HR), son « index du dépôt » ou « Ouvrir sur EDGAR ↗ », tout en suivant automatiquement le thème clair ou sombre du système.
+• Opérateurs de requête dans la barre d’adresse :
+  - form:10-K / forms:10-K,8-K — restreindre les résultats à un ou plusieurs codes de formulaires SEC (y compris les codes en plusieurs mots comme DEF 14A ou SC 13D)
+  - cik:0000320193 — filtrer par identifiant SEC Central Index Key (CIK) sur 10 chiffres ou sans les zéros initiaux
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — encadrer les dates de dépôt à l’aide de bornes au format ISO YYYY-MM-DD
+  - "revenue recognition" — rechercher une expression exacte dans le texte des dépôts
+• Conformité à la politique d’accès équitable (User-Agent) de la SEC : envoie automatiquement un en-tête User-Agent conforme par défaut ; sous Firefox, vous pouvez renseigner facultativement votre propre adresse dans « E-mail de contact (recommandé par la SEC) », conservée uniquement en local dans votre navigateur.
 
-Langue des dépôts : les documents déposés auprès de la SEC sont indexés dans leur langue d’origine (principalement l’anglais). Utilisez des termes comptables et financiers anglais pour vos recherches.
+Remarque sur la langue des dépôts : les documents déposés sur SEC EDGAR sont indexés dans leur texte d’origine (principalement en anglais). Utilisez des termes financiers, comptables ou juridiques en anglais pour vos recherches en plein texte.
 
-Confidentialité et mention légale : Requêtes directes vers sec.gov et efts.sec.gov uniquement, sans suivi ni télémétrie. Outil indépendant non affilié à l’U.S. SEC.
+Confidentialité et mentions légales : l’extension ne demande l’accès réseau qu’à l’hôte efts.sec.gov (aucune autorisation d’accès à l’historique de navigation ni aux onglets). Aucune télémétrie, aucune mesure d’audience et aucun serveur externe en dehors de sec.gov et efts.sec.gov. L’adresse e-mail de contact facultative (sous Firefox) demeure dans le stockage local du navigateur et n’est transmise qu’à efts.sec.gov dans l’en-tête User-Agent. Outil indépendant, ni affilié à la SEC des États-Unis ni approuvé par celle-ci.

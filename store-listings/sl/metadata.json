@@ -1,9 +1,9 @@
 {
   "locale": "sl",
   "bcp47": "sl",
-  "policy_revision": "2026-12-25-public-edgar-v1",
-  "name": "Iskanje SEC EDGAR",
-  "summary": "Polno-tekstovno iskanje po prijavah U.S. SEC EDGAR iz naslovne vrstice (vnesite \"edgar\") ali pojavnega okna brez ključa API.",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
+  "name": "Iskalnik SEC EDGAR",
+  "summary": "Iščite po celotnem besedilu objav v sistemu U.S. SEC EDGAR iz naslovne vrstice (\"edgar\") ali pojavnega okna prek javnih vmesnikov.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

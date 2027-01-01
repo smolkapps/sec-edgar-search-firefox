@@ -1,9 +1,9 @@
 {
   "locale": "id",
   "bcp47": "id",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "Pencarian SEC EDGAR",
-  "summary": "Cari teks lengkap dokumen pelaporan U.S. SEC EDGAR dari bilah alamat (ketik \"edgar\") atau popup tanpa kunci API.",
+  "summary": "Cari teks lengkap dan laporan perusahaan SEC EDGAR AS dari bilah alamat (ketik \"edgar\") atau popup melalui endpoint publik SEC.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

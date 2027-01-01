@@ -1,15 +1,15 @@
-Consulta la base de dades a text complet EDGAR de la Comissió de Borsa i Valors dels EUA (SEC) directament des de la barra d’adreces o la finestra emergent. Funciona amb els punts d’accés públics de la SEC sense compte ni clau d’API.
+Cerca directament a la base de dades pública a text complet EDGAR de la Comissió de Valors i Borsa dels Estats Units (SEC) des de la barra d’adreces del navegador o des de la finestra emergent de la barra d’eines. Les consultes es fan directament als punts d’accés públics de SEC EDGAR sense necessitat de cap compte ni clau d’API.
 
 Funcions principals
-• Cerca a la barra d’adreces: escriu «edgar», un espai i la teva consulta per obrir els resultats a EDGAR o filtrar per formulari.
-• Finestra emergent de cerca: introdueix paraules clau o frases exactes, selecciona formularis habituals (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) i defineix l’interval de dates.
-• Operadors de consulta a la barra d’adreces:
-  - form:10-K / forms:10-K,8-K — restringir a un o més tipus de formulari de la SEC
-  - cik:0000320193 — filtrar per l’identificador CIK de l’emissor
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — acotar les dates de presentació en format YYYY-MM-DD
-  - "revenue recognition" — cercar una frase exacta dins dels informes
-• Compliment d’accés equitatiu de la SEC: correu de contacte opcional per a la capçalera User-Agent, desat només al navegador.
+• Cerca amb paraula clau a la barra d’adreces: escriu «edgar» seguit d’un espai i la consulta per obrir els resultats a text complet d’EDGAR o filtrar amb un clic per tipus de formulari.
+• Cerca des de la finestra emergent: escriu paraules clau o frases exactes entre cometes, activa o desactiva els filtres ràpids dels formularis habituals de la SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G —inclosos els formularis SCHEDULE 13D i SCHEDULE 13G posteriors al 2024—, 424B5, 20-F, 6-K), delimita l’interval de dates de presentació («Data inicial» i «Data final»), prem «Cerca», obre vistes HTML amb format per a Form 4 i 13F-HR, consulta l’«índex de la presentació» o fes servir «Obre a EDGAR ↗». S’adapta automàticament al tema clar o fosc del sistema.
+• Operadors de consulta integrats a la barra d’adreces:
+  - form:10-K / forms:10-K,8-K — restringeix els resultats a un o més codis de formulari de la SEC (inclosos formularis de més d’una paraula, com ara DEF 14A o SC 13D)
+  - cik:0000320193 — filtra pel codi SEC Central Index Key (CIK), amb 10 dígits o sense zeros a l’esquerra
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — delimita l’interval de dates de presentació en format ISO YYYY-MM-DD
+  - "revenue recognition" — cerca una frase exacta dins del text dels documents
+• Capçalera User-Agent d’accés equitatiu de la SEC: envia automàticament un User-Agent predeterminat que compleix la política de la SEC; al Firefox, pots indicar opcionalment una adreça pròpia a «Correu de contacte (recomanat per la SEC)», que només es desa localment al navegador.
 
-Idioma dels documents: els informes de SEC EDGAR s’indexen en la llengua original de presentació (principalment anglès). Fes servir termes financers en anglès per a les cerques.
+Nota sobre la llengua dels documents: els documents presentats a SEC EDGAR s’indexen en el text original tramès (principalment en anglès). Fes servir termes financers, comptables o jurídics en anglès per a les consultes a text complet.
 
-Privadesa i avís legal: Només es connecta a sec.gov i efts.sec.gov sense analítiques ni rastreig. Eina independent no afiliada a la SEC dels EUA.
+Privadesa i avís legal: només sol·licita accés a l’amfitrió efts.sec.gov (sense permisos d’historial de navegació ni de pestanyes). Sense telemetria, analítiques ni servidors externs fora de sec.gov i efts.sec.gov. Qualsevol adreça de correu opcional (al Firefox) roman a l’emmagatzematge local del navegador i només s’envia a efts.sec.gov a la capçalera User-Agent. Eina independent, no afiliada a la SEC dels EUA ni avalada per aquesta institució.

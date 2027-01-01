@@ -41,15 +41,28 @@ DIST_CHROMIUM_DIR = REPO_ROOT / "dist-chromium"
 
 REQUIRED_LOCALES = {
     "en", "en_GB", "es", "es_419", "pt_BR", "pt_PT", "fr", "de", "it", "nl",
-    "sv", "da", "no", "fi", "pl", "cs", "sk", "hu", "ro", "hr", "sl", "ca",
-    "el", "tr", "ru", "uk", "ar", "he", "hi", "mr", "bn", "gu", "kn", "ml",
-    "ta", "te", "th", "vi", "id", "ms", "ja", "ko", "zh_CN", "zh_TW", "my",
+    "sv", "da", "no", "nb", "nn", "fi", "pl", "cs", "sk", "hu", "ro", "hr",
+    "sl", "ca", "el", "tr", "ru", "uk", "ar", "he", "fa", "ur", "hi", "mr",
+    "bn", "gu", "kn", "ml", "ta", "te", "th", "vi", "id", "ms", "ja", "ko",
+    "zh_CN", "zh_TW", "my",
 }
+
+FIREFOX_ONLY_LOCALES = frozenset({"my", "nb", "nn", "ur"})
+
+# Official Chrome Web Store supported locales (55 codes):
+# https://developer.chrome.com/docs/extensions/reference/api/i18n
+CWS_SUPPORTED_LOCALES = frozenset({
+    "am", "ar", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "en_AU",
+    "en_GB", "en_US", "es", "es_419", "et", "fa", "fi", "fil", "fr", "gu",
+    "he", "hi", "hr", "hu", "id", "it", "ja", "kn", "ko", "lt", "lv", "ml",
+    "mr", "ms", "nl", "no", "pl", "pt_BR", "pt_PT", "ro", "ru", "sk", "sl",
+    "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "vi", "zh_CN", "zh_TW",
+})
 
 LATIN_LOCALES = {
     "en", "en_GB", "es", "es_419", "pt_BR", "pt_PT", "fr", "de", "it", "nl",
-    "sv", "da", "no", "fi", "pl", "cs", "sk", "hu", "ro", "hr", "sl", "ca",
-    "tr", "vi", "id", "ms", "et", "lt", "lv", "fil",
+    "sv", "da", "no", "nb", "nn", "fi", "pl", "cs", "sk", "hu", "ro", "hr",
+    "sl", "ca", "tr", "vi", "id", "ms", "et", "lt", "lv", "fil",
 }
 
 EXPECTED_SCRIPT_PREFIXES: dict[str, tuple[str, ...]] = {
@@ -58,6 +71,8 @@ EXPECTED_SCRIPT_PREFIXES: dict[str, tuple[str, ...]] = {
     "bg": ("CYRILLIC",),
     "el": ("GREEK",),
     "ar": ("ARABIC",),
+    "fa": ("ARABIC",),
+    "ur": ("ARABIC",),
     "he": ("HEBREW",),
     "hi": ("DEVANAGARI",),
     "mr": ("DEVANAGARI",),
@@ -168,8 +183,9 @@ class ExtensionI18nTest(unittest.TestCase):
         shipped = set(self.locale_dirs)
         missing = REQUIRED_LOCALES - shipped
         self.assertFalse(missing, f"Missing required WebExtension locales: {sorted(missing)}")
-        self.assertGreaterEqual(len(shipped), 45)
-        self.assertIn("my", shipped)
+        self.assertGreaterEqual(len(shipped), 54)
+        for loc in ("my", "nb", "nn", "no", "fa", "ur"):
+            self.assertIn(loc, shipped)
 
         for loc in self.locale_dirs:
             self.assertRegex(
@@ -346,6 +362,8 @@ class ExtensionI18nTest(unittest.TestCase):
                     "13F-HR",
                     "Form 4",
                     "User-Agent",
+                    "efts.sec.gov",
+                    "sec.gov",
                 ):
                     self.assertIn(
                         required_token,
@@ -365,6 +383,53 @@ class ExtensionI18nTest(unittest.TestCase):
                         f"[{loc}] banned promotional phrase {banned!r} found in store copy",
                     )
 
+        self.assertEqual(policy.get("firefox_locale_count"), len(self.locale_dirs))
+        expected_cr_count = len(set(self.locale_dirs) - FIREFOX_ONLY_LOCALES)
+        self.assertEqual(policy.get("chromium_locale_count"), expected_cr_count)
+        self.assertEqual(
+            sorted(policy.get("firefox_only_locales", [])),
+            sorted(FIREFOX_ONLY_LOCALES),
+        )
+
+    def test_persian_store_listing_has_no_zwnj(self) -> None:
+        """AMO rejects U+200C (ZWNJ) in Persian store metadata fields."""
+        fa_dir = STORE_DIR / "fa"
+        for fname in ("name.txt", "summary.txt", "description.txt", "metadata.json"):
+            content = (fa_dir / fname).read_text(encoding="utf-8")
+            self.assertNotIn(
+                "\u200c",
+                content,
+                f"store-listings/fa/{fname} contains U+200C ZWNJ forbidden by AMO",
+            )
+
+    def test_nynorsk_and_regional_splits_are_distinct(self) -> None:
+        """Verify Nynorsk is authentic and regional locale pairs are genuinely distinct."""
+        nn_blob = (
+            "\n".join(v["message"] for v in self.catalogs["nn"].values())
+            + "\n"
+            + (STORE_DIR / "nn" / "description.txt").read_text(encoding="utf-8")
+        ).lower()
+        nb_blob = (
+            "\n".join(v["message"] for v in self.catalogs["nb"].values())
+            + "\n"
+            + (STORE_DIR / "nb" / "description.txt").read_text(encoding="utf-8")
+        ).lower()
+        self.assertNotEqual(nn_blob, nb_blob)
+        self.assertIn("ikkje", nn_blob, "nn locale must use authentic Nynorsk ('ikkje')")
+
+        for a, b in (("zh_TW", "zh_CN"), ("pt_PT", "pt_BR"), ("es", "es_419"), ("ms", "id")):
+            with self.subTest(pair=(a, b)):
+                self.assertNotEqual(
+                    self.catalogs[a],
+                    self.catalogs[b],
+                    f"{a} and {b} message catalogs must not be identical copies",
+                )
+                self.assertNotEqual(
+                    (STORE_DIR / a / "description.txt").read_text(encoding="utf-8"),
+                    (STORE_DIR / b / "description.txt").read_text(encoding="utf-8"),
+                    f"{a} and {b} store descriptions must not be identical copies",
+                )
+
     def test_dist_bundle_parity_when_built(self) -> None:
         if not (DIST_DIR / "manifest.json").exists():
             self.skipTest("dist/ not built; run npm run build first")
@@ -378,6 +443,8 @@ class ExtensionI18nTest(unittest.TestCase):
             p.name for p in (DIST_DIR / "_locales").iterdir() if p.is_dir()
         )
         self.assertEqual(dist_locales, self.locale_dirs)
+        for loc in ("my", "nb", "nn", "no", "fa", "ur"):
+            self.assertIn(loc, dist_locales)
         for loc in self.locale_dirs:
             dist_cat = load_json_strict(DIST_DIR / "_locales" / loc / "messages.json")
             self.assertEqual(dist_cat, self.catalogs[loc])
@@ -399,7 +466,16 @@ class ExtensionI18nTest(unittest.TestCase):
         cr_locales = sorted(
             p.name for p in (DIST_CHROMIUM_DIR / "_locales").iterdir() if p.is_dir()
         )
-        self.assertEqual(cr_locales, self.locale_dirs)
+        expected_cr_locales = sorted(set(self.locale_dirs) - FIREFOX_ONLY_LOCALES)
+        self.assertEqual(cr_locales, expected_cr_locales)
+        invalid_cws = sorted(set(cr_locales) - CWS_SUPPORTED_LOCALES)
+        self.assertFalse(
+            invalid_cws,
+            f"dist-chromium/_locales contains unsupported CWS locale folders: {invalid_cws}",
+        )
+        for loc in cr_locales:
+            cr_cat = load_json_strict(DIST_CHROMIUM_DIR / "_locales" / loc / "messages.json")
+            self.assertEqual(cr_cat, self.catalogs[loc])
 
 
 if __name__ == "__main__":

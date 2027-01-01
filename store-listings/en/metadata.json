@@ -1,7 +1,7 @@
 {
   "locale": "en",
   "bcp47": "en",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "SEC EDGAR Search",
   "summary": "Search U.S. SEC EDGAR full-text and company filings from the address bar (type \"edgar\") or popup via public SEC endpoints.",
   "description_file": "description.txt",

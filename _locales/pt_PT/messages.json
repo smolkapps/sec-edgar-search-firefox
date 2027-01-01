@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Pesquise registos e relatórios SEC EDGAR em texto integral na barra de endereços (escreva \"edgar\") ou na janela pop-up.",
+    "message": "Pesquise documentos públicos do SEC EDGAR (EUA) em texto integral na barra de endereços (escreva «edgar») ou na janela pop-up.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -20,7 +20,7 @@
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "Pesquisar submissões no SEC EDGAR",
+    "message": "Pesquisar documentos no SEC EDGAR",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "Após",
+    "message": "Desde",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "Antes de",
+    "message": "Até",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -56,11 +56,11 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "A SEC solicita que ferramentas automatizadas se identifiquem. O seu e-mail é enviado no cabeçalho User-Agent e guardado apenas neste navegador.",
+    "message": "A SEC solicita que as ferramentas automatizadas se identifiquem. O seu e-mail é enviado no cabeçalho User-Agent e guardado apenas neste navegador.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "$COUNT$ submissão encontrada",
+    "message": "$COUNT$ documento encontrado",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "$COUNT$ submissões encontradas",
+    "message": "$COUNT$ documentos encontrados",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(a mostrar as primeiras $LIMIT$)",
+    "message": "(a mostrar os primeiros $LIMIT$)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "índice da submissão",
+    "message": "índice do registo",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Dados públicos: U.S. SEC EDGAR. Sem afiliação com a SEC.",
+    "message": "Dados públicos: SEC EDGAR (EUA). Sem afiliação à SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "Falha na pesquisa EDGAR: HTTP $STATUS$",
+    "message": "Falha na pesquisa em texto integral no EDGAR: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Pesquise relatórios no SEC EDGAR — escreva uma expressão, ex. “revenue recognition” form:10-K",
+    "message": "Pesquise documentos em texto integral no SEC EDGAR — escreva uma expressão, ex.: “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -122,7 +122,7 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(todas as submissões)",
+    "message": "(todos os documentos)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "após $DATE$",
+    "message": "desde $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "antes de $DATE$",
+    "message": "até $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {

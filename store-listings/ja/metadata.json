@@ -1,9 +1,9 @@
 {
   "locale": "ja",
   "bcp47": "ja",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "SEC EDGAR 検索",
-  "summary": "アドレスバー（「edgar」と入力）やポップアップから米国 SEC EDGAR 開示書類を全文検索。API キー不要。",
+  "summary": "アドレスバー（「edgar」と入力）やポップアップから、米国 SEC EDGAR の企業提出書類を公開エンドポイント経由で全文検索。登録・API キー不要。",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

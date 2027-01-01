@@ -17,15 +17,15 @@ Search the U.S. SEC's [EDGAR](https://www.sec.gov/edgar/search/) full-text filin
   - `after:YYYY-MM-DD` and `before:YYYY-MM-DD` (also `from:` and `to:`; EDGAR full-text search coverage starts in 2001, one-sided bounds pair automatically with `2001-01-01` or today, and reversed dates swap automatically)
   - `"quoted phrase"` (passed through to EDGAR verbatim)
 - **Toolbar popup.** Click the toolbar icon to run full-text searches inline, toggle 13 common SEC form chips (`10-K`, `10-Q`, `8-K`, `S-1`, `DEF 14A`, `13F-HR`, `4`, `3`, `SC 13D`, `SC 13G`, `424B5`, `20-F`, `6-K`), filter by filing dates, and open the filing document, the filing index, or the full EDGAR search page in a new tab. When SEC returns an `xsl` stylesheet directory on XML forms such as Form 4 or 13F-HR, the document link opens SEC's rendered HTML view instead of raw XML. When SEC caps the reported hit count at 10,000 (`relation: "gte"`), the popup displays `10,000+`.
-- **Light, dark, and 50 interface locales.** Follows your browser's system color scheme (`prefers-color-scheme`) and ships WebExtension `_locales/` translations across 50 locales (46 languages, including regional variants) with RTL layout support. SEC EDGAR filings themselves are indexed in their original submitted text (mostly English), so use English terms when searching filing bodies.
+- **Light, dark, and 54 interface locales.** Follows your browser's system color scheme (`prefers-color-scheme`) and ships WebExtension `_locales/` translations across 54 locales in Firefox (including `nb`, `nn`, `no`, `fa`, `ur`, `my` and 4 RTL languages: `ar`, `he`, `fa`, `ur`) and 50 strictly Chrome Web Store-valid locales in Chromium (`my`, `nb`, `nn`, `ur` omitted from the Chromium bundle). SEC EDGAR filings themselves are indexed in their original submitted text (mostly English), so use English terms when searching filing bodies.
 
 ## Install
 
-Store listings on Firefox Add-ons (AMO) and the Chrome Web Store aren't live yet. Until signed store packages are published, you can install the prebuilt v1.1.0 packages from [GitHub Releases](https://github.com/smolkapps/sec-edgar-search-firefox/releases) or build from source.
+Store listings on Firefox Add-ons (AMO) and the Chrome Web Store aren't live yet. Until signed store packages are published, you can install the prebuilt v1.1.1 packages from [GitHub Releases](https://github.com/smolkapps/sec-edgar-search-firefox/releases) or build from source.
 
 ### Firefox (140+)
 
-1. Download `sec-edgar-search-firefox-1.1.0.zip` from [GitHub Releases](https://github.com/smolkapps/sec-edgar-search-firefox/releases) (or run `npm run build` locally to generate `dist/`).
+1. Download `sec-edgar-search-firefox-1.1.1.zip` from [GitHub Releases](https://github.com/smolkapps/sec-edgar-search-firefox/releases) (or run `npm run build` locally to generate `dist/`).
 2. Open `about:debugging#/runtime/this-firefox`.
 3. Click **Load Temporary Add-on...** and select the downloaded `.zip` file (or `dist/manifest.json` if building locally).
 4. Type `edgar ` in the address bar or click the toolbar icon.
@@ -34,7 +34,7 @@ Standard Firefox release builds only keep temporary add-ons loaded until the bro
 
 ### Chrome, Edge, Brave, and other Chromium browsers
 
-1. Download `sec-edgar-search-chromium-1.1.0.zip` from [GitHub Releases](https://github.com/smolkapps/sec-edgar-search-firefox/releases) and unzip it into a permanent folder (or run `npm run build` locally to generate `dist-chromium/`).
+1. Download `sec-edgar-search-chromium-1.1.1.zip` from [GitHub Releases](https://github.com/smolkapps/sec-edgar-search-firefox/releases) and unzip it into a permanent folder (or run `npm run build` locally to generate `dist-chromium/`).
 2. Open `chrome://extensions` (or `edge://extensions` / `brave://extensions`).
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and select the unzipped folder (or `dist-chromium/`).
@@ -68,7 +68,7 @@ npm install
 npm run typecheck  # TypeScript check
 npm test           # Vitest unit, omnibox, popup, and i18n tests
 npm run build      # builds dist/ (Firefox MV3) and dist-chromium/ (Chromium MV3)
-npm run test:i18n  # Python check across 50 locales, manifests, and built bundles
+npm run test:i18n  # Python check across 54 Firefox / 50 Chromium locales, manifests, and built bundles
 npm run zip        # writes both browser zips and SHA256SUMS.txt to web-ext-artifacts/
 ```
 
@@ -76,12 +76,12 @@ npm run zip        # writes both browser zips and SHA256SUMS.txt to web-ext-arti
 
 1. `scripts/build-background.mjs` bundles `src/background/index.ts` as an IIFE to `dist/background/index.js` via esbuild (targets `firefox140` and `chrome115`).
 2. `vite build` builds the React popup into `dist/popup/`.
-3. `scripts/finalize.mjs` copies `manifest.json`, `_locales/`, and PNG icons into `dist/` (Firefox MV3), generates `dist-chromium/` with `background.service_worker` (Chromium MV3), checks that versions match `package.json`, and checks that every referenced file exists.
+3. `scripts/finalize.mjs` copies `manifest.json`, `_locales/` (54 locales), and PNG icons into `dist/` (Firefox MV3), generates `dist-chromium/` with `background.service_worker` and the 50 Chrome Web Store-valid locales (Chromium MV3), checks that versions match `package.json`, and checks that every referenced file exists.
 
 ## Project layout
 
 ```text
-_locales/             WebExtension message catalogs across 50 locales
+_locales/             WebExtension message catalogs across 54 locales (50 CWS-valid in Chromium build)
 src/
   lib/edgar.ts        Pure query builders, command parser, response parser, ticker helper
   lib/client.ts       Fetch client with SEC fair-access User-Agent and single 5xx retry
@@ -92,7 +92,7 @@ src/
 public/
   manifest.json       Firefox MV3 manifest (source of truth; Chromium manifest derived at build)
   icons/              SVG source + 16/32/48/96/128 PNG icons
-store-listings/       Localized Firefox Add-ons (AMO) listing drafts (50 locales)
+store-listings/       Localized store listing drafts across 54 locales (policy_revision synced)
 test/                 Vitest unit, client, omnibox, popup, and i18n tests + saved SEC fixtures
 tests/                Python WebExtension i18n, manifest, and built-bundle parity suite
 scripts/              Build, dual-browser finalize, and self-contained ZIP/SHA256 packager

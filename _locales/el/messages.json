@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Αναζήτηση πλήρους κειμένου σε καταθέσεις U.S. SEC EDGAR από τη γραμμή διευθύνσεων («edgar») ή το αναδυόμενο παράθυρο.",
+    "message": "Αναζήτηση πλήρους κειμένου στις δημόσιες υποβολές SEC EDGAR (ΗΠΑ) από τη γραμμή διευθύνσεων («edgar») ή το αναδυόμενο παράθυρο.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -20,7 +20,7 @@
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "Αναζήτηση στις καταθέσεις SEC EDGAR",
+    "message": "Αναζήτηση στις υποβολές SEC EDGAR",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -40,7 +40,7 @@
     "description": "Primary submit button label in the popup search form."
   },
   "searchingButton": {
-    "message": "Αναζήτηση…",
+    "message": "Γίνεται αναζήτηση…",
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
@@ -52,15 +52,15 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "name@example.gr",
+    "message": "name@example.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "Η SEC ζητά από τα αυτοματοποιημένα εργαλεία να δηλώνουν ταυτότητα. Το email αποστέλλεται στην κεφαλίδα User-Agent και αποθηκεύεται μόνο τοπικά.",
+    "message": "Η SEC ζητά από τα αυτοματοποιημένα εργαλεία να δηλώνουν την ταυτότητά τους. Το email σας αποστέλλεται στην κεφαλίδα User-Agent και αποθηκεύεται μόνο σε αυτό το πρόγραμμα περιήγησης.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "Βρέθηκε $COUNT$ κατάθεση",
+    "message": "Βρέθηκε $COUNT$ υποβολή",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "Βρέθηκαν $COUNT$ καταθέσεις",
+    "message": "Βρέθηκαν $COUNT$ υποβολές",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(εμφάνιση πρώτων $LIMIT$)",
+    "message": "(εμφανίζονται οι πρώτες $LIMIT$)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "ευρετήριο κατάθεσης",
+    "message": "ευρετήριο υποβολής",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Δεδομένα: U.S. SEC EDGAR (δημόσια). Χωρίς σύνδεση με τη SEC.",
+    "message": "Δημόσια δεδομένα: SEC EDGAR (ΗΠΑ). Δεν σχετίζεται με τη SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "Αποτυχία αναζήτησης EDGAR: HTTP $STATUS$",
+    "message": "Αποτυχία αναζήτησης πλήρους κειμένου στο EDGAR: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Αναζήτηση πλήρους κειμένου SEC EDGAR — πληκτρολογήστε φράση, π.χ. “revenue recognition” form:10-K",
+    "message": "Αναζήτηση πλήρους κειμένου σε υποβολές SEC EDGAR — πληκτρολογήστε μια φράση, π.χ. “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -122,7 +122,7 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(όλες οι καταθέσεις)",
+    "message": "(όλες οι υποβολές)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "μετά τις $DATE$",
+    "message": "από $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "πριν τις $DATE$",
+    "message": "έως $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "Περιορισμός σε $FORM$ — $QUERY$",
+    "message": "Περιορισμός σε έντυπο $FORM$ — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

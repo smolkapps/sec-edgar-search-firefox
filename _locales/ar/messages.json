@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "ابحث نصيًا في إيداعات SEC EDGAR الأمريكية من شريط العناوين (اكتب \"edgar\") أو النافذة المنبثقة عبر واجهات SEC العامة.",
+    "message": "بحث بالنص الكامل في إيداعات الشركات على SEC EDGAR الأمريكي من شريط العناوين (اكتب \"edgar\") أو النافذة المنبثقة عبر واجهات SEC عامة.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -16,7 +16,7 @@
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
-    "message": "مثال: \"climate change\" أو revenue recognition",
+    "message": "مثال: ⁦\"climate change\"⁩ أو ⁦revenue recognition⁩",
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "بعد",
+    "message": "من تاريخ",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "قبل",
+    "message": "حتى تاريخ",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -48,7 +48,7 @@
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "بريد التواصل (موصى به من SEC)",
+    "message": "بريد التواصل (توصي به هيئة SEC)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,11 +56,11 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "تطلب هيئة SEC من الأدوات الآلية التعريف بنفسها. يُرسل بريدك في ترويسة User-Agent ويُحفظ محليًا في هذا المتصفح فقط.",
+    "message": "تطلب هيئة SEC من الأدوات الآلية التعريف بنفسها. يُرسل بريدك الإلكتروني في ترويسة ⁦User-Agent⁩ ويُحفظ محليًا في هذا المتصفح فقط.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "إيداع مطابق واحد ($COUNT$)",
+    "message": "إيداع مطابق واحد (⁦$COUNT$⁩)",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "عدد الإيداعات المطابقة: $COUNT$",
+    "message": "عدد الإيداعات المطابقة: ⁦$COUNT$⁩",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(عرض أول $LIMIT$)",
+    "message": "(يُعرض أول ⁦$LIMIT$⁩ منها)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -94,11 +94,11 @@
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "البيانات: U.S. SEC EDGAR (عامة). غير تابع لهيئة SEC.",
+    "message": "البيانات: ⁦U.S. SEC EDGAR⁩ (عامة). أداة غير تابعة لهيئة SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "تعذر البحث في EDGAR: HTTP $STATUS$",
+    "message": "تعذّر البحث النصي الكامل في EDGAR: ⁦HTTP $STATUS$⁩",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,11 +108,11 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "بحث نصي كامل في SEC EDGAR — اكتب عبارة، مثل “revenue recognition” form:10-K",
+    "message": "البحث في النص الكامل لإيداعات SEC EDGAR — اكتب عبارة، مثل: ⁦“revenue recognition” form:10-K⁩",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "بحث SEC EDGAR — $SUMMARY$",
+    "message": "البحث في ⁦SEC EDGAR⁩ — $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -126,7 +126,7 @@
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
-    "message": "النماذج: $FORMS$",
+    "message": "النماذج: ⁦$FORMS$⁩",
     "description": "Omnibox summary segment listing active SEC form filters.",
     "placeholders": {
       "forms": {
@@ -136,7 +136,7 @@
     }
   },
   "omniboxCikFilter": {
-    "message": "CIK: $CIKS$",
+    "message": "رقم ⁦CIK⁩: ⁦$CIKS$⁩",
     "description": "Omnibox summary segment listing active SEC Central Index Key (CIK) filters.",
     "placeholders": {
       "ciks": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "بعد $DATE$",
+    "message": "من ⁦$DATE$⁩",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "قبل $DATE$",
+    "message": "حتى ⁦$DATE$⁩",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "حصر في نموذج $FORM$ — $QUERY$",
+    "message": "حصر البحث في نموذج ⁦$FORM$⁩ — ⁨$QUERY$⁩",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

@@ -1,9 +1,9 @@
 {
   "locale": "de",
   "bcp47": "de",
-  "policy_revision": "2026-12-25-public-edgar-v1",
-  "name": "SEC EDGAR-Suche",
-  "summary": "Durchsuchen Sie US-SEC-EDGAR-Einreichungen im Volltext über die Adressleiste („edgar“) oder das Popup ohne API-Schlüssel.",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
+  "name": "SEC-EDGAR-Suche",
+  "summary": "Durchsuche US-SEC-EDGAR-Einreichungen im Volltext per Adressleiste („edgar“) oder Popup über öffentliche SEC-Schnittstellen.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

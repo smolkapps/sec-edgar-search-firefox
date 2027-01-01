@@ -1,15 +1,15 @@
-Hae Yhdysvaltain arvopaperimarkkinavalvojan (SEC) EDGAR-tietokannan yhtiöilmoituksia kokotekstihaulla suoraan osoiteriviltä tai työkalupalkin ponnahdusikkunasta. Käyttää SEC:n julkisia rajapintoja ilman tiliä tai API-avainta.
+Hae Yhdysvaltain arvopaperi- ja pörssikomission (SEC, U.S. Securities and Exchange Commission) EDGAR-tietokannan yhtiöilmoituksia kokotekstihaulla suoraan selaimen osoiteriviltä tai työkalupalkin ponnahdusikkunasta. Kaikki haut tehdään suoraan SEC:n julkisiin EDGAR-rajapintoihin ilman käyttäjätiliä tai API-avainta.
 
 Keskeiset ominaisuudet
-• Osoiterivihaku: kirjoita "edgar", välilyönti ja hakuehto avataksesi EDGAR-tulokset tai rajataksesi haun yhdellä napsautuksella lomaketyyppiin.
-• Ponnahdusikkunahaku: syötä hakusanoja tai tarkkoja fraaseja lainausmerkeissä, suodata yleisillä SEC-lomakkeilla (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) ja rajaa päivämääräväli.
-• Osoiterivin hakuoperaattorit:
-  - form:10-K / forms:10-K,8-K — rajaa yhteen tai useampaan SEC-lomakekoodiin
-  - cik:0000320193 — suodata yhtiön CIK-tunnisteella
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — rajaa jättöpäivämäärät muodossa YYYY-MM-DD
-  - "revenue recognition" — hae tarkkaa sanamuotoa asiakirjatekstistä
-• SEC Fair Access -käytäntö: vapaaehtoinen yhteyssähköposti User-Agent-otsakkeeseen, tallennetaan ainoastaan paikallisesti selaimeen.
+• Pikahaku osoiteriviltä: kirjoita "edgar", välilyönti ja hakusanat, niin voit avata EDGAR-kokotekstihaun tulokset suoraan tai rajata haun yhdellä napsautuksella tiettyyn lomaketyyppiin.
+• Haku työkalupalkin ponnahdusikkunasta: hae avainsanoilla tai lainausmerkeissä olevilla tarkoilla fraaseilla, valitse yleisiä SEC-lomaketyyppejä (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G mukaan lukien vuoden 2024 lopulla käyttöön otetut SCHEDULE 13D ja SCHEDULE 13G, 424B5, 20-F, 6-K), rajaa jättöpäivien aikaväli (”Alkaen” / ”Päättyen”), käynnistä haku ”Hae”-painikkeella, avaa muotoillut HTML-näkymät lomakkeille Form 4 ja 13F-HR tai siirry viralliseen verkkohakuun linkistä ”Avaa EDGARissa ↗”. Käyttöliittymä mukautuu automaattisesti järjestelmän vaaleaan ja tummaan tilaan.
+• Hakuoperaattorit suoraan osoiterivillä:
+  - form:10-K / forms:10-K,8-K – rajaa tulokset yhteen tai useampaan SEC-lomakekoodiin (tukee myös välilyönnin sisältäviä koodeja, kuten DEF 14A tai SC 13D)
+  - cik:0000320193 – suodata yhtiön 10-numeroisella tai ilman etunollia kirjoitetulla SEC Central Index Key (CIK) -tunnisteella
+  - after:YYYY-MM-DD / before:YYYY-MM-DD – rajaa ilmoitusten jättöpäivät ISO-päivämäärillä muodossa YYYY-MM-DD
+  - "revenue recognition" – hae täsmälleen annetussa muodossa esiintyvää fraasia ilmoitustekstistä
+• SEC:n käyttösääntöjen mukainen User-Agent-tuki: lähettää automaattisesti vaatimusten mukaisen oletusarvoisen User-Agent-otsakkeen; Firefoxissa voit halutessasi antaa kohdassa ”Yhteyssähköposti (SEC:n suositus)” oman sähköpostiosoitteen, joka tallennetaan ainoastaan paikallisesti selaimeen.
 
-Huomautus kielestä: SEC EDGAR -asiakirjat on indeksoitu alkuperäisellä kielellään (pääosin englanniksi). Käytä kokotekstihaussa englanninkielisiä talous- ja tilinpäätöstermejä.
+Huomautus asiakirjojen kielestä: SEC EDGAR -ilmoitukset indeksoidaan alkuperäisellä jättökielellään (pääosin englanniksi). Käytä kokotekstihaussa englanninkielisiä talous-, tilinpäätös- ja lakitermejä.
 
-Tietosuoja ja vastuuvapaus: Yhteydet muodostetaan vain osoitteisiin sec.gov ja efts.sec.gov ilman analytiikkaa. Riippumaton laajennus, ei sidoksissa Yhdysvaltain SEC:hen.
+Tietosuoja ja tiedoksianto: Laajennus pyytää käyttöoikeuden ainoastaan osoitteeseen efts.sec.gov (ei selaimen sivuhistorian tai avointen välilehtien käyttöoikeutta). Ei telemetriaa, kävijäanalytiikkaa tai yhteyksiä muihin ulkoisiin palvelimiin kuin sec.gov ja efts.sec.gov. Mahdollinen vapaaehtoinen yhteyssähköposti (Firefoxissa) säilyy selaimen paikallisessa tallennustilassa ja lähetetään vain osoitteeseen efts.sec.gov HTTP-pyynnön User-Agent-otsakkeessa. Riippumaton työkalu; ei sidoksissa Yhdysvaltain SEC:hen eikä sen tukema tai hyväksymä.

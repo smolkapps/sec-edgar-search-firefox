@@ -1,1 +1,1 @@
-Visatekstė paieška JAV SEC EDGAR ataskaitose iš adreso juostos (įveskite „edgar“) arba iškylančiojo lango be API rakto.
+JAV SEC EDGAR dokumentų viso teksto paieška adreso juostoje (įveskite „edgar“) arba plėtinio langelyje per viešąją SEC prieigą.

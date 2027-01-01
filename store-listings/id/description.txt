@@ -1,15 +1,15 @@
-Telusuri basis data teks lengkap pelaporan perusahaan EDGAR milik Komisi Sekuritas dan Bursa AS (SEC) langsung dari bilah alamat atau popup bilah alat. Menggunakan endpoint publik SEC tanpa akun dan tanpa kunci API.
+Telusuri basis data teks lengkap laporan dan dokumen keterbukaan perusahaan di EDGAR milik Komisi Sekuritas dan Bursa Amerika Serikat (SEC) langsung dari bilah alamat browser atau popup bilah alat. Semua pencarian dijalankan langsung ke endpoint publik SEC EDGAR tanpa akun dan tanpa kunci API.
 
 Fitur utama
-• Pencarian bilah alamat: ketik "edgar" diikuti spasi dan kueri Anda untuk membuka hasil EDGAR atau mempersempit berdasarkan jenis formulir.
-• Popup pencarian cepat: masukkan kata kunci atau frasa bertanda kutip, pilih chip formulir SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K), dan atur rentang tanggal pelaporan.
+• Pencarian cepat dari bilah alamat: ketik "edgar" diikuti spasi dan kata kunci Anda untuk langsung membuka hasil pencarian teks lengkap EDGAR atau memfilter jenis formulir dengan satu klik.
+• Pencarian dari popup bilah alat: masukkan kata kunci atau frasa dalam tanda kutip, pilih filter formulir SEC umum (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G termasuk SCHEDULE 13D/13G pasca-2024, 424B5, 20-F, 6-K), batasi rentang tanggal pelaporan ("Dari tanggal" dan "Sampai tanggal"), klik "Cari", lalu buka dokumen secara langsung (termasuk tampilan HTML rapi untuk Form 4 dan 13F-HR), lihat "indeks pelaporan", atau klik "Buka di EDGAR ↗". Tampilan otomatis mengikuti tema terang atau gelap sistem.
 • Operator kueri langsung di bilah alamat:
-  - form:10-K / forms:10-K,8-K — membatasi hasil ke satu atau beberapa kode formulir SEC
-  - cik:0000320193 — memfilter berdasarkan nomor CIK emiten
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — membatasi tanggal pelaporan dalam format YYYY-MM-DD
-  - "revenue recognition" — mencari kecocokan frasa persis di dalam isi laporan
-• Kepatuhan akses wajar SEC: opsi email kontak untuk header User-Agent yang hanya disimpan secara lokal di browser Anda.
+  - form:10-K / forms:10-K,8-K — membatasi hasil ke satu atau beberapa kode formulir SEC (termasuk kode lebih dari satu kata seperti DEF 14A atau SC 13D)
+  - cik:0000320193 — memfilter berdasarkan nomor SEC Central Index Key (CIK) 10 digit atau tanpa angka nol di depan
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — membatasi tanggal pelaporan dengan format tanggal ISO YYYY-MM-DD
+  - "revenue recognition" — mencari kecocokan frasa persis di dalam isi dokumen
+• Dukungan User-Agent sesuai kebijakan akses wajar SEC: mengirimkan header HTTP User-Agent standar yang patuh secara otomatis; di Firefox, Anda juga dapat mengisi alamat email sendiri secara opsional pada bagian "Email kontak (disarankan oleh SEC)" yang hanya disimpan secara lokal di browser Anda.
 
-Catatan bahasa dokumen: laporan di SEC EDGAR diindeks dalam bahasa asli penyampaiannya (terutama bahasa Inggris). Gunakan istilah keuangan berbahasa Inggris saat mencari teks lengkap.
+Catatan bahasa dokumen: Dokumen di SEC EDGAR diindeks sesuai naskah asli yang disampaikan ke SEC (umumnya dalam bahasa Inggris). Gunakan istilah keuangan, akuntansi, atau hukum berbahasa Inggris saat melakukan pencarian teks lengkap.
 
-Privasi & penafian: Hanya terhubung ke sec.gov dan efts.sec.gov tanpa telemetri atau pelacakan. Ekstensi independen, tidak berafiliasi dengan U.S. SEC.
+Privasi & keterbukaan: Hanya meminta izin akses host ke efts.sec.gov (tanpa izin akses riwayat penjelajahan maupun tab). Tanpa telemetri, analitik, atau server pihak ketiga selain sec.gov dan efts.sec.gov. Email kontak opsional (khusus Firefox) tetap tersimpan di penyimpanan lokal browser dan hanya dikirim ke efts.sec.gov melalui header User-Agent. Ekstensi independen; tidak berafiliasi dengan atau didukung oleh SEC AS.

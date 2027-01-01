@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Tìm kiếm toàn văn hồ sơ công bố U.S. SEC EDGAR từ thanh địa chỉ (gõ \"edgar\") hoặc cửa sổ bật lên qua API công khai.",
+    "message": "Tìm toàn văn và hồ sơ công ty trên SEC EDGAR Hoa Kỳ từ thanh địa chỉ (gõ \"edgar\") hoặc cửa sổ tiện ích qua cổng SEC công khai.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "trang đầy đủ",
+    "message": "trang web đầy đủ",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -20,7 +20,7 @@
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "Tìm hồ sơ nộp SEC EDGAR",
+    "message": "Tìm kiếm hồ sơ công bố trên SEC EDGAR",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -52,15 +52,15 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "ban@vidu.vn",
+    "message": "ban@example.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC yêu cầu các công cụ tự động khai báo định danh. Email của bạn được gửi trong tiêu đề User-Agent và chỉ lưu cục bộ trên trình duyệt này.",
+    "message": "SEC đề nghị các công cụ truy cập tự động nêu rõ thông tin nhận diện. Email của bạn được gửi kèm trong tiêu đề User-Agent và chỉ lưu ngay trên trình duyệt này.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "Khớp $COUNT$ hồ sơ",
+    "message": "Tìm thấy $COUNT$ hồ sơ phù hợp",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "Khớp $COUNT$ hồ sơ",
+    "message": "Tìm thấy $COUNT$ hồ sơ phù hợp",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(hiển thị $LIMIT$ kết quả đầu)",
+    "message": "(hiển thị $LIMIT$ hồ sơ đầu)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -94,11 +94,11 @@
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Dữ liệu: U.S. SEC EDGAR (công khai). Không liên kết với SEC.",
+    "message": "Dữ liệu: SEC EDGAR Hoa Kỳ (công khai). Không trực thuộc SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "Tìm kiếm EDGAR thất bại: HTTP $STATUS$",
+    "message": "Không thể tìm kiếm toàn văn EDGAR: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Tìm toàn văn SEC EDGAR — nhập cụm từ, VD: “revenue recognition” form:10-K",
+    "message": "Tìm toàn văn hồ sơ SEC EDGAR — nhập từ khóa, VD: “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "sau $DATE$",
+    "message": "từ ngày $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "trước $DATE$",
+    "message": "đến ngày $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "Thu hẹp theo $FORM$ — $QUERY$",
+    "message": "Lọc biểu mẫu $FORM$ — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

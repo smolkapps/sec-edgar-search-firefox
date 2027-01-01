@@ -1,15 +1,15 @@
-Maghanap sa full-text filing database na EDGAR ng U.S. Securities and Exchange Commission (SEC) direkta mula sa address bar o toolbar popup. Gumagamit ng pampublikong SEC endpoint nang walang account o API key.
+Maghanap sa EDGAR full-text filing database ng U.S. Securities and Exchange Commission (SEC) nang direkta mula sa address bar ng browser o sa popup sa toolbar. Tumatakbo ang mga paghahanap sa mga pampublikong endpoint ng SEC EDGAR nang hindi kailangan ng account o API key.
 
-Mga pangunahing tampok
-• Paghahanap sa address bar: i-type ang "edgar" na sinundan ng space at ng iyong query para buksan ang resulta sa EDGAR o mag-filter ayon sa form.
-• Popup sa paghahanap: maglagay ng mga keyword o eksaktong parirala, pumili ng mga karaniwang SEC form (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K), at magtakda ng saklaw ng petsa.
+Mga pangunahing kakayahan
+• Paghahanap gamit ang keyword sa address bar: i-type ang "edgar" na sinusundan ng space at ng iyong hinahanap para buksan ang mga full-text na resulta sa EDGAR o pumili ng isang-click na paglilimita ayon sa form.
+• Paghahanap sa popup ng toolbar: maglagay ng mga keyword o pariralang nasa panipi, pumili ng mga karaniwang SEC form (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G kabilang ang SCHEDULE 13D/13G mula 2024, 424B5, 20-F, 6-K), mag-filter ayon sa petsa ng filing (Mula / Hanggang), magbukas ng naka-render na HTML view para sa Form 4 at 13F-HR, at sumunod sa light o dark mode ng system.
 • Mga inline operator sa address bar:
-  - form:10-K / forms:10-K,8-K — limitahan ang resulta sa isa o higit pang SEC form code
-  - cik:0000320193 — mag-filter gamit ang CIK ng kompanya
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — magtakda ng petsa ng filing sa format na YYYY-MM-DD
-  - "revenue recognition" — hanapin ang eksaktong parirala sa loob ng dokumento
-• Pagsunod sa SEC Fair Access: opsyonal na contact email para sa User-Agent header na lokal lang na nakaimbak sa iyong browser.
+  - form:10-K / forms:10-K,8-K — limitahan ang mga resulta sa isa o higit pang SEC form code (kabilang ang mga form na may space gaya ng DEF 14A o SC 13D)
+  - cik:0000320193 — mag-filter gamit ang 10-digit o walang leading zero na SEC Central Index Key (CIK)
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — magtakda ng saklaw ng petsa ng filing (mula / hanggang) sa ISO format na YYYY-MM-DD
+  - "revenue recognition" — hanapin ang eksaktong parirala sa teksto ng filing
+• Suporta sa User-Agent para sa SEC fair access: awtomatikong nagpapadala ng default na User-Agent na sumusunod sa patakaran ng SEC; sa Firefox, maaari kang maglagay ng opsyonal na contact email na sa iyong browser lang naka-save.
 
-Paalala sa wika ng dokumento: naka-index ang mga filing sa SEC EDGAR sa orihinal na wikang isinumite (karamihan ay Ingles). Gumamit ng mga terminong pinansyal sa Ingles sa paghahanap.
+Paalala sa wika ng mga filing: naka-index ang mga filing sa SEC EDGAR sa orihinal na tekstong isinumite (pangunahin sa Ingles). Gumamit ng mga terminong pinansyal o legal sa Ingles kapag naghahanap sa buong teksto.
 
-Privacy at paunawa: Kumokonekta lamang sa sec.gov at efts.sec.gov nang walang tracking. Independiyenteng extension at hindi kaakibat ng U.S. SEC.
+Privacy at paunawa: Humihingi lamang ng host access sa efts.sec.gov (walang pahintulot sa history ng pagba-browse o mga tab). Walang telemetry, analytics, o panlabas na server maliban sa sec.gov at efts.sec.gov. Nananatili sa lokal na storage ng browser ang anumang opsyonal na contact email (sa Firefox) at ipinapadala lamang sa efts.sec.gov sa User-Agent header. Independiyenteng tool; hindi kaakibat o ineendorso ng U.S. SEC.

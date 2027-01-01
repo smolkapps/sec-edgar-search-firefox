@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "అడ్రస్ బార్ (\"edgar\" టైప్ చేయండి) లేదా పాప్అప్ ద్వారా అమెరికా SEC EDGAR ఫైలింగ్స్‌లో పూర్తి-పాఠ్య శోధన చేయండి.",
+    "message": "అడ్రస్ బార్ (\"edgar\") లేదా పాప్అప్ నుండి పబ్లిక్ SEC ఎండ్-పాయింట్ల ద్వారా U.S. SEC EDGAR పూర్తి-పాఠ్య, కంపెనీ ఫైలింగులను శోధించండి.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,15 +12,15 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "పూర్తి సైట్",
+    "message": "EDGAR వెబ్ శోధన",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
-    "message": "ఉదా. \"climate change\" లేదా revenue recognition",
+    "message": "ఉదా: \"climate change\" లేదా revenue recognition",
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "SEC EDGAR ఫైలింగ్స్ శోధించండి",
+    "message": "SEC EDGAR ఫైలింగులను శోధించండి",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -28,15 +28,15 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "తర్వాత",
+    "message": "తేదీ నుండి",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "ముందు",
+    "message": "తేదీ వరకు",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
-    "message": "శోధించు",
+    "message": "శోధించండి",
     "description": "Primary submit button label in the popup search form."
   },
   "searchingButton": {
@@ -44,11 +44,11 @@
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
-    "message": "EDGAR లో తెరువు ↗",
+    "message": "EDGAR లో తెరవండి ↗",
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "సంప్రదింపు ఇమెయిల్ (SEC సిఫార్సు)",
+    "message": "సంప్రదింపు ఇమెయిల్ (SEC సిఫార్సు చేసినది)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,11 +56,11 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "ఆటోమేటెడ్ సాధనాలు తమను గుర్తించాలని SEC కోరుతుంది. మీ ఇమెయిల్ User-Agent హెడర్‌లో పంపబడుతుంది మరియు ఈ బ్రౌజర్‌లో మాత్రమే నిల్వ ఉంటుంది.",
+    "message": "ఆటోమేటెడ్ టూల్స్ తమ గుర్తింపును తెలపాలని SEC కోరుతుంది. మీ ఇమెయిల్ User-Agent హెడర్ ద్వారా మాత్రమే పంపబడుతుంది; ఈ బ్రౌజరులో మాత్రమే నిల్వ ఉంటుంది.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "$COUNT$ ఫైలింగ్ సరిపోయింది",
+    "message": "$COUNT$ ఫైలింగ్ సరిపోలింది",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "$COUNT$ ఫైలింగ్స్ సరిపోయాయి",
+    "message": "$COUNT$ ఫైలింగులు సరిపోలాయి",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(మొదటి $LIMIT$ చూపుతోంది)",
+    "message": "(మొదటి $LIMIT$ చూపబడుతున్నాయి)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -94,11 +94,11 @@
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "డేటా: U.S. SEC EDGAR (పబ్లిక్). SEC తో అనుబంధం లేదు.",
+    "message": "డేటా: U.S. SEC EDGAR (పబ్లిక్). SEC తో అధికారిక సంబంధం లేదు.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR శోధన విఫలమైంది: HTTP $STATUS$",
+    "message": "EDGAR పూర్తి-పాఠ్య శోధన విఫలమైంది: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,11 +108,11 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC EDGAR పూర్తి-పాఠ్య శోధన — పదబంధం టైప్ చేయండి, ఉదా. “revenue recognition” form:10-K",
+    "message": "SEC EDGAR పూర్తి-పాఠ్య ఫైలింగులలో శోధించండి — పదం లేదా పదబంధం టైప్ చేయండి, ఉదా: “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "SEC EDGAR లో శోధించు — $SUMMARY$",
+    "message": "SEC EDGAR లో శోధించండి — $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -122,11 +122,11 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(అన్ని ఫైలింగ్స్)",
+    "message": "(అన్ని ఫైలింగులు)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
-    "message": "ఫారమ్‌లు: $FORMS$",
+    "message": "ఫారములు: $FORMS$",
     "description": "Omnibox summary segment listing active SEC form filters.",
     "placeholders": {
       "forms": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "$DATE$ తర్వాత",
+    "message": "$DATE$ నుండి",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "$DATE$ ముందు",
+    "message": "$DATE$ వరకు",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "$FORM$ కు పరిమితం చేయి — $QUERY$",
+    "message": "$FORM$ ఫారముకు పరిమితం చేయండి — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

@@ -1,9 +1,9 @@
 {
   "locale": "el",
   "bcp47": "el",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "Αναζήτηση SEC EDGAR",
-  "summary": "Αναζήτηση πλήρους κειμένου σε καταθέσεις U.S. SEC EDGAR από τη γραμμή διευθύνσεων («edgar») ή το αναδυόμενο παράθυρο.",
+  "summary": "Αναζήτηση πλήρους κειμένου στις δημόσιες υποβολές SEC EDGAR (ΗΠΑ) από τη γραμμή διευθύνσεων («edgar») ή το αναδυόμενο παράθυρο.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

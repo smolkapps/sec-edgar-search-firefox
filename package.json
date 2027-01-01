@@ -1,6 +1,6 @@
 {
   "name": "sec-edgar-search-firefox",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Browser MV3 extension: search SEC EDGAR full-text filings from the address bar or a popup.",
   "type": "module",
   "license": "MIT",

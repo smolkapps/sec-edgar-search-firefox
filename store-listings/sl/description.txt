@@ -1,15 +1,15 @@
-Iščite po polno-tekstovni zbirki regulatornih objav EDGAR ameriške komisije za vrednostne papirje in borzo (SEC) neposredno iz naslovne vrstice ali pojavnega okna. Temelji na javnih končnih točkah SEC brez računa in ključa API.
+Iščite po celotnem besedilu regulatornih objav in finančnih poročil družb v zbirki EDGAR Ameriške komisije za vrednostne papirje in borzo (U.S. SEC) neposredno iz naslovne vrstice brskalnika ali pojavnega okna v orodni vrstici. Poizvedbe se izvajajo neposredno prek javnih vmesnikov sistema SEC EDGAR — brez uporabniškega računa in brez ključa API.
 
 Glavne zmožnosti
-• Iskanje v naslovni vrstici: vtipkajte "edgar", presledek in poizvedbo za odpiranje rezultatov v EDGAR ali hitro filtriranje po obrazcu.
-• Pojavno iskalno okno: vnesite ključne besede ali natančne besedne zveze, izberite obrazce SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) in določite časovno obdobje.
-• Iskalni operatorji v naslovni vrstici:
-  - form:10-K / forms:10-K,8-K — omejitev na eno ali več oznak obrazcev SEC
-  - cik:0000320193 — filtriranje po številki CIK izdajatelja
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — omejitev datumov objave v zapisu YYYY-MM-DD
-  - "revenue recognition" — iskanje natančne besedne zveze v besedilu poročila
-• Skladnost s pravili SEC Fair Access: izbirni kontaktni e-poštni naslov za glavo User-Agent, shranjen izključno lokalno v brskalniku.
+• Iskanje s ključno besedo v naslovni vrstici: vtipkajte "edgar", presledek in iskalno poizvedbo, da neposredno odprete rezultate iskanja po celotnem besedilu v sistemu EDGAR ali z enim klikom izberete predlagano zožitev po obrazcu (npr. „Omeji na obrazec 10-K“).
+• Iskanje v pojavnem oknu orodne vrstice: vnesite ključne besede ali točne besedne zveze v narekovajih, vklopite filtre za pogoste obrazce SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G vključno z oznakama SCHEDULE 13D/13G po letu 2024, 424B5, 20-F, 6-K), omejite datumsko obdobje objave s poljema „Od“ in „Do“ ter zaženite iskanje z gumbom „Išči“. Iz rezultatov lahko odprete urejen prikaz HTML za obrazca Form 4 in 13F-HR, odprete „kazalo objave“ z vsemi priloženimi dokumenti ali preidete na polni spletni iskalnik s povezavo „Odpri v sistemu EDGAR ↗“. Vmesnik samodejno sledi svetlemu in temnemu načinu sistema.
+• Iskalni operatorji neposredno v naslovni vrstici:
+  - form:10-K / forms:10-K,8-K — omejitev rezultatov na eno ali več oznak obrazcev SEC (vključno z večbesednimi oznakami, kot sta DEF 14A ali SC 13D)
+  - cik:0000320193 — filtriranje po 10-mestni številki SEC Central Index Key (CIK) z vodilnimi ničlami ali brez njih
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — omejitev datuma objave z mejama v zapisu ISO YYYY-MM-DD
+  - "revenue recognition" — ujemanje točne besedne zveze v besedilu objave
+• Podpora za glavo User-Agent po pravilih pravičnega dostopa SEC: razširitev samodejno pošilja skladno privzeto glavo HTTP User-Agent; v brskalniku Firefox pa lahko v razdelku „Kontaktni e-poštni naslov (priporoča SEC)“ po želji vnesete lastni e-poštni naslov, ki ostane shranjen izključno lokalno v brskalniku.
 
-Opomba o jeziku dokumentov: objave v SEC EDGAR so indeksirane v izvirnem jeziku oddaje (večinoma v angleščini). Za iskanje po besedilu uporabite angleške finančne izraze.
+Opomba o jeziku objav: dokumenti v zbirki SEC EDGAR so indeksirani v izvirnem oddanem besedilu (pretežno v angleščini). Za poizvedbe po celotnem besedilu uporabite angleške finančne ali pravne izraze.
 
-Zasebnost in razkritje: Povezuje se samo s sec.gov in efts.sec.gov brez telemetrije. Neodvisna razširitev, ki ni povezana z U.S. SEC.
+Zasebnost in razkritja: razširitev zahteva mrežni dostop samo do gostitelja efts.sec.gov (brez dovoljenj za zgodovino brskanja ali zavihke). Ne uporablja telemetrije, analitike ali zunanjih strežnikov zunaj domen sec.gov in efts.sec.gov. Morebitni izbirni kontaktni e-poštni naslov (v Firefoxu) ostane v lokalni shrambi brskalnika in se pošilja izključno strežniku efts.sec.gov v glavi User-Agent. Neodvisno orodje; ni povezano s komisijo U.S. SEC in nima njene odobritve.

@@ -1,0 +1,15 @@
+Søk i fulltekst i selskapsinnleveringer i EDGAR-databasen hos det amerikanske verdipapir- og finanstilsynet (SEC) direkte fra nettleserens adressefelt eller søkepanelet på verktøylinjen. Alle søk går mot offentlige SEC EDGAR-endepunkter – helt uten brukerkonto eller API-nøkkel.
+
+Hovedfunksjoner
+• Hurtigsøk i adressefeltet: Skriv "edgar" etterfulgt av mellomrom og søket ditt for å åpne fullteksttreff i EDGAR eller avgrense til en skjematype med ett klikk.
+• Søkepanel på verktøylinjen: Skriv inn nøkkelord eller eksakte fraser i anførselstegn, velg vanlige SEC-skjemaer (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G inkludert SCHEDULE 13D/13G etter 2024, 424B5, 20-F, 6-K), avgrens på innleveringsdato («Fra og med» / «Til og med»), åpne ferdig formaterte HTML-visninger for Form 4 og 13F-HR, og følg systemets lyse eller mørke modus automatisk.
+• Søkeoperatorer direkte i adressefeltet:
+  - form:10-K / forms:10-K,8-K – begrens treffene til én eller flere SEC-skjemakoder (også flerordsskjemaer som DEF 14A eller SC 13D)
+  - cik:0000320193 – filtrer på 10-sifret eller forkortet SEC Central Index Key (CIK) uten ledende nuller
+  - after:YYYY-MM-DD / before:YYYY-MM-DD – avgrens innleveringsdatoer med ISO-datoer på formen YYYY-MM-DD
+  - "revenue recognition" – søk etter en eksakt frase i dokumentteksten
+• Støtte for SECs retningslinjer for User-Agent: Sender automatisk et gyldig standard HTTP-hode for User-Agent; i Firefox kan du valgfritt oppgi din egen kontakt-e-post («Kontakt-e-post (anbefalt av SEC)»), som kun lagres lokalt i nettleseren.
+
+Merknad om dokumentspråk: Innleveringer i SEC EDGAR er indeksert på originalspråket de ble sendt inn på (hovedsakelig engelsk). Bruk derfor engelske finansielle eller juridiske faguttrykk ved fulltekstsøk.
+
+Personvern og opplysninger: Ber kun om vertstilgang til efts.sec.gov (ingen tilgang til nettleserhistorikk eller åpne faner). Ingen telemetri, bruksanalyse eller eksterne tjenere utover sec.gov og efts.sec.gov. Eventuell valgfri kontakt-e-post (i Firefox) forblir i nettleserens lokale lagring og sendes kun til efts.sec.gov i HTTP-hodet User-Agent. Uavhengig verktøy som verken er tilknyttet eller godkjent av amerikanske SEC.

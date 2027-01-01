@@ -1,18 +1,18 @@
 {
   "appName": {
-    "message": "SEC EDGAR Zoeken",
+    "message": "Zoeken in SEC EDGAR",
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Doorzoek Amerikaanse SEC EDGAR-deponeringen in volledige tekst via de adresbalk (typ \"edgar\") of de pop-up zonder API-sleutel.",
+    "message": "Doorzoek de volledige tekst van Amerikaanse SEC-deponeringen vanuit de adresbalk (\"edgar\") of pop-up via openbare EDGAR-eindpunten.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
-    "message": "SEC EDGAR Zoeken",
+    "message": "Zoeken in SEC EDGAR",
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "volledige site",
+    "message": "EDGAR-zoekpagina",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -28,35 +28,35 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "Na",
+    "message": "Vanaf",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "Voor",
+    "message": "Tot en met",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
-    "message": "Zoeken",
+    "message": "Zoek",
     "description": "Primary submit button label in the popup search form."
   },
   "searchingButton": {
-    "message": "Zoeken…",
+    "message": "Bezig met zoeken…",
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
-    "message": "Openen op EDGAR ↗",
+    "message": "Open op EDGAR ↗",
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "Contact-e-mailadres (aanbevolen door SEC)",
+    "message": "E-mailadres voor contact (aanbevolen door de SEC)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "jij@voorbeeld.nl",
+    "message": "naam@example.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "De SEC vraagt geautomatiseerde tools zich te identificeren. Je e-mailadres wordt meegestuurd in de User-Agent-header en alleen lokaal in deze browser bewaard.",
+    "message": "De SEC vraagt geautomatiseerde tools om zich te identificeren. Je e-mailadres wordt meegestuurd in de User-Agent-header en uitsluitend lokaal in deze browser opgeslagen.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
@@ -90,11 +90,11 @@
     }
   },
   "filingIndexLink": {
-    "message": "deponeringsindex",
+    "message": "documentindex",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Gegevens: U.S. SEC EDGAR (openbaar). Niet gelieerd aan de SEC.",
+    "message": "Gegevens: Amerikaanse SEC EDGAR (openbaar). Niet gelieerd aan de SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
@@ -112,7 +112,7 @@
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "Zoeken in SEC EDGAR — $SUMMARY$",
+    "message": "Zoek in SEC EDGAR — $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "na $DATE$",
+    "message": "vanaf $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "voor $DATE$",
+    "message": "tot en met $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "Beperk tot $FORM$ — $QUERY$",
+    "message": "Filter op $FORM$ — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

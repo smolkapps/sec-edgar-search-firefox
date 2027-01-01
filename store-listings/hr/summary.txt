@@ -1,1 +1,1 @@
-Pretražujte cjeloviti tekst podnesaka U.S. SEC EDGAR iz adresne trake (upišite "edgar") ili skočnog prozora bez API ključa.
+Pretražujte puni tekst podnesaka tvrtki u SEC EDGAR-u iz adresne trake (upišite "edgar") ili skočnog prozora putem javnih sučelja.

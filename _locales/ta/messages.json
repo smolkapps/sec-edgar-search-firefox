@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "முகவரிப் பட்டை (\"edgar\") அல்லது பாப்-அப் வழியாக அமெரிக்க SEC EDGAR ஆவணங்களில் முழு-உரைத் தேடல் செய்யுங்கள்.",
+    "message": "முகவரிப் பட்டை (\"edgar\" என உள்ளிடுக) அல்லது பாப்-அப் மூலம் பொது SEC முனைகளில் U.S. SEC EDGAR முழு-உரை, நிறுவன ஆவணங்களைத் தேடவும்.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "முழுத் தளம்",
+    "message": "EDGAR இணையத் தேடல்",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -20,7 +20,7 @@
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "SEC EDGAR ஆவணங்களைத் தேடு",
+    "message": "SEC EDGAR தாக்கல் ஆவணங்களைத் தேடவும்",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -28,15 +28,15 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "இதற்குப் பிறகு",
+    "message": "தேதி முதல்",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "இதற்கு முன்",
+    "message": "தேதி வரை",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
-    "message": "தேடு",
+    "message": "தேடவும்",
     "description": "Primary submit button label in the popup search form."
   },
   "searchingButton": {
@@ -44,7 +44,7 @@
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
-    "message": "EDGAR-இல் திற ↗",
+    "message": "EDGAR-இல் திறக்கவும் ↗",
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
@@ -56,11 +56,11 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "தானியங்கி கருவிகள் தங்களை அடையாளப்படுத்த SEC கோருகிறது. உங்கள் மின்னஞ்சல் User-Agent தலைப்பில் அனுப்பப்பட்டு இந்த உலாவியில் மட்டுமே சேமிக்கப்படும்.",
+    "message": "தானியங்கிக் கருவிகள் அடையாளத் தகவலை வழங்க வேண்டும் என SEC கேட்டுக்கொள்கிறது. உங்கள் மின்னஞ்சல் User-Agent தலைப்பில் மட்டுமே அனுப்பப்படும்; இந்த உலாவியில் மட்டுமே சேமிக்கப்படும்.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "$COUNT$ ஆவணம் பொருந்தியது",
+    "message": "$COUNT$ தாக்கல் ஆவணம் பொருந்தியது",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "$COUNT$ ஆவணங்கள் பொருந்தின",
+    "message": "$COUNT$ தாக்கல் ஆவணங்கள் பொருந்தின",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "ஆவண அட்டவணை",
+    "message": "தாக்கல் அட்டவணை",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "தரவு: U.S. SEC EDGAR (பொது). SEC உடன் தொடர்புடையதல்ல.",
+    "message": "தரவு: U.S. SEC EDGAR (பொதுத் தரவு). SEC-உடன் அதிகாரப்பூர்வத் தொடர்பில்லை.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR தேடல் தோல்வி: HTTP $STATUS$",
+    "message": "EDGAR முழு-உரைத் தேடல் தோல்வியடைந்தது: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,11 +108,11 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC EDGAR முழு-உரைத் தேடல் — தொடரை உள்ளிடவும், எ.கா. “revenue recognition” form:10-K",
+    "message": "SEC EDGAR தாக்கல் ஆவணங்களில் முழு-உரைத் தேடல் — சொல் அல்லது சொற்றொடரை உள்ளிடவும், எ.கா. “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "SEC EDGAR தேடல் — $SUMMARY$",
+    "message": "SEC EDGAR-இல் தேடவும் — $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -122,7 +122,7 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(அனைத்து ஆவணங்களும்)",
+    "message": "(அனைத்துத் தாக்கல் ஆவணங்களும்)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "$DATE$ பிறகு",
+    "message": "$DATE$ முதல்",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "$DATE$ முன்",
+    "message": "$DATE$ வரை",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "$FORM$ படிவத்திற்குச் சுருக்கு — $QUERY$",
+    "message": "$FORM$ படிவத்தில் மட்டும் தேடவும் — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

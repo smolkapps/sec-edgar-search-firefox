@@ -26,6 +26,20 @@ const root = resolve(__dirname, "..");
 const dist = resolve(root, "dist");
 const distChromium = resolve(root, "dist-chromium");
 
+// Firefox resolves Norwegian as `nb` (`nb-NO`) and `nn` (`nn-NO`) and supports
+// Burmese (`my`) and Urdu (`ur`), whereas Chrome Web Store rejects locale
+// folders outside its official supported locale list.
+const FIREFOX_ONLY_LOCALES = ["my", "nb", "nn", "ur"];
+const CWS_SUPPORTED_LOCALES = new Set([
+  "am", "ar", "bg", "bn", "ca", "cs", "da", "de", "el",
+  "en", "en_AU", "en_GB", "en_US", "es", "es_419", "et",
+  "fa", "fi", "fil", "fr", "gu", "he", "hi", "hr", "hu",
+  "id", "it", "ja", "kn", "ko", "lt", "lv", "ml", "mr",
+  "ms", "nl", "no", "pl", "pt_BR", "pt_PT", "ro", "ru",
+  "sk", "sl", "sr", "sv", "sw", "ta", "te", "th", "tr",
+  "uk", "vi", "zh_CN", "zh_TW",
+]);
+
 async function exists(p) {
   try {
     await access(p, constants.F_OK);
@@ -85,6 +99,15 @@ async function verifyBundle(dir, manifest, target) {
       );
       process.exit(1);
     }
+    const fxLocales = new Set(await readdir(resolve(dir, "_locales")));
+    for (const req of ["no", "nb", "nn", "fa", "ur", "my"]) {
+      if (!fxLocales.has(req)) {
+        console.error(
+          `FINALIZE FAILED (firefox) — missing required locale _locales/${req}`
+        );
+        process.exit(1);
+      }
+    }
   } else {
     const sw = manifest?.background?.service_worker;
     if (sw !== "background/index.js") {
@@ -96,6 +119,14 @@ async function verifyBundle(dir, manifest, target) {
     if ("browser_specific_settings" in manifest) {
       console.error(
         "FINALIZE FAILED (chromium) — browser_specific_settings must be omitted"
+      );
+      process.exit(1);
+    }
+    const crLocales = await readdir(resolve(dir, "_locales"));
+    const invalidCws = crLocales.filter((loc) => !CWS_SUPPORTED_LOCALES.has(loc));
+    if (invalidCws.length) {
+      console.error(
+        `FINALIZE FAILED (chromium) — non-CWS-valid locale folder(s): ${invalidCws.join(", ")}`
       );
       process.exit(1);
     }
@@ -137,6 +168,12 @@ await mkdir(distChromium, { recursive: true });
 await cp(resolve(dist, "_locales"), resolve(distChromium, "_locales"), {
   recursive: true,
 });
+for (const firefoxOnly of FIREFOX_ONLY_LOCALES) {
+  await rm(resolve(distChromium, "_locales", firefoxOnly), {
+    recursive: true,
+    force: true,
+  });
+}
 await cp(resolve(dist, "icons"), resolve(distChromium, "icons"), {
   recursive: true,
 });

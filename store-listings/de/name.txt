@@ -1,1 +1,1 @@
-SEC EDGAR-Suche
+SEC-EDGAR-Suche

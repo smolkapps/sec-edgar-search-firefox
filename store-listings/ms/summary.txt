@@ -1,1 +1,1 @@
-Cari teks penuh pemfailan syarikat U.S. SEC EDGAR dari bar alamat (taip "edgar") atau tetingkap timbul tanpa kunci API.
+Cari teks penuh dan pemfailan syarikat SEC EDGAR AS dari bar alamat (taip "edgar") atau tetingkap timbul melalui titik akhir awam.

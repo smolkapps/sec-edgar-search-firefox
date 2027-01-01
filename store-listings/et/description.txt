@@ -1,15 +1,15 @@
-Otsi USA väärtpaberi- ja börsikomisjoni (SEC) EDGARi täistekstiandmebaasist otse brauseri aadressiribalt või tööriistariba hüpikaknast. Kasutab SEC-i avalikke liideseid ilma konto ja API-võtmeta.
+Otsi USA väärtpaberi- ja börsikomisjoni (SEC) EDGARi aruannete täistekstiandmebaasist otse brauseri aadressiribalt või tööriistariba hüpikaknast. Kõik päringud tehakse otse SEC EDGARi avalike liideste kaudu ilma kasutajakonto ja API-võtmeta.
 
-Põhifunktsioonid
-• Aadressiriba otsing: kirjuta "edgar", tühik ja päring, et avada EDGARi tulemused või piirata otsingut vormi järgi.
-• Hüpikakna otsing: märksõnad ja täpsed fraasid, levinud SEC-i vormide kiirfiltrid (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) ning kuupäevavahemik.
-• Päringuoperaatorid aadressiribal:
-  - form:10-K / forms:10-K,8-K — piira ühe või mitme SEC-i vormikoodiga
-  - cik:0000320193 — filtreeri ettevõtte CIK-tunnuse alusel
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — piira esitamiskuupäevi vormingus YYYY-MM-DD
-  - "revenue recognition" — otsi dokumendi tekstist täpset fraasi
-• SEC Fair Accessi tugi: valikuline kontakte-post User-Agent päises, mis salvestatakse üksnes kohalikus brauseris.
+Põhivõimalused
+• Kiire otsing aadressiribalt: kirjuta "edgar", tühik ja otsingupäring, et avada EDGARi täistekstiotsingu tulemused või piirata otsingut ühe klõpsuga konkreetse vormiga.
+• Otsing tööriistariba hüpikaknast: sisesta märksõnad või jutumärkides täpsed fraasid, lülita sisse levinud SEC-i vormitüüpide kiirfiltrid (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G koos alates 2024. aasta lõpust kasutatavate vormidega SCHEDULE 13D ja SCHEDULE 13G, 424B5, 20-F, 6-K), piira esitamiskuupäevade vahemikku („Alates“ / „Kuni“), käivita päring nupuga „Otsi“, ava vormide Form 4 ja 13F-HR vormindatud HTML-vaated või liigu ametlikku veebiotsingusse lingist „Ava EDGARis ↗“. Kasutajaliides järgib automaatselt süsteemi heledat ja tumedat režiimi.
+• Päringuoperaatorid otse aadressiribal:
+  - form:10-K / forms:10-K,8-K — piira tulemused ühe või mitme SEC-i vormikoodiga (toetab ka tühikut sisaldavaid vormikoode, nt DEF 14A või SC 13D)
+  - cik:0000320193 — filtreeri 10-kohalise või ilma eesnullideta SEC Central Index Key (CIK) ettevõttetunnuse järgi
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — piira esitamiskuupäevi ISO-kuupäevadega kujul YYYY-MM-DD
+  - "revenue recognition" — otsi aruande tekstist täpset fraasi
+• SEC-i õiglase ligipääsu reeglitele vastav päise User-Agent tugi: laiendus saadab automaatselt nõuetekohase vaikimisi päise User-Agent; Firefoxis saad soovi korral jaotises „Kontakt-e-post (SEC-i soovitus)“ lisada oma e-posti aadressi, mis salvestatakse üksnes kohalikku brauserisse.
 
-Märkus keele kohta: SEC EDGARi dokumendid on indekseeritud esitamise algkeeles (peamiselt inglise keeles). Kasuta otsingus ingliskeelseid finantstermineid.
+Märkus dokumentide keele kohta: SEC EDGARi aruanded ja teated indekseeritakse esitamise algkeeles (peamiselt inglise keeles). Kasuta täistekstiotsingus ingliskeelseid finants- ja õigustermineid.
 
-Privaatsus ja teave: Ühendub ainult aadressidega sec.gov ja efts.sec.gov ilma telemeetriata. Sõltumatu laiendus, ei ole seotud USA SEC-iga.
+Privaatsus ja teave: Laiendus küsib võrguõigust ainult aadressile efts.sec.gov (ei küsi sirvimisajaloo ega vahekaartide luba). Puudub telemeetria ja kasutusanalüütika ning ühendusi ei looda ühegi välisserveriga peale sec.gov ja efts.sec.gov. Valikuline kontakt-e-post (Firefoxis) jääb brauseri kohalikku salvestusruumi ja edastatakse ainult aadressile efts.sec.gov päises User-Agent. Sõltumatu tööriist; ei ole USA SEC-iga seotud ega SEC-i heaks kiidetud.

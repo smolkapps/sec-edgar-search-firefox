@@ -1,0 +1,16 @@
+{
+  "locale": "fa",
+  "bcp47": "fa",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
+  "name": "جستجوی SEC EDGAR",
+  "summary": "جستجوی متن کامل گزارش ها و اسناد شرکتی SEC EDGAR آمریکا از نوار نشانی (با نوشتن \"edgar\") یا پنجرهٔ افزونه از درگاه عمومی SEC.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

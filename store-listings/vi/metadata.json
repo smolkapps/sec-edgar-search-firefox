@@ -1,9 +1,9 @@
 {
   "locale": "vi",
   "bcp47": "vi",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "Tìm kiếm SEC EDGAR",
-  "summary": "Tìm kiếm toàn văn hồ sơ công bố U.S. SEC EDGAR từ thanh địa chỉ (gõ \"edgar\") hoặc cửa sổ bật lên qua API công khai.",
+  "summary": "Tìm toàn văn và hồ sơ công ty trên SEC EDGAR Hoa Kỳ từ thanh địa chỉ (gõ \"edgar\") hoặc cửa sổ tiện ích qua cổng SEC công khai.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

@@ -1,1 +1,1 @@
-Fulltextové vyhľadávanie v podaniach US SEC EDGAR z panela s adresou (napíšte „edgar“) alebo vyskakovacieho okna.
+Fulltextové hľadanie vo verejných podaniach firiem v U.S. SEC EDGAR z panela s adresou (napíšte „edgar“) alebo z okna rozšírenia.

@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Søg i amerikanske SEC EDGAR-indberetninger i fuldtekst fra adresselinjen (skriv \"edgar\") eller popuppen uden API-nøgle.",
+    "message": "Fuldtekstsøgning i USA's SEC EDGAR-indberetninger fra adresselinjen (skriv \"edgar\") eller pop op-vinduet via SEC's offentlige API.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "fuldt websted",
+    "message": "hele websiden",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "Efter",
+    "message": "Fra",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "Før",
+    "message": "Til",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "indberetningsindeks",
+    "message": "dokumentoversigt",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Data: U.S. SEC EDGAR (offentlige). Ikke tilknyttet SEC.",
+    "message": "Data: USA's SEC EDGAR (offentlige data). Ikke tilknyttet SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR-fuldtekstsøgning mislykkedes: HTTP $STATUS$",
+    "message": "Fuldtekstsøgning i EDGAR mislykkedes: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Søg i SEC EDGAR i fuldtekst — skriv et udtryk, f.eks. “revenue recognition” form:10-K",
+    "message": "Søg i fuldtekst på SEC EDGAR — skriv et udtryk, f.eks. “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "efter $DATE$",
+    "message": "fra $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "før $DATE$",
+    "message": "til $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {

@@ -1,15 +1,15 @@
-ABD Menkul Kıymetler ve Borsa Komisyonu (SEC) EDGAR tam metin bildirim veritabanında doğrudan adres çubuğundan veya araç çubuğu açılır penceresinden arama yapın. Kamuya açık SEC uç noktalarını kullanır; hesap veya API anahtarı gerektirmez.
+ABD Menkul Kıymetler ve Borsa Komisyonu’nun (SEC) EDGAR tam metin bildirim veritabanında doğrudan tarayıcınızın adres çubuğundan veya araç çubuğundaki açılır pencereden arama yapın. Sorgular, hesap veya API anahtarı gerektirmeden doğrudan kamuya açık SEC EDGAR uç noktaları üzerinden çalışır.
 
 Temel özellikler
-• Adres çubuğu araması: "edgar" yazıp boşluk bırakarak sorgunuzu girin; EDGAR sonuçlarını açın veya tek tıkla form filtreleri uygulayın.
-• Açılır arama penceresi: anahtar kelimeler veya tırnak içinde tam ifadeler girin, sık kullanılan SEC formlarını (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) seçin ve tarih aralığı belirleyin.
+• Adres çubuğundan hızlı arama: "edgar" yazıp bir boşluk bıraktıktan sonra sorgunuzu girerek EDGAR tam metin sonuçlarını doğrudan açın veya tek tıkla belirli bir form türüyle sınırlayın.
+• Araç çubuğu açılır penceresi: Anahtar kelimeler veya tırnak içinde tam ifadeler yazın; sık kullanılan SEC form filtrelerini (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, 2024 sonrası SCHEDULE 13D/13G dahil SC 13D/13G, 424B5, 20-F, 6-K) seçin; "Başlangıç" ve "Bitiş" alanlarıyla bildirim tarih aralığını daraltın; Form 4 ve 13F-HR bildirimlerini işlenmiş HTML görünümünde açın veya "EDGAR’da aç ↗" bağlantısıyla mevcut sorguyu resmî web aramasına aktarın. Arayüz, sisteminizin açık ve koyu tema ayarına otomatik uyum sağlar.
 • Adres çubuğu sorgu operatörleri:
-  - form:10-K / forms:10-K,8-K — sonuçları bir veya birden fazla SEC form koduyla sınırlandırın
-  - cik:0000320193 — şirketin CIK numarasıyla filtreleyin
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — YYYY-MM-DD biçiminde bildirim tarih aralığı belirleyin
-  - "revenue recognition" — rapor metninde tam ifade eşleşmesi arayın
-• SEC adil erişim uyumu: User-Agent başlığı için yalnızca tarayıcınızda yerel olarak saklanan isteğe bağlı iletişim e-postası.
+  - form:10-K / forms:10-K,8-K — sonuçları bir veya birden fazla SEC form koduyla sınırlayın (DEF 14A veya SC 13D gibi boşluklu form kodları dahil)
+  - cik:0000320193 — 10 haneli veya başındaki sıfırlar yazılmamış SEC Central Index Key (CIK) numarasıyla filtreleyin
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — bildirim tarihlerini ISO YYYY-MM-DD biçiminde alt ve üst sınırlarla filtreleyin
+  - "revenue recognition" — bildirim metni içinde tam ifade eşleşmesi arayın
+• SEC adil erişim uyumlu User-Agent desteği: SEC kurallarına uygun varsayılan bir User-Agent başlığını otomatik olarak gönderir; Firefox’ta "İletişim e-postası (SEC tarafından önerilir)" bölümünden yalnızca tarayıcınızda yerel olarak saklanan kendi iletişim e-posta adresinizi isteğe bağlı olarak girebilirsiniz.
 
-Belge dili notu: SEC EDGAR bildirimleri sunulduğu özgün dilde (çoğunlukla İngilizce) dizine eklenir. Tam metin aramalarında İngilizce finans ve muhasebe terimleri kullanın.
+Bildirim dili hakkında not: SEC EDGAR bildirimleri kuruma sunulduğu özgün metinle (çoğunlukla İngilizce) dizine eklenir. Tam metin sorgularında İngilizce finans veya hukuk terimleri kullanın.
 
-Gizlilik ve yasal uyarı: Yalnızca sec.gov ve efts.sec.gov adreslerine bağlanır; izleme veya telemetri içermez. Bağımsız bir araçtır, ABD SEC ile bağlantılı değildir.
+Gizlilik ve yasal açıklama: Yalnızca efts.sec.gov için alan adı erişim izni ister; tarama geçmişi veya sekme izni talep etmez. Telemetri, kullanım analizi ya da sec.gov ve efts.sec.gov dışında herhangi bir harici sunucu kullanmaz. İsteğe bağlı iletişim e-posta adresi (Firefox) yalnızca tarayıcının yerel depolama alanında tutulur ve sadece efts.sec.gov adresine gönderilen sorgularda User-Agent başlığı içinde iletilir. Bağımsız bir araçtır; ABD SEC ile resmî bir bağı yoktur ve kurum tarafından onaylanmış değildir.

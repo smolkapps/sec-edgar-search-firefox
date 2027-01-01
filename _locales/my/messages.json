@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "လိပ်စာဘား (\"edgar\") သို့မဟုတ် ပေါ့ပ်အပ်မှ အမေရိကန် SEC EDGAR တင်သွင်းချက်များကို စာသားအပြည့် ရှာဖွေပါ။",
+    "message": "လိပ်စာဘား (\"edgar\" ရိုက်ပါ) သို့မဟုတ် ပေါ့ပ်အပ်မှ အမေရိကန် SEC EDGAR ကုမ္ပဏီစာတမ်းများကို SEC အများသုံးစနစ်မှ စာသားအပြည့် ရှာဖွေပါ။",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,15 +12,15 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "ဝဘ်ဆိုက်အပြည့်အစုံ",
+    "message": "EDGAR ဝက်ဘ်ဆိုက်",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
-    "message": "ဥပမာ \"climate change\" သို့မဟုတ် revenue recognition",
+    "message": "ဥပမာ - \"climate change\" သို့မဟုတ် revenue recognition",
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "SEC EDGAR တင်သွင်းချက်များကို ရှာဖွေရန်",
+    "message": "SEC EDGAR တင်သွင်းစာတမ်းများကို ရှာဖွေရန်",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "နောက်ပိုင်း",
+    "message": "တင်သွင်းရက် (မှ)",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "မတိုင်မီ",
+    "message": "တင်သွင်းရက် (အထိ)",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -40,7 +40,7 @@
     "description": "Primary submit button label in the popup search form."
   },
   "searchingButton": {
-    "message": "ရှာဖွေနေသည်…",
+    "message": "ရှာဖွေနေပါသည်…",
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
@@ -48,7 +48,7 @@
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "ဆက်သွယ်ရန် အီးမေးလ် (SEC အကြံပြုချက်)",
+    "message": "ဆက်သွယ်ရန် အီးမေးလ် (SEC က အကြံပြုထားသည်)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,11 +56,11 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC သည် အလိုအလျောက် ကိရိယာများကို မိတ်ဆက်ဖော်ပြရန် တောင်းဆိုပါသည်။ သင့်အီးမေးလ်ကို User-Agent ခေါင်းစီးတွင် ပေးပို့ပြီး ဤဘရောက်ဇာ၌သာ သိမ်းဆည်းပါသည်။",
+    "message": "SEC က အလိုအလျောက် စနစ်များမှ ဒေတာရယူရာတွင် ဆက်သွယ်ရန် အချက်အလက် ဖော်ပြပေးရန် သတ်မှတ်ထားပါသည်။ ထည့်သွင်းထားသော အီးမေးလ်ကို User-Agent header ဖြင့်သာ ပေးပို့ပြီး ဤဘရောက်ဇာတွင်သာ သိမ်းဆည်းထားပါသည်။",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "တင်သွင်းချက် $COUNT$ ခု တွေ့ရှိသည်",
+    "message": "ကိုက်ညီသည့် တင်သွင်းစာတမ်း $COUNT$ စောင်",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "တင်သွင်းချက် $COUNT$ ခု တွေ့ရှိသည်",
+    "message": "ကိုက်ညီသည့် တင်သွင်းစာတမ်း $COUNT$ စောင်",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(ပထမဆုံး $LIMIT$ ခု ပြသထားသည်)",
+    "message": "(ပထမဆုံး $LIMIT$ စောင် ပြသထားပါသည်)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "တင်သွင်းချက် အညွှန်း",
+    "message": "တင်သွင်းစာတမ်း အညွှန်း",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "ဒေတာ - U.S. SEC EDGAR (အများပြည်သူသုံး)။ SEC နှင့် မသက်ဆိုင်ပါ။",
+    "message": "ဒေတာအရင်းအမြစ် - အမေရိကန် SEC EDGAR (အများပြည်သူသုံး)။ SEC နှင့် တရားဝင် ဆက်နွှယ်မှု မရှိပါ။",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR ရှာဖွေမှု မအောင်မြင်ပါ - HTTP $STATUS$",
+    "message": "EDGAR စာသားအပြည့် ရှာဖွေမှု မအောင်မြင်ပါ - HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,11 +108,11 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC EDGAR စာသားအပြည့် ရှာဖွေရေး — စကားစု ရိုက်ထည့်ပါ၊ ဥပမာ “revenue recognition” form:10-K",
+    "message": "SEC EDGAR တင်သွင်းစာတမ်းများကို စာသားအပြည့် ရှာဖွေရန် — စကားစု ရိုက်ထည့်ပါ (ဥပမာ - “revenue recognition” form:10-K)",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "SEC EDGAR ရှာဖွေရန် — $SUMMARY$",
+    "message": "SEC EDGAR တွင် ရှာဖွေရန် — $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -122,11 +122,11 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(တင်သွင်းချက်အားလုံး)",
+    "message": "(တင်သွင်းစာတမ်းအားလုံး)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
-    "message": "ဖောင်များ - $FORMS$",
+    "message": "ဖောင် - $FORMS$",
     "description": "Omnibox summary segment listing active SEC form filters.",
     "placeholders": {
       "forms": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "$DATE$ နောက်ပိုင်း",
+    "message": "$DATE$ မှစ၍",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "$DATE$ မတိုင်မီ",
+    "message": "$DATE$ အထိ",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "$FORM$ သို့ ကန့်သတ်ရန် — $QUERY$",
+    "message": "$FORM$ ဖောင်သီးသန့် ရှာဖွေရန် — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

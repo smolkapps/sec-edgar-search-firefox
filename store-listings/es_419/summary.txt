@@ -1,1 +1,1 @@
-Busca reportes y presentaciones de SEC EDGAR a texto completo desde la barra de direcciones ("edgar") o el panel emergente.
+Busca en texto completo reportes de empresas en SEC EDGAR (EE. UU.) desde la barra de direcciones ("edgar") o el panel emergente.

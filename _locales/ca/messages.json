@@ -1,26 +1,26 @@
 {
   "appName": {
-    "message": "Cerca SEC EDGAR",
+    "message": "Cerca a SEC EDGAR",
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Cerca a text complet els registres de la SEC a EDGAR des de la barra d’adreces (escriu «edgar») o la finestra emergent.",
+    "message": "Cerca a text complet documents públics de SEC EDGAR (EUA) des de la barra d’adreces (escriu «edgar») o la finestra emergent.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
-    "message": "Cerca SEC EDGAR",
+    "message": "Cerca a SEC EDGAR",
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "lloc complet",
+    "message": "lloc web d’EDGAR",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
-    "message": "p. ex. \"climate change\" o revenue recognition",
+    "message": "p. ex., \"climate change\" o revenue recognition",
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "Cerca registres a SEC EDGAR",
+    "message": "Cerca documents a SEC EDGAR",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "Després de",
+    "message": "Data inicial",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "Abans de",
+    "message": "Data final",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -52,15 +52,15 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "tu@exemple.cat",
+    "message": "nom@example.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "La SEC demana que les eines automatitzades s’identifiquin. El teu correu s’envia a la capçalera User-Agent i només es desa en aquest navegador.",
+    "message": "La SEC demana que les eines automatitzades s’identifiquin. El correu s’envia a la capçalera User-Agent i només es desa en aquest navegador.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "$COUNT$ registre coincident",
+    "message": "$COUNT$ document trobat",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "$COUNT$ registres coincidents",
+    "message": "$COUNT$ documents trobats",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(mostrant els primers $LIMIT$)",
+    "message": "(es mostren els $LIMIT$ primers)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "índex del registre",
+    "message": "índex de la presentació",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Dades públiques: U.S. SEC EDGAR. Sense afiliació amb la SEC.",
+    "message": "Dades públiques de SEC EDGAR (EUA). Sense afiliació amb la SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "Ha fallat la cerca a EDGAR: HTTP $STATUS$",
+    "message": "Ha fallat la cerca a text complet d’EDGAR: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Cerca a text complet a SEC EDGAR — escriu una expressió, p. ex. “revenue recognition” form:10-K",
+    "message": "Cerca documents a text complet a SEC EDGAR — escriu una consulta, p. ex., “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -122,7 +122,7 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(tots els registres)",
+    "message": "(tots els documents)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "després de $DATE$",
+    "message": "des del $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "abans de $DATE$",
+    "message": "fins al $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "Filtra per $FORM$ — $QUERY$",
+    "message": "Filtra pel formulari $FORM$ — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

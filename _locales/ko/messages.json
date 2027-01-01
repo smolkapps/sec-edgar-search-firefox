@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "주소창(\"edgar\" 입력)이나 팝업에서 미국 SEC EDGAR 공시 서류 원문을 바로 검색합니다. API 키 불필요.",
+    "message": "주소창(\"edgar\" 입력)이나 팝업에서 계정·API 키 없이 SEC 공개 엔드포인트로 미국 SEC EDGAR 공시 본문과 기업 공시를 바로 검색합니다.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "전체 사이트",
+    "message": "EDGAR 검색 사이트",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "시작일",
+    "message": "제출 시작일",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "종료일",
+    "message": "제출 종료일",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -48,7 +48,7 @@
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "연락처 이메일 (SEC 권장 사항)",
+    "message": "연락처 이메일(SEC 권장)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,7 +56,7 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC는 자동화 요청 도구에 식별 정보 표기를 권장합니다. 이메일은 User-Agent 헤더로만 전송되며 이 브라우저에만 저장됩니다.",
+    "message": "SEC는 자동화 도구에 식별 정보 표기를 요청합니다. 입력한 이메일은 User-Agent 헤더를 통해 efts.sec.gov로만 전송되며 이 브라우저에만 저장됩니다.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
@@ -94,7 +94,7 @@
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "데이터: 미국 SEC EDGAR(공개 데이터). SEC와 무관한 독립 도구입니다.",
+    "message": "데이터 출처: 미국 SEC EDGAR(공개). SEC와 무관한 독립 도구입니다.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC EDGAR 본문 검색 — 검색어를 입력하세요 (예: “revenue recognition” form:10-K)",
+    "message": "SEC EDGAR 공시 본문 검색 — 검색어를 입력하세요 (예: “revenue recognition” form:10-K)",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {

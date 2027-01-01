@@ -1,15 +1,15 @@
-Doorzoek de volledige tekst van deponeringen in de Amerikaanse SEC EDGAR-database rechtstreeks vanuit de adresbalk of via de werkbalk-pop-up. Werkt met de openbare SEC EDGAR-eindpunten, zonder account of API-sleutel.
+Doorzoek de volledige tekst van deponeringen in de EDGAR-database van de Amerikaanse beurstoezichthouder SEC (U.S. Securities and Exchange Commission) rechtstreeks vanuit de adresbalk of de pop-up in de werkbalk. Alle zoekopdrachten lopen via openbare SEC EDGAR-eindpunten, zonder account en zonder API-sleutel.
 
-Belangrijkste functies
-• Zoeken via de adresbalk: typ "edgar" gevolgd door een spatie en je zoekopdracht om resultaten op EDGAR te openen of direct op formulier te filteren.
-• Zoekvenster in de werkbalk: voer trefwoorden of exacte zinsdelen in, filter op veelgebruikte SEC-formulieren (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) en stel een datumbereik in.
+Belangrijkste mogelijkheden
+• Zoeken vanuit de adresbalk: typ "edgar" gevolgd door een spatie en je zoekopdracht om resultaten in SEC EDGAR te openen of met één klik te filteren op een formuliercode ("Filter op …").
+• Zoeken via de pop-up in de werkbalk: zoek met trefwoorden of exacte woordcombinaties tussen aanhalingstekens, selecteer veelgebruikte SEC-formulieren (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G inclusief SCHEDULE 13D/13G vanaf eind 2024, 424B5, 20-F, 6-K), begrens de indieningsperiode ("Vanaf" en "Tot en met"), open opgemaakte HTML-weergaven voor Form 4 en 13F-HR, bekijk alle bijlagen via "documentindex" of wissel via "Open op EDGAR ↗" naar de officiële zoekpagina. De pop-up volgt automatisch de lichte of donkere modus van je systeem.
 • Zoekoperatoren in de adresbalk:
-  - form:10-K / forms:10-K,8-K — beperken tot een of meer SEC-formuliercodes
-  - cik:0000320193 — filteren op het CIK-nummer van de onderneming
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — deponeringsdatums begrenzen in YYYY-MM-DD-notatie
-  - "revenue recognition" — zoeken op een exacte woordcombinatie in het verslag
-• SEC Fair Access-ondersteuning: optioneel e-mailadres voor de User-Agent-header, uitsluitend opgeslagen in je eigen browser.
+  - form:10-K / forms:10-K,8-K — resultaten beperken tot een of meer SEC-formuliercodes (ook meerdelige codes zoals DEF 14A of SC 13D)
+  - cik:0000320193 — filteren op de SEC Central Index Key (CIK), tiencijferig of zonder voorloopnullen
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — indieningsdatums begrenzen met ISO-datums in YYYY-MM-DD-notatie
+  - "revenue recognition" — zoeken op een exacte woordcombinatie in de tekst van een deponering
+• Ondersteuning voor SEC User-Agent (fair access): stuurt automatisch een geldige standaard-User-Agent mee; in Firefox kun je onder "E-mailadres voor contact (aanbevolen door de SEC)" optioneel je eigen e-mailadres opgeven, dat uitsluitend lokaal in je browser wordt opgeslagen.
 
-Taal van verslagen: SEC EDGAR-documenten zijn geïndexeerd in de oorspronkelijke indieningstaal (overwegend Engels). Gebruik Engelse financiële termen voor tekstzoekopdrachten.
+Opmerking over de taal van deponeringen: SEC EDGAR-deponeringen zijn geïndexeerd in hun oorspronkelijk ingediende tekst (hoofdzakelijk Engels). Gebruik daarom Engelse financiële of juridische termen voor zoekopdrachten in de volledige tekst.
 
-Privacy & kennisgeving: Maakt uitsluitend verbinding met sec.gov en efts.sec.gov zonder tracking of telemetrie. Onafhankelijke extensie, niet gelieerd aan de Amerikaanse SEC.
+Privacy en transparantie: Vraagt uitsluitend hosttoegang tot efts.sec.gov (geen toegang tot je browsegeschiedenis of geopende tabbladen). Geen telemetrie, gebruiksstatistieken of externe servers buiten sec.gov en efts.sec.gov. Een optioneel e-mailadres voor contact (alleen in Firefox) blijft in de lokale opslag van je browser en wordt uitsluitend in de User-Agent-header naar efts.sec.gov meegestuurd. Onafhankelijke tool; niet gelieerd aan of goedgekeurd door de Amerikaanse SEC.

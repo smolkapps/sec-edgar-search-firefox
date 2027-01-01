@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "অ্যাড্রেস বার (\"edgar\" লিখুন) বা পপআপ থেকে মার্কিন SEC EDGAR ফাইলিংয়ে পূর্ণ-পাঠ্য অনুসন্ধান করুন।",
+    "message": "অ্যাড্রেস বার (\"edgar\" লিখুন) বা পপআপ থেকে পাবলিক SEC এন্ডপয়েন্টে মার্কিন SEC EDGAR পূর্ণ-পাঠ্য ও কোম্পানির ফাইলিং খুঁজুন।",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,15 +12,15 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "সম্পূর্ণ সাইট",
+    "message": "পূর্ণ ওয়েবসাইট",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
-    "message": "যেমন \"climate change\" বা revenue recognition",
+    "message": "যেমন: \"climate change\" বা revenue recognition",
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "SEC EDGAR ফাইলিং অনুসন্ধান করুন",
+    "message": "SEC EDGAR ফাইলিং খুঁজুন",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -28,15 +28,15 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "শুরুর তারিখ",
+    "message": "তারিখ থেকে",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "শেষ তারিখ",
+    "message": "তারিখ পর্যন্ত",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
-    "message": "অনুসন্ধান",
+    "message": "খুঁজুন",
     "description": "Primary submit button label in the popup search form."
   },
   "searchingButton": {
@@ -48,7 +48,7 @@
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "যোগাযোগের ইমেইল (SEC কর্তৃক প্রস্তাবিত)",
+    "message": "যোগাযোগের ইমেইল (SEC-এর সুপারিশকৃত)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,7 +56,7 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC স্বয়ংক্রিয় টুলগুলোকে পরিচয় দিতে অনুরোধ করে। আপনার ইমেইল User-Agent হেডারে পাঠানো হয় এবং শুধু এই ব্রাউজারেই সংরক্ষিত থাকে।",
+    "message": "SEC স্বয়ংক্রিয় টুলগুলোকে নিজের পরিচয় উল্লেখ করতে বলে। আপনার ইমেইলটি শুধু User-Agent হেডারে পাঠানো হয় এবং কেবল এই ব্রাউজারেই সংরক্ষিত থাকে।",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
@@ -94,11 +94,11 @@
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "তথ্যসূত্র: U.S. SEC EDGAR (পাবলিক)। SEC-এর সাথে যুক্ত নয়।",
+    "message": "তথ্যসূত্র: মার্কিন SEC EDGAR (পাবলিক)। SEC-এর সাথে সংশ্লিষ্ট নয়।",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR অনুসন্ধান ব্যর্থ: HTTP $STATUS$",
+    "message": "EDGAR পূর্ণ-পাঠ্য অনুসন্ধান ব্যর্থ হয়েছে: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC EDGAR পূর্ণ-পাঠ্য অনুসন্ধান — শব্দগুচ্ছ লিখুন, যেমন “revenue recognition” form:10-K",
+    "message": "SEC EDGAR পূর্ণ-পাঠ্য ফাইলিং খুঁজুন — শব্দগুচ্ছ লিখুন, যেমন: “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "$DATE$-এর পরে",
+    "message": "$DATE$ থেকে",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "$DATE$-এর আগে",
+    "message": "$DATE$ পর্যন্ত",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "$FORM$-এ সীমাবদ্ধ করুন — $QUERY$",
+    "message": "$FORM$ ফর্মে সীমাবদ্ধ করুন — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

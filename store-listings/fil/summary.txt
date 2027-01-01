@@ -1,1 +1,1 @@
-Maghanap ng buong teksto ng mga filing sa U.S. SEC EDGAR mula sa address bar (i-type ang "edgar") o popup nang walang API key.
+Maghanap ng filing at buong teksto sa U.S. SEC EDGAR sa address bar (i-type ang "edgar") o popup gamit ang pampublikong endpoint.

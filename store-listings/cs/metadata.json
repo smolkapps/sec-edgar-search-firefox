@@ -1,9 +1,9 @@
 {
   "locale": "cs",
   "bcp47": "cs",
-  "policy_revision": "2026-12-25-public-edgar-v1",
-  "name": "Hledání SEC EDGAR",
-  "summary": "Fulltextové vyhledávání v podáních US SEC EDGAR z adresního řádku (napište „edgar“) nebo vyskakovacího okna bez API klíče.",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
+  "name": "Vyhledávání v SEC EDGAR",
+  "summary": "Fulltextově hledejte v podáních firem v SEC EDGAR (USA) z adresního řádku (napište „edgar“) i okna rozšíření přes veřejná rozhraní.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

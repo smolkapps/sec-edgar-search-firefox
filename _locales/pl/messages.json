@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Przeszukuj pełnotekstowo raporty SEC EDGAR z paska adresu (wpisz „edgar”) lub okna podręcznego przez publiczne API SEC.",
+    "message": "Przeszukuj pełny tekst raportów spółek w publicznej bazie SEC EDGAR (USA) z paska adresu (wpisz „edgar”) lub z okna rozszerzenia.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "pełna witryna",
+    "message": "strona EDGAR",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -52,15 +52,15 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "ty@przyklad.pl",
+    "message": "kontakt@example.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC prosi zautomatyzowane narzędzia o identyfikację. Twój e-mail jest wysyłany w nagłówku User-Agent i zapisywany wyłącznie w tej przeglądarce.",
+    "message": "SEC prosi o oznaczanie zapytań automatycznych danymi kontaktowymi. Twój adres e-mail trafia do nagłówka User-Agent i pozostaje zapisany wyłącznie w tej przeglądarce.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "Pasujących raportów: $COUNT$",
+    "message": "Znaleziono $COUNT$ raport",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "Pasujących raportów: $COUNT$",
+    "message": "Znaleziono raportów: $COUNT$",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(pierwsze $LIMIT$)",
+    "message": "(pokazano pierwsze $LIMIT$)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "indeks zgłoszenia",
+    "message": "indeks dokumentów",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Dane publiczne: U.S. SEC EDGAR. Brak powiązań z SEC.",
+    "message": "Dane publiczne: SEC EDGAR (USA). Brak powiązań z SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "Błąd wyszukiwania EDGAR: HTTP $STATUS$",
+    "message": "Błąd wyszukiwania pełnotekstowego EDGAR: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Pełnotekstowe wyszukiwanie SEC EDGAR — wpisz frazę, np. “revenue recognition” form:10-K",
+    "message": "Wyszukiwanie pełnotekstowe w SEC EDGAR — wpisz zapytanie, np. \"revenue recognition\" form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {

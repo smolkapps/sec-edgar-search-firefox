@@ -1,9 +1,9 @@
 {
   "locale": "no",
   "bcp47": "no",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "SEC EDGAR-søk",
-  "summary": "Søk i amerikanske SEC EDGAR-rapporter i fulltekst fra adressefeltet (skriv \"edgar\") eller sprettoppvinduet uten API-nøkkel.",
+  "summary": "Fulltekstsøk i USAs SEC EDGAR-innleveringer fra adressefeltet (skriv \"edgar\") eller søkepanelet via offentlige SEC-endepunkter.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

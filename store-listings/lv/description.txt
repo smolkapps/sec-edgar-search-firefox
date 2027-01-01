@@ -1,15 +1,15 @@
-Meklējiet ASV Vērtspapīru un biržu komisijas (SEC) EDGAR pilnteksta datubāzē tieši no pārlūka adreses joslas vai rīkjoslas uznirstošā loga. Izmanto publiskos SEC galapunktus bez konta un bez API atslēgas.
+Meklējiet ASV Vērtspapīru un biržu komisijas (SEC) EDGAR iesniegumu pilnteksta datubāzē tieši no pārlūka adreses joslas vai rīkjoslas uznirstošā loga. Vaicājumi tiek izpildīti publiskajos SEC EDGAR galapunktos bez konta un bez API atslēgas.
 
 Galvenās iespējas
-• Meklēšana adreses joslā: ierakstiet "edgar", atstarpi un vaicājumu, lai atvērtu rezultātus EDGAR vai filtrētu pēc veidlapas.
-• Uznirstošais meklēšanas logs: ievadiet atslēgvārdus vai precīzas frāzes, atlasiet SEC veidlapas (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) un datumu diapazonu.
+• Meklēšana adreses joslā ar atslēgvārdu: ievadiet "edgar", atstarpi un savu vaicājumu, lai atvērtu EDGAR pilnteksta rezultātus vai ar vienu klikšķi filtrētu pēc veidlapas.
+• Meklēšana rīkjoslas uznirstošajā logā: ievadiet atslēgvārdus vai pēdiņās liktas frāzes, pārslēdziet biežāk izmantotās SEC veidlapas (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, tostarp pēc 2024. gada ieviestās SCHEDULE 13D/13G, 424B5, 20-F, 6-K), filtrējiet pēc iesniegšanas datumu diapazona, atveriet formatētus HTML skatus veidlapām Form 4 un 13F-HR un izmantojiet sistēmas gaišo vai tumšo režīmu.
 • Vaicājumu operatori adreses joslā:
-  - form:10-K / forms:10-K,8-K — ierobežot ar vienu vai vairākiem SEC veidlapu kodiem
-  - cik:0000320193 — filtrēt pēc uzņēmuma CIK identifikatora
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — iesniegšanas datumu robežas YYYY-MM-DD formātā
-  - "revenue recognition" — precīzas frāzes meklēšana pārskata tekstā
-• SEC Fair Access atbilstība: neobligāts kontakta e-pasts User-Agent galvenei, kas tiek saglabāts tikai lokāli pārlūkā.
+  - form:10-K / forms:10-K,8-K — atlasīt rezultātus pēc viena vai vairākiem SEC veidlapu kodiem (tostarp vairākvārdu veidlapām, piem., DEF 14A vai SC 13D)
+  - cik:0000320193 — filtrēt pēc 10 ciparu vai saīsināta (bez sākuma nullēm) SEC Central Index Key (CIK) identifikatora
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — ierobežot iesniegšanas datumus (no/līdz) ISO YYYY-MM-DD formātā
+  - "revenue recognition" — meklēt precīzu frāzi iesnieguma tekstā
+• SEC godīgas piekļuves (fair-access) User-Agent atbalsts: automātiski nosūta SEC prasībām atbilstošu noklusējuma User-Agent galveni; pārlūkā Firefox pēc izvēles varat norādīt savu saziņas e-pastu, kas tiek glabāts tikai lokāli pārlūkā.
 
-Piezīme par valodu: SEC EDGAR dokumenti tiek indeksēti oriģinālvalodā (galvenokārt angļu valodā). Pilnteksta vaicājumiem izmantojiet angļu finanšu terminus.
+Piezīme par iesniegumu valodu: SEC EDGAR iesniegumi tiek indeksēti to iesniegtajā oriģinālvalodā (galvenokārt angļu valodā). Pilnteksta vaicājumiem izmantojiet finanšu vai juridiskos terminus angļu valodā.
 
-Privātums un atruna: Savienojas tikai ar sec.gov un efts.sec.gov bez telemetrijas. Neatkarīgs paplašinājums, nav saistīts ar U.S. SEC.
+Privātums un atļaujas: pieprasa piekļuvi tikai resursdatoram efts.sec.gov (nepieprasa pārlūkošanas vēstures vai cilņu atļaujas). Nav telemetrijas, analītikas vai ārēju serveru — savienojumi notiek tikai ar sec.gov un efts.sec.gov. Neobligātais saziņas e-pasts (Firefox) paliek pārlūka lokālajā krātuvē un tiek sūtīts tikai uz efts.sec.gov HTTP galvenē User-Agent. Neatkarīgs rīks; nav saistīts ar ASV Vērtspapīru un biržu komisiju (SEC) un nav tās apstiprināts.

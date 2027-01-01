@@ -1,0 +1,16 @@
+{
+  "locale": "nb",
+  "bcp47": "nb",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
+  "name": "SEC EDGAR-søk",
+  "summary": "Fulltekstsøk i USAs SEC EDGAR-innleveringer fra adressefeltet (skriv \"edgar\") eller søkepanelet via offentlige SEC-endepunkter.",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

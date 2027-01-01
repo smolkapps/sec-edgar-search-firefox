@@ -1,1 +1,1 @@
-Tìm kiếm toàn văn hồ sơ công bố U.S. SEC EDGAR từ thanh địa chỉ (gõ "edgar") hoặc cửa sổ bật lên qua API công khai.
+Tìm toàn văn và hồ sơ công ty trên SEC EDGAR Hoa Kỳ từ thanh địa chỉ (gõ "edgar") hoặc cửa sổ tiện ích qua cổng SEC công khai.

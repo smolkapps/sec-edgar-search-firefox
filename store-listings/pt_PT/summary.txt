@@ -1,1 +1,1 @@
-Pesquise registos e relatórios SEC EDGAR em texto integral na barra de endereços (escreva "edgar") ou na janela pop-up.
+Pesquise documentos públicos do SEC EDGAR (EUA) em texto integral na barra de endereços (escreva «edgar») ou na janela pop-up.

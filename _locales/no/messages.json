@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Søk i amerikanske SEC EDGAR-rapporter i fulltekst fra adressefeltet (skriv \"edgar\") eller sprettoppvinduet uten API-nøkkel.",
+    "message": "Fulltekstsøk i USAs SEC EDGAR-innleveringer fra adressefeltet (skriv \"edgar\") eller søkepanelet via offentlige SEC-endepunkter.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "fullt nettsted",
+    "message": "nettversjon",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "Etter",
+    "message": "Fra og med",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "Før",
+    "message": "Til og med",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -44,7 +44,7 @@
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
-    "message": "Åpne på EDGAR ↗",
+    "message": "Åpne i EDGAR ↗",
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
@@ -52,11 +52,11 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "deg@eksempel.no",
+    "message": "navn@eksempel.no",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC ber automatiserte verktøy om å identifisere seg. E-postadressen sendes i User-Agent-feltet og lagres kun i denne nettleseren.",
+    "message": "SEC ber automatiserte verktøy om å identifisere seg. E-postadressen din sendes i HTTP-hodet User-Agent og lagres kun i denne nettleseren.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(viser de første $LIMIT$)",
+    "message": "(viser de $LIMIT$ første)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "innleveringsindeks",
+    "message": "dokumentoversikt",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Data: U.S. SEC EDGAR (offentlig). Ikke tilknyttet SEC.",
+    "message": "Data: USAs SEC EDGAR (offentlige data). Ikke tilknyttet SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR-fulltekstsøk mislyktes: HTTP $STATUS$",
+    "message": "Fulltekstsøk i EDGAR mislyktes: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,11 +108,11 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Søk i SEC EDGAR i fulltekst — skriv et uttrykk, f.eks. “revenue recognition” form:10-K",
+    "message": "Fulltekstsøk i SEC EDGAR – skriv et søkeuttrykk, f.eks. “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "Søk i SEC EDGAR — $SUMMARY$",
+    "message": "Søk i SEC EDGAR – $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "etter $DATE$",
+    "message": "fra og med $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "før $DATE$",
+    "message": "til og med $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "Avgrens til $FORM$ — $QUERY$",
+    "message": "Avgrens til $FORM$ – $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

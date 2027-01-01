@@ -1,18 +1,18 @@
 {
   "appName": {
-    "message": "Hledání SEC EDGAR",
+    "message": "Vyhledávání v SEC EDGAR",
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Fulltextové vyhledávání v podáních US SEC EDGAR z adresního řádku (napište „edgar“) nebo vyskakovacího okna bez API klíče.",
+    "message": "Fulltextově hledejte v podáních firem v SEC EDGAR (USA) z adresního řádku (napište „edgar“) i okna rozšíření přes veřejná rozhraní.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
-    "message": "Hledání SEC EDGAR",
+    "message": "Vyhledávání v SEC EDGAR",
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "celý web",
+    "message": "web EDGAR",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -44,7 +44,7 @@
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
-    "message": "Otevřít na EDGAR ↗",
+    "message": "Otevřít na webu EDGAR ↗",
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
@@ -52,15 +52,15 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "vy@priklad.cz",
+    "message": "jmeno@example.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC žádá automatizované nástroje o identifikaci. Váš e-mail se odesílá v hlavičce User-Agent a ukládá se pouze v tomto prohlížeči.",
+    "message": "Komise SEC žádá o identifikaci automatizovaných dotazů. Váš e-mail se odesílá v hlavičce User-Agent a ukládá se pouze v tomto prohlížeči.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "Nalezená podání: $COUNT$",
+    "message": "Nalezeno $COUNT$ podání",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "rejstřík podání",
+    "message": "index podání",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Data: U.S. SEC EDGAR (veřejná). Není spojeno s komisí SEC.",
+    "message": "Veřejná data: U.S. SEC EDGAR. Bez vazby na komisi SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "Vyhledávání v EDGAR selhalo: HTTP $STATUS$",
+    "message": "Fulltextové vyhledávání v EDGAR selhalo: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,11 +108,11 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Fulltextové hledání SEC EDGAR — zadejte výraz, např. “revenue recognition” form:10-K",
+    "message": "Fulltextové vyhledávání v SEC EDGAR – zadejte dotaz, např. \"revenue recognition\" form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "Hledat v SEC EDGAR — $SUMMARY$",
+    "message": "Hledat v SEC EDGAR – $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "po $DATE$",
+    "message": "od $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "před $DATE$",
+    "message": "do $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "Zúžit na $FORM$ — $QUERY$",
+    "message": "Zúžit na $FORM$ – $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

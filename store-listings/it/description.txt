@@ -1,15 +1,15 @@
-Interroga l’archivio a testo intero EDGAR della Securities and Exchange Commission (SEC) statunitense direttamente dalla barra degli indirizzi o dal popup. Basato sugli endpoint pubblici della SEC, senza account né chiave API.
+Cerca nel testo integrale dei depositi societari EDGAR della Securities and Exchange Commission (SEC) statunitense direttamente dalla barra degli indirizzi del browser o dal riquadro dell’estensione nella barra degli strumenti. Le ricerche interrogano direttamente i servizi pubblici SEC EDGAR, senza bisogno di account né di chiavi API.
 
 Funzionalità principali
-• Ricerca dalla barra degli indirizzi: digita "edgar" seguito da uno spazio e dalla query per aprire i risultati su EDGAR o restringere per modulo.
-• Popup di ricerca: inserisci parole chiave o frasi tra virgolette, seleziona i moduli societari (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) e imposta un intervallo di date.
-• Operatori rapidi nella barra degli indirizzi:
-  - form:10-K / forms:10-K,8-K — limita a uno o più codici di modulo SEC
-  - cik:0000320193 — filtra per codice CIK dell’emittente
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — delimita le date di deposito in formato YYYY-MM-DD
-  - "revenue recognition" — cerca una corrispondenza esatta nel testo del documento
-• Rispetto delle linee guida SEC Fair Access: possibilità di indicare un’email di contatto nell’header User-Agent, memorizzata solo localmente.
+• Ricerca rapida dalla barra degli indirizzi: digita "edgar" seguito da uno spazio e dai termini di ricerca per aprire i risultati nel testo integrale su EDGAR o filtrare per modulo con un clic.
+• Riquadro di ricerca nella barra degli strumenti: inserisci parole chiave o frasi esatte tra virgolette, attiva i filtri rapidi per i moduli SEC più comuni (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G inclusi i moduli SCHEDULE 13D/13G introdotti a fine 2024, 424B5, 20-F, 6-K), imposta l’intervallo di date («Dal» e «Al») e premi «Cerca» per consultare i risultati, aprire le viste HTML formattate di Form 4 e 13F-HR, l’«indice del deposito» o «Apri su EDGAR ↗», con supporto automatico del tema chiaro e scuro di sistema.
+• Operatori di ricerca nella barra degli indirizzi:
+  - form:10-K / forms:10-K,8-K — limita i risultati a uno o più codici di modulo SEC (inclusi i codici composti da più parole come DEF 14A o SC 13D)
+  - cik:0000320193 — filtra tramite codice identificativo SEC Central Index Key (CIK), a 10 cifre o senza zeri iniziali
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — delimita le date di deposito nel formato ISO YYYY-MM-DD
+  - "revenue recognition" — cerca una frase esatta nel testo dei depositi
+• Conformità alle linee guida di accesso della SEC (User-Agent): invia automaticamente un’intestazione User-Agent predefinita conforme; su Firefox è possibile indicare facoltativamente un indirizzo in «Email di contatto (consigliata dalla SEC)», salvato esclusivamente in locale nel browser.
 
-Lingua dei documenti: i depositi SEC EDGAR sono indicizzati nella lingua originale di invio (prevalentemente inglese). Usa termini finanziari in inglese per la ricerca nel testo.
+Nota sulla lingua dei depositi: i documenti SEC EDGAR sono indicizzati nel testo originale depositato (prevalentemente in inglese). Per le ricerche nel testo integrale, usa termini finanziari, contabili o giuridici in inglese.
 
-Privacy e note legali: Connessioni dirette solo verso sec.gov ed efts.sec.gov, senza tracciamento. Strumento indipendente non affiliato alla U.S. SEC.
+Privacy e note legali: l’estensione richiede il permesso di connessione unicamente per il dominio efts.sec.gov (nessun accesso alla cronologia di navigazione o alle schede aperte). Nessuna telemetria, statistica d’uso o server esterno oltre a sec.gov ed efts.sec.gov. L’eventuale email di contatto facoltativa (su Firefox) resta nell’archiviazione locale del browser ed è inviata esclusivamente a efts.sec.gov nell’intestazione User-Agent. Strumento indipendente, non affiliato alla SEC statunitense né approvato da quest’ultima.

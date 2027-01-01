@@ -1,15 +1,15 @@
-Prohledávejte fulltextovou databázi výkazů a podání EDGAR americké Komise pro cenné papíry a burzy (SEC) přímo z adresního řádku nebo z okna rozšíření. Využívá veřejné koncové body SEC bez účtu a bez API klíče.
+Prohledávejte fulltextovou databázi firemních výkazů a podání EDGAR americké Komise pro cenné papíry a burzy (U.S. SEC) přímo z adresního řádku prohlížeče nebo z okna rozšíření na liště. Dotazy směřují přímo na veřejná rozhraní SEC EDGAR – bez registrace účtu a bez klíče API.
 
-Hlavní funkce
-• Hledání z adresního řádku: napište „edgar“, mezeru a dotaz pro otevření výsledků v EDGAR nebo rychlé filtrování podle formuláře.
-• Vyskakovací okno s filtry: zadejte klíčová slova či přesné fráze, vyberte formuláře SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) a nastavte časové období.
+Hlavní možnosti
+• Hledání z adresního řádku: napište "edgar", mezeru a hledaný výraz, čímž rovnou otevřete fulltextové výsledky v EDGAR, nebo v našeptávači jedním kliknutím vyberte filtr formuláře (např. „Zúžit na 10-K“).
+• Okno rozšíření na liště: zadejte klíčová slova nebo přesné fráze v uvozovkách, přepínejte filtry běžných formulářů SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G včetně formulářů SCHEDULE 13D/13G zavedených po roce 2024, 424B5, 20-F, 6-K), omezte datum podání („Od“ a „Do“), otevírejte přehledné HTML zobrazení u výkazů Form 4 a 13F-HR, přejděte na „index podání“ nebo otevřete dotaz přímo ve webové aplikaci odkazem „Otevřít na webu EDGAR ↗“. Rozhraní se automaticky přizpůsobuje světlému i tmavému režimu systému.
 • Operátory dotazů v adresním řádku:
-  - form:10-K / forms:10-K,8-K — omezení na jeden nebo více kódů formulářů SEC
-  - cik:0000320193 — filtrování podle identifikátoru CIK emitenta
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — omezení data podání ve formátu YYYY-MM-DD
-  - "revenue recognition" — vyhledání přesné fráze v textu výkazu
-• Podpora pravidel SEC Fair Access: volitelný kontaktní e-mail pro hlavičku User-Agent uložený výhradně lokálně v prohlížeči.
+  - form:10-K / forms:10-K,8-K – omezení výsledků na jeden či více kódů formulářů SEC (včetně víceslovných kódů jako DEF 14A nebo SC 13D)
+  - cik:0000320193 – filtrování podle identifikátoru emitenta SEC Central Index Key (CIK) – 10místného nebo zadaného bez úvodních nul
+  - after:YYYY-MM-DD / before:YYYY-MM-DD – vymezení data podání pomocí hranic ve formátu ISO YYYY-MM-DD
+  - "revenue recognition" – vyhledání přesné fráze v plném textu podání
+• Hlavička User-Agent podle pravidel SEC Fair Access: rozšíření automaticky odesílá výchozí hlavičku HTTP User-Agent odpovídající požadavkům SEC; ve Firefoxu můžete v oddílu „Kontaktní e-mail (doporučeno komisí SEC)“ volitelně vyplnit vlastní e-mail, který zůstává uložen výhradně lokálně ve vašem prohlížeči.
 
-Jazyk dokumentů: výkazy v databázi SEC EDGAR jsou indexovány v původním znění (převážně v angličtině). Pro fulltextové dotazy používejte anglické finanční termíny.
+Poznámka k jazyku dokumentů: podání v databázi SEC EDGAR jsou indexována v původním odevzdaném znění (převážně v angličtině). Pro fulltextové dotazy proto používejte anglické finanční a právní termíny.
 
-Soukromí a upozornění: Komunikuje výhradně s doménami sec.gov a efts.sec.gov bez telemetrie. Nezávislé rozšíření bez vazby na U.S. SEC.
+Soukromí a právní informace: Rozšíření vyžaduje přístup pouze k hostiteli efts.sec.gov (žádné oprávnění k historii prohlížení ani k otevřeným panelům). Neobsahuje žádnou telemetrii ani analytiku a nekomunikuje s žádnými externími servery kromě sec.gov a efts.sec.gov. Volitelný kontaktní e-mail (ve Firefoxu) zůstává v lokálním úložišti prohlížeče a odesílá se výhradně na efts.sec.gov v hlavičce User-Agent. Nezávislý nástroj – není spojen s americkou komisí U.S. SEC ani jí není schválen či podporován.

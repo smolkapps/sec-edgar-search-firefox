@@ -1,30 +1,30 @@
 {
   "appName": {
-    "message": "SEC EDGAR 申报检索",
+    "message": "SEC EDGAR 搜索",
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "从地址栏（输入“edgar”）或弹窗全文检索美国 SEC EDGAR 公司公告与申报文件，无需 API 密钥。",
+    "message": "在浏览器地址栏（输入“edgar”）或工具栏弹窗中，通过 SEC 公开接口全文搜索美国 SEC EDGAR 公司申报文件与公告，无需注册或 API 密钥。",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
-    "message": "SEC EDGAR 申报检索",
+    "message": "SEC EDGAR 搜索",
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "完整网站",
+    "message": "EDGAR 网页版",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
-    "message": "例如 \"climate change\" 或 revenue recognition",
+    "message": "例如：\"climate change\" 或 revenue recognition",
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "检索 SEC EDGAR 申报文件",
+    "message": "搜索 SEC EDGAR 申报文件",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
-    "message": "申报表格类型",
+    "message": "申报表类型",
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
@@ -36,11 +36,11 @@
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
-    "message": "检索",
+    "message": "搜索",
     "description": "Primary submit button label in the popup search form."
   },
   "searchingButton": {
-    "message": "正在检索…",
+    "message": "搜索中…",
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
@@ -48,7 +48,7 @@
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "联系邮箱（SEC 官方建议提供）",
+    "message": "联系邮箱（SEC 建议填写）",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,11 +56,11 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC 要求自动请求工具标明身份。您的邮箱仅随 User-Agent 请求头发送给 SEC，并仅保存在当前浏览器本地。",
+    "message": "SEC 要求自动化工具在请求中标明身份。所填邮箱会随 User-Agent 请求头发送至 SEC，且仅保存在当前浏览器本地。",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "匹配到 $COUNT$ 份申报文件",
+    "message": "共找到 $COUNT$ 份申报文件",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "匹配到 $COUNT$ 份申报文件",
+    "message": "共找到 $COUNT$ 份申报文件",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "申报索引",
+    "message": "申报文件索引",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "数据来源：美国 SEC EDGAR（公开数据）。与美国证监会（SEC）无关联。",
+    "message": "数据来源：美国 SEC EDGAR（公开数据）。本扩展程序与美国 SEC 无隶属关系。",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR 全文检索失败：HTTP $STATUS$",
+    "message": "EDGAR 全文搜索失败：HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,11 +108,11 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC EDGAR 全文检索 — 输入关键词或短语，例如 “revenue recognition” form:10-K",
+    "message": "全文搜索 SEC EDGAR 申报文件 — 输入关键词或短语，例如 “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "检索 SEC EDGAR — $SUMMARY$",
+    "message": "搜索 SEC EDGAR — $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -126,7 +126,7 @@
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
-    "message": "表格：$FORMS$",
+    "message": "申报表：$FORMS$",
     "description": "Omnibox summary segment listing active SEC form filters.",
     "placeholders": {
       "forms": {
@@ -136,7 +136,7 @@
     }
   },
   "omniboxCikFilter": {
-    "message": "CIK: $CIKS$",
+    "message": "CIK：$CIKS$",
     "description": "Omnibox summary segment listing active SEC Central Index Key (CIK) filters.",
     "placeholders": {
       "ciks": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "$DATE$ 之后",
+    "message": "自 $DATE$ 起",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "$DATE$ 之前",
+    "message": "截至 $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "限定为 $FORM$ — $QUERY$",
+    "message": "限定为 $FORM$ 申报表 — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

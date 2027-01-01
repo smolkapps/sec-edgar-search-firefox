@@ -1,1 +1,1 @@
-Fulltextové vyhledávání v podáních US SEC EDGAR z adresního řádku (napište „edgar“) nebo vyskakovacího okna bez API klíče.
+Fulltextově hledejte v podáních firem v SEC EDGAR (USA) z adresního řádku (napište „edgar“) i okna rozšíření přes veřejná rozhraní.

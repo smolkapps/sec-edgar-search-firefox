@@ -1,1 +1,1 @@
-Polno-tekstovno iskanje po prijavah U.S. SEC EDGAR iz naslovne vrstice (vnesite "edgar") ali pojavnega okna brez ključa API.
+Iščite po celotnem besedilu objav v sistemu U.S. SEC EDGAR iz naslovne vrstice ("edgar") ali pojavnega okna prek javnih vmesnikov.

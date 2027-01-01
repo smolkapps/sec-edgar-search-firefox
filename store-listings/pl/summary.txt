@@ -1,1 +1,1 @@
-Przeszukuj pełnotekstowo raporty SEC EDGAR z paska adresu (wpisz „edgar”) lub okna podręcznego przez publiczne API SEC.
+Przeszukuj pełny tekst raportów spółek w publicznej bazie SEC EDGAR (USA) z paska adresu (wpisz „edgar”) lub z okna rozszerzenia.

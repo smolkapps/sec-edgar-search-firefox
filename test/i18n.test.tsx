@@ -199,14 +199,20 @@ describe("WebExtension i18n runtime bridge", () => {
     expect(buildDefaultSuggestion("M&A", true)?.description).toContain("M&amp;A");
   });
 
-  it("renders popup and omnibox cleanly across the 5 structural canary catalogs (en, de, ja, ar, my)", () => {
+  it("renders popup and omnibox cleanly across structural canary catalogs (en, de, ja, zh_TW, ar, he, fa, ur, my, nb, nn)", () => {
     const here = dirname(fileURLToPath(import.meta.url));
     const canaries = [
       { locale: "en", expectedDir: "ltr" },
       { locale: "de", expectedDir: "ltr" },
       { locale: "ja", expectedDir: "ltr" },
+      { locale: "zh_TW", expectedDir: "ltr" },
       { locale: "ar", expectedDir: "rtl" },
+      { locale: "he", expectedDir: "rtl" },
+      { locale: "fa", expectedDir: "rtl" },
+      { locale: "ur", expectedDir: "rtl" },
       { locale: "my", expectedDir: "ltr" },
+      { locale: "nb", expectedDir: "ltr" },
+      { locale: "nn", expectedDir: "ltr" },
     ];
 
     for (const { locale, expectedDir } of canaries) {

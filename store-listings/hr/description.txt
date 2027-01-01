@@ -1,15 +1,15 @@
-Pretražujte bazu regulatornih izvješća i podnesaka EDGAR američke komisije SEC u punom tekstu izravno iz adresne trake ili skočnog prozora. Koristi javne SEC krajnje točke bez računa i bez API ključa.
+Pretražujte bazu financijskih izvješća i podnesaka EDGAR Američke komisije za vrijednosne papire i burzu (U.S. SEC) u punom tekstu izravno iz adresne trake preglednika ili skočnog prozora na alatnoj traci. Upiti se izvršavaju izravno putem javnih sučelja sustava SEC EDGAR — bez korisničkog računa i bez ključa za API.
 
-Glavne značajke
-• Pretraga u adresnoj traci: upišite "edgar", razmak i upit za otvaranje rezultata na EDGAR-u ili brzo filtriranje po obrascu.
-• Skočni prozor s filtrima: unesite ključne riječi ili točne izraze, odaberite SEC obrasce (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) i raspon datuma.
+Glavne mogućnosti
+• Pretraživanje ključnom riječju u adresnoj traci: upišite "edgar", razmak i željeni upit kako biste izravno otvorili rezultate pretraživanja punog teksta u EDGAR-u ili jednim klikom odabrali prijedlog filtriranja po obrascu (npr. „Suzi na 10-K”).
+• Pretraživanje u skočnom prozoru na alatnoj traci: unesite ključne riječi ili točne izraze u navodnicima, uključite filtre za česte obrasce SEC-a (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G uključujući oznake SCHEDULE 13D/13G uvedene nakon 2024. godine, 424B5, 20-F, 6-K), ograničite raspon datuma podnošenja poljima „Od” i „Do” te pokrenite upit gumbom „Pretraži”. Iz rezultata možete otvoriti pregledni HTML prikaz za obrasce Form 4 i 13F-HR, otvoriti „indeks podneska” sa svim priloženim datotekama ili prijeći na službeno sučelje poveznicom „Otvori na EDGAR-u ↗”. Sučelje automatski prati svijetli i tamni način rada sustava.
 • Operatori upita u adresnoj traci:
-  - form:10-K / forms:10-K,8-K — ograničavanje na jedan ili više SEC obrazaca
-  - cik:0000320193 — filtriranje prema CIK oznaci izdavatelja
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — raspon datuma objave u formatu YYYY-MM-DD
-  - "revenue recognition" — pretraživanje točnog izraza u tekstu dokumenta
-• Usklađenost sa SEC Fair Access pravilima: izborna kontakt e-pošta za zaglavlje User-Agent pohranjena isključivo lokalno.
+  - form:10-K / forms:10-K,8-K — sužavanje rezultata na jedan ili više kodova obrazaca SEC-a (uključujući višedijelne nazive obrazaca kao što su DEF 14A ili SC 13D)
+  - cik:0000320193 — filtriranje prema 10-znamenkastom identifikatoru SEC Central Index Key (CIK), s vodećim nulama ili bez njih
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — ograničavanje datuma podnošenja u formatu ISO YYYY-MM-DD
+  - "revenue recognition" — pretraživanje točnog izraza u tekstu podneska
+• Podrška za zaglavlje User-Agent prema pravilima pravednog pristupa SEC-a: proširenje automatski šalje usklađeno zadano zaglavlje HTTP User-Agent; u pregledniku Firefox u odjeljku „Kontaktna e-pošta (preporučuje SEC)” možete po izboru unijeti vlastitu adresu e-pošte koja ostaje pohranjena isključivo lokalno u vašem pregledniku.
 
-Jezik dokumenata: SEC EDGAR podnesci indeksirani su na izvornom jeziku predaje (pretežno engleskom). Za pretragu punog teksta koristite engleske financijske pojmove.
+Napomena o jeziku podnesaka: dokumenti u bazi SEC EDGAR indeksirani su na izvornom jeziku predaje (pretežno na engleskom jeziku). Za pretraživanje punog teksta koristite engleske financijske ili pravne pojmove.
 
-Privatnost i napomena: Spaja se isključivo na sec.gov i efts.sec.gov bez telemetrije. Neovisno proširenje koje nije povezano s U.S. SEC-om.
+Privatnost i pravne napomene: proširenje traži mrežni pristup samo poslužitelju efts.sec.gov (ne traži dopuštenje za povijest pregledavanja ni otvorene kartice). Ne koristi telemetriju, analitiku ni vanjske poslužitelje osim domena sec.gov i efts.sec.gov. Izborna kontaktna adresa e-pošte (u Firefoxu) ostaje u lokalnoj pohrani preglednika i šalje se isključivo poslužitelju efts.sec.gov u zaglavlju User-Agent. Neovisan alat — nije povezan s komisijom U.S. SEC niti ima njezino odobrenje.

@@ -1,15 +1,15 @@
-Consulta la base de datos pública EDGAR de la Comisión de Bolsa y Valores de EE. UU. (SEC) directamente desde la barra de direcciones o el panel emergente. Funciona con los servicios públicos de EDGAR sin necesidad de cuenta ni clave de API.
+Consulta en texto completo la base de datos EDGAR de reportes regulatorios de la Comisión de Bolsa y Valores de EE. UU. (SEC) directamente desde la barra de direcciones del navegador o el panel emergente de la barra de herramientas. Las búsquedas se conectan directamente a los servicios públicos de SEC EDGAR, sin necesidad de crear una cuenta ni usar clave de API.
 
-Características principales
-• Búsqueda rápida en la barra de direcciones: ingresa "edgar" seguido de un espacio y tu consulta para ver sugerencias y abrir resultados en EDGAR.
-• Panel emergente con filtros: busca palabras clave o frases exactas, selecciona formularios regulatorios (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) y define rangos de fechas.
-• Operadores disponibles en la barra de direcciones:
-  - form:10-K / forms:10-K,8-K — filtrar por uno o más formularios regulatorios
-  - cik:0000320193 — filtrar por número CIK de la emisora
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — delimitar fechas de presentación en formato YYYY-MM-DD
-  - "revenue recognition" — buscar una frase exacta en los estados y reportes
-• Política de acceso justo de la SEC: permite configurar un correo de contacto para el encabezado User-Agent almacenado localmente en el navegador.
+Funciones principales
+• Búsqueda rápida en la barra de direcciones: escribe "edgar" seguido de un espacio y tu consulta para abrir los resultados de texto completo en EDGAR o filtrar por tipo de formulario con un clic.
+• Búsqueda en el panel emergente: ingresa palabras clave o frases entre comillas, activa filtros rápidos de formularios habituales de la SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G incluidos los nuevos SCHEDULE 13D/13G posteriores a 2024, 424B5, 20-F y 6-K), define el rango de fechas de presentación ("Desde" y "Hasta"), presiona "Buscar", abre vistas HTML con formato legible para Form 4 y 13F-HR, consulta el "índice del expediente" o usa "Abrir en EDGAR ↗". La interfaz se adapta automáticamente al modo claro u oscuro del sistema.
+• Operadores de búsqueda en la barra de direcciones:
+  - form:10-K / forms:10-K,8-K — limitar los resultados a uno o más códigos de formulario de la SEC (incluidos formularios de varias palabras como DEF 14A o SC 13D)
+  - cik:0000320193 — filtrar por el número CIK (Central Index Key) de la SEC, de 10 dígitos o sin ceros a la izquierda
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — delimitar las fechas de presentación en formato ISO YYYY-MM-DD
+  - "revenue recognition" — buscar una frase exacta en el texto de los reportes
+• Cumplimiento de acceso equitativo (User-Agent) de la SEC: envía automáticamente un encabezado User-Agent válido de forma predeterminada; en Firefox, puedes agregar opcionalmente tu correo en "Correo de contacto (recomendado por la SEC)", que se guarda únicamente en tu navegador.
 
-Nota sobre el idioma: los reportes presentados ante la SEC están redactados e indexados principalmente en inglés; usa términos contables o financieros en inglés en tus consultas.
+Nota sobre el idioma de los reportes: los documentos de SEC EDGAR se indexan en el texto original enviado a la SEC (principalmente en inglés). Usa términos financieros, contables o legales en inglés para tus búsquedas de texto completo.
 
-Privacidad y descargo: Las consultas van directamente a sec.gov y efts.sec.gov sin analíticas ni servidores intermedios. Extensión independiente, no afiliada a la SEC de EE. UU.
+Privacidad y aviso legal: Solicita permiso de red únicamente para efts.sec.gov (sin acceso al historial de navegación ni permiso de pestañas). Sin telemetría, analíticas ni servidores externos distintos de sec.gov y efts.sec.gov. El correo de contacto opcional (en Firefox) permanece en el almacenamiento local de tu navegador y solo se envía a efts.sec.gov en el encabezado User-Agent. Herramienta independiente; no está afiliada a la SEC de EE. UU. ni respaldada por ella.

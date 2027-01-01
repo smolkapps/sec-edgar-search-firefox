@@ -1,1 +1,1 @@
-Otsi USA SEC EDGARi aruandeid täistekstina aadressiribalt (sisesta "edgar") või hüpikaknast avalike SEC-liideste kaudu.
+Otsi USA SEC EDGARist aruandeid ja täisteksti aadressiribalt (kirjuta "edgar") või hüpikaknast SEC-i avalike liideste kaudu.

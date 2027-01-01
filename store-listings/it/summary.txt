@@ -1,1 +1,1 @@
-Cerca a testo intero nei depositi SEC EDGAR dalla barra degli indirizzi (digita "edgar") o dal popup tramite API pubbliche.
+Cerca nel testo integrale dei depositi SEC EDGAR USA dalla barra degli indirizzi (digita "edgar") o dal riquadro dell’estensione.

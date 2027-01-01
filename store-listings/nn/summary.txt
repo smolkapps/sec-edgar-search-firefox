@@ -1,0 +1,1 @@
+Fulltekstsøk i SEC EDGAR-innleveringar frå adressefeltet (skriv "edgar") eller sprettoppvindauget via offentlege SEC-endepunkt.

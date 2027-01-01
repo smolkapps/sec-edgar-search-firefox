@@ -1,15 +1,15 @@
-Durchsuchen Sie die Volltextdatenbank EDGAR der US-Börsenaufsicht SEC direkt über die Adressleiste oder das Symbolleisten-Popup. Nutzt ausschließlich die öffentlichen SEC-EDGAR-Schnittstellen – ohne Benutzerkonto und ohne API-Schlüssel.
+Durchsuche die EDGAR-Volltextdatenbank der US-Börsenaufsicht SEC (Securities and Exchange Commission) direkt über die Adressleiste deines Browsers oder das Popup in der Symbolleiste. Alle Abfragen nutzen öffentliche SEC-EDGAR-Schnittstellen – ohne Benutzerkonto und ohne API-Schlüssel.
 
 Funktionen im Überblick
-• Adressleisten-Suche: Tippen Sie „edgar“, ein Leerzeichen und Ihre Suchanfrage, um EDGAR-Ergebnisse zu öffnen oder direkt auf bestimmte Formulare einzugrenzen.
-• Kompaktes Such-Popup: Kombinieren Sie Stichwörter oder exakte Phrasen mit Formularfiltern (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) und Datumsbereichen.
+• Schnellsuche in der Adressleiste: Gib "edgar", ein Leerzeichen und deine Suchanfrage ein, um EDGAR-Volltextergebnisse zu öffnen oder die Treffer per Klick direkt auf einen Formulartyp einzugrenzen.
+• Such-Popup in der Symbolleiste: Suche nach Stichwörtern oder exakten Wortgruppen in Anführungszeichen, wähle gängige SEC-Formulare aus (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G einschließlich SCHEDULE 13D/13G ab Ende 2024, 424B5, 20-F, 6-K), grenze den Einreichungszeitraum ein („Ab“ / „Bis“), öffne aufbereitete HTML-Ansichten für Form 4 und 13F-HR oder wechsle über „In EDGAR öffnen ↗“ zur offiziellen Websuche. Das Popup passt sich automatisch dem hellen und dunklen Systemdesign an.
 • Suchoperatoren in der Adressleiste:
-  - form:10-K / forms:10-K,8-K — Ergebnisse auf einen oder mehrere SEC-Formulartypen beschränken
-  - cik:0000320193 — nach Central Index Key (CIK) des Emittenten filtern
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — Einreichungszeitraum im Format YYYY-MM-DD eingrenzen
-  - "revenue recognition" — exakte Wortfolge im Dokumenttext suchen
-• SEC-Fair-Access-Konformität: Optionale Kontakt-E-Mail für den User-Agent-Header, ausschließlich lokal in Ihrem Browser gespeichert.
+  - form:10-K / forms:10-K,8-K – Ergebnisse auf einen oder mehrere SEC-Formularcodes beschränken (auch mehrteilige Codes wie DEF 14A oder SC 13D)
+  - cik:0000320193 – nach dem SEC Central Index Key (CIK) filtern, 10-stellig oder ohne führende Nullen
+  - after:YYYY-MM-DD / before:YYYY-MM-DD – Einreichungszeitraum mit ISO-Datumsangaben im Format YYYY-MM-DD eingrenzen
+  - "revenue recognition" – exakte Wortgruppe im Einreichungstext suchen
+• SEC-konformer User-Agent: Sendet automatisch einen richtlinienkonformen HTTP-Header User-Agent; in Firefox kannst du unter „Kontakt-E-Mail (von der SEC empfohlen)“ optional deine eigene E-Mail-Adresse angeben, die ausschließlich lokal in deinem Browser gespeichert wird.
 
-Hinweis zur Dokumentsprache: Pflichtmitteilungen in SEC EDGAR sind im Originalwortlaut (überwiegend Englisch) indexiert. Verwenden Sie für Volltextabfragen englische Finanz- und Rechtsbegriffe.
+Hinweis zur Dokumentsprache: Einreichungen in SEC EDGAR sind im eingereichten Originalwortlaut (überwiegend Englisch) indexiert. Verwende für Volltextabfragen daher englische Finanz- und Rechtsbegriffe.
 
-Datenschutz & Hinweis: Direkte Abfragen ausschließlich an sec.gov und efts.sec.gov, keine Telemetrie oder Drittserver. Unabhängige Erweiterung, nicht mit der U.S. SEC verbunden.
+Datenschutz & Offenlegung: Fordert lediglich die Host-Berechtigung für efts.sec.gov an (kein Zugriff auf Browserverlauf oder geöffnete Tabs). Keine Telemetrie, keine Nutzungsanalyse und keine externen Server außer sec.gov und efts.sec.gov. Eine optionale Kontakt-E-Mail (in Firefox) verbleibt im lokalen Browserspeicher und wird ausschließlich im HTTP-Header User-Agent an efts.sec.gov gesendet. Unabhängiges Tool; weder mit der US-Börsenaufsicht SEC verbunden noch von ihr unterstützt.

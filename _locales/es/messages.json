@@ -1,18 +1,18 @@
 {
   "appName": {
-    "message": "Búsqueda SEC EDGAR",
+    "message": "Búsqueda en SEC EDGAR",
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Busca registros de la SEC en EDGAR a texto completo desde la barra de direcciones (\"edgar\") o la ventana emergente.",
+    "message": "Busca a texto completo documentos públicos de SEC EDGAR (EE. UU.) desde la barra de direcciones («edgar») o la ventana emergente.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
-    "message": "Búsqueda SEC EDGAR",
+    "message": "Búsqueda en SEC EDGAR",
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "sitio completo",
+    "message": "web de EDGAR",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -20,7 +20,7 @@
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "Buscar registros en SEC EDGAR",
+    "message": "Buscar documentos en SEC EDGAR",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -52,15 +52,15 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "tu@ejemplo.com",
+    "message": "nombre@ejemplo.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "La SEC solicita que las herramientas automatizadas se identifiquen. Tu correo se envía en la cabecera User-Agent y solo se guarda en este navegador.",
+    "message": "La SEC solicita que las herramientas automatizadas se identifiquen. El correo se envía en la cabecera User-Agent y se guarda únicamente en este navegador.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "$COUNT$ registro coincidente",
+    "message": "$COUNT$ documento encontrado",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "$COUNT$ registros coincidentes",
+    "message": "$COUNT$ documentos encontrados",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(mostrando los primeros $LIMIT$)",
+    "message": "(se muestran los $LIMIT$ primeros)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "índice del registro",
+    "message": "índice de la presentación",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Datos públicos: SEC EDGAR (EE. UU.). Sin afiliación con la SEC.",
+    "message": "Datos públicos de SEC EDGAR (EE. UU.). Sin vinculación con la SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "Error en la búsqueda de EDGAR: HTTP $STATUS$",
+    "message": "Error en la búsqueda a texto completo en EDGAR: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Busca en SEC EDGAR a texto completo — escribe una frase, p. ej. “revenue recognition” form:10-K",
+    "message": "Busca documentos a texto completo en SEC EDGAR: escribe una consulta, p. ej., “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -122,7 +122,7 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(todos los registros)",
+    "message": "(todos los documentos)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {

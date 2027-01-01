@@ -1,0 +1,1 @@
+Fulltekstsøk i USAs SEC EDGAR-innleveringer fra adressefeltet (skriv "edgar") eller søkepanelet via offentlige SEC-endepunkter.

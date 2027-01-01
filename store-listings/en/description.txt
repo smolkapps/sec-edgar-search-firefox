@@ -2,14 +2,14 @@ Search the U.S. Securities and Exchange Commission (SEC) EDGAR full-text filing 
 
 Key capabilities
 • Address-bar keyword search: type "edgar" followed by a space and your query to open EDGAR full-text results or pick one-click form narrowings.
-• Toolbar popup search: enter keywords or quoted phrases, toggle common SEC form chips (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K), and filter by filing date range.
+• Toolbar popup search: enter keywords or quoted phrases, toggle common SEC form chips (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G including post-2024 SCHEDULE 13D/13G, 424B5, 20-F, 6-K), filter by filing date range, open rendered HTML views for Form 4 and 13F-HR, and follow system light/dark mode.
 • Inline query operators in the address bar:
-  - form:10-K / forms:10-K,8-K — restrict results to one or more SEC form codes
+  - form:10-K / forms:10-K,8-K — restrict results to one or more SEC form codes (including multi-word forms like DEF 14A or SC 13D)
   - cik:0000320193 — filter by 10-digit or unpadded SEC Central Index Key (CIK)
   - after:YYYY-MM-DD / before:YYYY-MM-DD — bound filing dates using ISO YYYY-MM-DD bounds
   - "revenue recognition" — match an exact phrase in filing text
-• SEC fair-access User-Agent support: optionally include a contact email stored locally in your browser.
+• SEC fair-access User-Agent support: sends a compliant default User-Agent automatically; on Firefox, you can optionally provide your own contact email stored locally in your browser.
 
 Note on filing language: SEC EDGAR filings are indexed in their original submitted text (primarily English). Use English financial or legal terms for full-text queries.
 
-Privacy & disclosure: No telemetry, analytics, or external servers other than sec.gov and efts.sec.gov. Optional contact email remains in local browser storage and is sent only to the SEC in the User-Agent header. Independent tool; not affiliated with or endorsed by the U.S. SEC.
+Privacy & disclosure: Requests only host access to efts.sec.gov (no browsing history or tabs permission). No telemetry, analytics, or external servers other than sec.gov and efts.sec.gov. Any optional contact email (Firefox) remains in local browser storage and is sent only to efts.sec.gov in the User-Agent header. Independent tool; not affiliated with or endorsed by the U.S. SEC.

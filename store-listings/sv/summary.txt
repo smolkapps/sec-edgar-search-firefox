@@ -1,1 +1,1 @@
-Sök i amerikanska SEC EDGAR-inlämningar i fulltext från adressfältet (skriv "edgar") eller popupen via öppna SEC-slutpunkter.
+Fulltextsök bland USA:s SEC EDGAR-handlingar från adressfältet (skriv "edgar") eller popup-fönstret via SEC:s öppna gränssnitt.

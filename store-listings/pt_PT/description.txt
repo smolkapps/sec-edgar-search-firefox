@@ -1,15 +1,15 @@
-Pesquise na base de dados pública de texto integral EDGAR da Securities and Exchange Commission (SEC) dos EUA a partir da barra de endereços ou da janela pop-up. Utiliza exclusivamente os serviços públicos da SEC, sem conta nem chave de API.
+Pesquise em texto integral na base de dados EDGAR de documentos submetidos à Securities and Exchange Commission (SEC) dos EUA, diretamente a partir da barra de endereços do navegador ou da janela pop-up na barra de ferramentas. As consultas utilizam exclusivamente os serviços públicos do SEC EDGAR, sem necessidade de conta nem de chave de API.
 
 Funcionalidades principais
-• Pesquisa na barra de endereços: escreva "edgar", um espaço e a sua pesquisa para abrir os resultados no EDGAR ou aplicar filtros rápidos de formulário.
-• Janela pop-up: pesquise palavras-chave ou expressões exatas, selecione formulários (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) e filtre por datas de submissão.
+• Pesquisa por palavra-chave na barra de endereços: escreva «edgar» seguido de um espaço e da sua consulta para abrir os resultados em texto integral no EDGAR ou restringir a pesquisa a um formulário com um clique.
+• Pesquisa na janela pop-up: introduza palavras-chave ou expressões exatas entre aspas, ative os filtros rápidos dos formulários habituais da SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G — incluindo os formulários SCHEDULE 13D/13G posteriores a 2024 —, 424B5, 20-F e 6-K), defina o intervalo de datas («Desde» e «Até»), clique em «Pesquisar», abra vistas HTML formatadas para Form 4 e 13F-HR, consulte o «índice do registo» ou utilize «Abrir no EDGAR ↗», com adaptação automática ao modo claro ou escuro do sistema.
 • Operadores de pesquisa na barra de endereços:
-  - form:10-K / forms:10-K,8-K — restringir a um ou mais tipos de formulário da SEC
-  - cik:0000320193 — filtrar pelo identificador CIK da entidade
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — limitar datas de submissão no formato YYYY-MM-DD
-  - "revenue recognition" — procurar uma expressão exata nos documentos
-• Conformidade com o acesso equitativo da SEC: opção para indicar um e-mail de contacto no cabeçalho User-Agent, guardado apenas localmente.
+  - form:10-K / forms:10-K,8-K — restringir os resultados a um ou mais códigos de formulário da SEC (incluindo formulários compostos por várias palavras, como DEF 14A ou SC 13D)
+  - cik:0000320193 — filtrar pelo identificador Central Index Key (CIK) da SEC, com 10 dígitos ou sem zeros à esquerda
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — limitar as datas dos documentos com intervalos no formato ISO YYYY-MM-DD
+  - "revenue recognition" — procurar uma expressão exata no texto dos documentos
+• Suporte de cabeçalho User-Agent para acesso equitativo da SEC: envia automaticamente um cabeçalho User-Agent predefinido em conformidade; no Firefox, pode indicar opcionalmente um endereço próprio em «E-mail de contacto (recomendado pela SEC)», guardado apenas localmente no seu navegador.
 
-Nota sobre o idioma: os documentos submetidos no SEC EDGAR estão indexados maioritariamente em inglês; utilize termos financeiros em inglês nas pesquisas.
+Nota sobre o idioma dos documentos: os documentos do SEC EDGAR são indexados no texto original em que foram entregues (maioritariamente em inglês). Utilize termos financeiros, contabilísticos ou jurídicos em inglês nas pesquisas em texto integral.
 
-Privacidade e aviso legal: Comunica apenas com sec.gov e efts.sec.gov, sem recolha de dados analíticos. Extensão independente não afiliada à SEC dos EUA.
+Privacidade e aviso legal: solicita permissão de acesso apenas ao domínio efts.sec.gov (sem permissões de histórico de navegação nem de separadores). Sem telemetria, estatísticas de utilização ou servidores externos além de sec.gov e efts.sec.gov. O e-mail de contacto opcional (no Firefox) permanece no armazenamento local do navegador e só é enviado para efts.sec.gov no cabeçalho User-Agent. Ferramenta independente, sem afiliação à SEC dos EUA nem aprovação desta entidade.

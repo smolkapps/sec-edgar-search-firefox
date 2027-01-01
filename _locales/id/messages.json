@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Cari teks lengkap dokumen pelaporan U.S. SEC EDGAR dari bilah alamat (ketik \"edgar\") atau popup tanpa kunci API.",
+    "message": "Cari teks lengkap dan laporan perusahaan SEC EDGAR AS dari bilah alamat (ketik \"edgar\") atau popup melalui endpoint publik SEC.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "situs lengkap",
+    "message": "situs web EDGAR",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -20,7 +20,7 @@
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "Cari dokumen SEC EDGAR",
+    "message": "Cari dokumen pelaporan SEC EDGAR",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "Setelah",
+    "message": "Dari tanggal",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "Sebelum",
+    "message": "Sampai tanggal",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -52,15 +52,15 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "anda@contoh.id",
+    "message": "anda@example.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC meminta perangkat otomatis mencantumkan identitas. Email Anda dikirim pada header User-Agent dan hanya disimpan di browser ini.",
+    "message": "SEC meminta alat otomatis mencantumkan identitas. Email Anda disertakan dalam header User-Agent dan hanya disimpan secara lokal di browser ini.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "$COUNT$ dokumen cocok",
+    "message": "$COUNT$ dokumen ditemukan",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "$COUNT$ dokumen cocok",
+    "message": "$COUNT$ dokumen ditemukan",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -90,11 +90,11 @@
     }
   },
   "filingIndexLink": {
-    "message": "indeks dokumen",
+    "message": "indeks pelaporan",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Data: U.S. SEC EDGAR (publik). Tidak berafiliasi dengan SEC.",
+    "message": "Data: SEC EDGAR AS (publik). Tidak berafiliasi dengan SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Cari dokumen SEC EDGAR — ketik frasa, mis. “revenue recognition” form:10-K",
+    "message": "Cari teks lengkap SEC EDGAR — ketik kata atau frasa, mis. “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "setelah $DATE$",
+    "message": "mulai $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "sebelum $DATE$",
+    "message": "sampai $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "Batasi ke $FORM$ — $QUERY$",
+    "message": "Batasi ke formulir $FORM$ — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

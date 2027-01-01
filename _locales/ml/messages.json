@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "വിലാസ ബാറിൽ (\"edgar\") നിന്നോ പോപ്പ്അപ്പിൽ നിന്നോ യു.എസ്. SEC EDGAR ഫയലിംഗുകളിൽ പൂർണ്ണ-വാചക തിരയൽ നടത്തുക.",
+    "message": "അഡ്രസ് ബാറോ (\"edgar\" നൽകുക) പോപ്പ്അപ്പോ വഴി പൊതു SEC എൻഡ്പോയിന്റുകളിൽ U.S. SEC EDGAR ഫുൾ-ടെക്സ്റ്റും കമ്പനി ഫയലിംഗുകളും തിരയുക.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,11 +12,11 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "പൂർണ്ണ സൈറ്റ്",
+    "message": "EDGAR വെബ് തിരയൽ",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
-    "message": "ഉദാ. \"climate change\" അല്ലെങ്കിൽ revenue recognition",
+    "message": "ഉദാ: \"climate change\" അല്ലെങ്കിൽ revenue recognition",
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "ശേഷം",
+    "message": "തീയതി മുതൽ",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "മുമ്പ്",
+    "message": "തീയതി വരെ",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -48,7 +48,7 @@
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "ബന്ധപ്പെടാനുള്ള ഇമെയിൽ (SEC ശുപാർശ)",
+    "message": "ബന്ധപ്പെടാനുള്ള ഇമെയിൽ (SEC ശുപാർശ ചെയ്യുന്നത്)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,7 +56,7 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "ഓട്ടോമേറ്റഡ് ടൂളുകൾ തിരിച്ചറിയൽ നൽകണമെന്ന് SEC ആവശ്യപ്പെടുന്നു. ഇമെയിൽ User-Agent ഹെഡറിൽ അയയ്ക്കുകയും ഈ ബ്രൗസറിൽ മാത്രം സൂക്ഷിക്കുകയും ചെയ്യുന്നു.",
+    "message": "ഓട്ടോമേറ്റഡ് ടൂളുകൾ തിരിച്ചറിയൽ വിവരം ഉൾപ്പെടുത്തണമെന്ന് SEC ആവശ്യപ്പെടുന്നു. നിങ്ങളുടെ ഇമെയിൽ User-Agent ഹെഡറിലൂടെ മാത്രമാണ് അയയ്ക്കുന്നത്; അത് ഈ ബ്രൗസറിൽ മാത്രമേ സൂക്ഷിക്കൂ.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(ആദ്യത്തെ $LIMIT$ കാണിക്കുന്നു)",
+    "message": "(ആദ്യത്തെ $LIMIT$ എണ്ണം കാണിക്കുന്നു)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -94,11 +94,11 @@
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "ഡാറ്റ: U.S. SEC EDGAR (പൊതു). SEC-യുമായി ബന്ധമില്ല.",
+    "message": "ഡാറ്റ: U.S. SEC EDGAR (പൊതു ഡാറ്റ). SEC-യുമായി ഔദ്യോഗിക ബന്ധമില്ല.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR തിരയൽ പരാജയപ്പെട്ടു: HTTP $STATUS$",
+    "message": "EDGAR ഫുൾ-ടെക്സ്റ്റ് തിരയൽ പരാജയപ്പെട്ടു: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC EDGAR പൂർണ്ണ-വാചക തിരയൽ — വാചകം ടൈപ്പ് ചെയ്യുക, ഉദാ. “revenue recognition” form:10-K",
+    "message": "SEC EDGAR ഫുൾ-ടെക്സ്റ്റ് ഫയലിംഗുകൾ തിരയുക — വാക്കോ വാചകമോ ടൈപ്പ് ചെയ്യുക, ഉദാ: “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "$DATE$-ന് ശേഷം",
+    "message": "$DATE$ മുതൽ",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "$DATE$-ന് മുമ്പ്",
+    "message": "$DATE$ വരെ",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "$FORM$ ഫോമിലേക്ക് ചുരുക്കുക — $QUERY$",
+    "message": "$FORM$ ഫോമിൽ മാത്രം തിരയുക — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

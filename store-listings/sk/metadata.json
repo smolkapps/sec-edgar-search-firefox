@@ -1,9 +1,9 @@
 {
   "locale": "sk",
   "bcp47": "sk",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "Vyhľadávanie SEC EDGAR",
-  "summary": "Fulltextové vyhľadávanie v podaniach US SEC EDGAR z panela s adresou (napíšte „edgar“) alebo vyskakovacieho okna.",
+  "summary": "Fulltextové hľadanie vo verejných podaniach firiem v U.S. SEC EDGAR z panela s adresou (napíšte „edgar“) alebo z okna rozšírenia.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

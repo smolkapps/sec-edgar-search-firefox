@@ -1,9 +1,9 @@
 {
   "locale": "tr",
   "bcp47": "tr",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "SEC EDGAR Arama",
-  "summary": "ABD SEC EDGAR tam metin ve şirket bildirimlerini adres çubuğundan (\"edgar\" yazın) veya açılır pencereden arayın.",
+  "summary": "ABD SEC EDGAR bildirimlerinde adres çubuğundan (\"edgar\") veya açılır pencereden kamuya açık SEC uç noktalarıyla tam metin arayın.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

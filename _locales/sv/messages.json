@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Sök i amerikanska SEC EDGAR-inlämningar i fulltext från adressfältet (skriv \"edgar\") eller popupen via öppna SEC-slutpunkter.",
+    "message": "Fulltextsök bland USA:s SEC EDGAR-handlingar från adressfältet (skriv \"edgar\") eller popup-fönstret via SEC:s öppna gränssnitt.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "hela webbplatsen",
+    "message": "EDGAR på webben",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -20,7 +20,7 @@
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "Sök i SEC EDGAR-inlämningar",
+    "message": "Sök bland handlingar i SEC EDGAR",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "Efter",
+    "message": "Från och med",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "Före",
+    "message": "Till och med",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -44,23 +44,23 @@
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
-    "message": "Öppna på EDGAR ↗",
+    "message": "Öppna i EDGAR ↗",
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "Kontaktmejladress (rekommenderas av SEC)",
+    "message": "Kontakt-e-post (rekommenderas av SEC)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "du@exempel.se",
+    "message": "namn@exempel.se",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC ber automatiserade verktyg att identifiera sig. Din e-postadress skickas i User-Agent-huvudet och sparas bara i den här webbläsaren.",
+    "message": "SEC begär att automatiserade verktyg identifierar sig. Din e-postadress skickas i HTTP-huvudet User-Agent och sparas endast lokalt i den här webbläsaren.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "$COUNT$ inlämning matchade",
+    "message": "$COUNT$ handling hittades",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "$COUNT$ inlämningar matchade",
+    "message": "$COUNT$ handlingar hittades",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(visar de första $LIMIT$)",
+    "message": "(visar de $LIMIT$ första)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "inlämningsindex",
+    "message": "dokumentindex",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Data: U.S. SEC EDGAR (offentlig). Ej ansluten till SEC.",
+    "message": "Data: USA:s SEC EDGAR (offentliga data). Fristående från SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR-sökningen misslyckades: HTTP $STATUS$",
+    "message": "Fulltextsökningen i EDGAR misslyckades: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,11 +108,11 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Sök i SEC EDGAR i fulltext — skriv en fras, t.ex. “revenue recognition” form:10-K",
+    "message": "Fulltextsök i SEC EDGAR – skriv en sökfras, t.ex. \"revenue recognition\" form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "Sök i SEC EDGAR — $SUMMARY$",
+    "message": "Sök i SEC EDGAR – $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -122,7 +122,7 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(alla inlämningar)",
+    "message": "(alla handlingar)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "efter $DATE$",
+    "message": "från och med $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "före $DATE$",
+    "message": "till och med $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "Avgränsa till $FORM$ — $QUERY$",
+    "message": "Avgränsa till $FORM$ – $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

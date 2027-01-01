@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Visatekstė paieška JAV SEC EDGAR ataskaitose iš adreso juostos (įveskite „edgar“) arba iškylančiojo lango be API rakto.",
+    "message": "JAV SEC EDGAR dokumentų viso teksto paieška adreso juostoje (įveskite „edgar“) arba plėtinio langelyje per viešąją SEC prieigą.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "visa svetainė",
+    "message": "EDGAR svetainė",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -20,7 +20,7 @@
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "Ieškoti SEC EDGAR ataskaitose",
+    "message": "Ieškoti SEC EDGAR dokumentuose",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -44,7 +44,7 @@
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
-    "message": "Atidaryti EDGAR ↗",
+    "message": "Atidaryti EDGAR svetainėje ↗",
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
@@ -52,15 +52,15 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "vardas@pavyzdys.lt",
+    "message": "vardas@example.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC prašo automatizuotų įrankių prisistatyti. Jūsų el. paštas siunčiamas User-Agent antraštėje ir saugomas tik šioje naršyklėje.",
+    "message": "SEC prašo automatizuotose užklausose nurodyti kontaktinius duomenis. Jūsų el. pašto adresas siunčiamas User-Agent antraštėje ir saugomas tik šioje naršyklėje.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "Rasta ataskaitų: $COUNT$",
+    "message": "Rastas $COUNT$ dokumentas",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "Rasta ataskaitų: $COUNT$",
+    "message": "Rasta dokumentų: $COUNT$",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(rodoma pirmų $LIMIT$)",
+    "message": "(rodomi pirmieji $LIMIT$)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "ataskaitos rodyklė",
+    "message": "dokumento rodyklė",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Duomenys: U.S. SEC EDGAR (vieši). Nesusiję su SEC.",
+    "message": "Duomenys: JAV SEC EDGAR (vieši). Plėtinys nesusijęs su SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR paieška nepavyko: HTTP $STATUS$",
+    "message": "EDGAR viso teksto paieška nepavyko: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC EDGAR visatekstė paieška — įveskite frazę, pvz., “revenue recognition” form:10-K",
+    "message": "SEC EDGAR dokumentų viso teksto paieška — įveskite frazę, pvz., \"revenue recognition\" form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -122,7 +122,7 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(visos ataskaitos)",
+    "message": "(visi dokumentai)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "po $DATE$",
+    "message": "nuo $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "Susiaurinti iki $FORM$ — $QUERY$",
+    "message": "Filtruoti pagal $FORM$ — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

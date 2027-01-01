@@ -1,15 +1,15 @@
-Consulta la base de datos de texto completo EDGAR de la Comisión de Bolsa y Valores de EE. UU. (SEC) directamente desde la barra de direcciones o desde la ventana emergente. Utiliza los puntos de acceso públicos de la SEC sin cuenta ni clave de API.
+Busca a texto completo en la base de datos EDGAR de documentos presentados ante la Comisión de Bolsa y Valores de EE. UU. (SEC), directamente desde la barra de direcciones del navegador o la ventana emergente de la extensión. Las consultas se envían a los puntos de acceso públicos de SEC EDGAR sin necesidad de cuenta ni clave de API.
 
 Funciones principales
-• Búsqueda desde la barra de direcciones: escribe "edgar", un espacio y tu consulta para abrir los resultados en EDGAR o acotar por tipo de formulario.
-• Ventana emergente de búsqueda: introduce términos o frases exactas, filtra por formularios habituales (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) y acota por intervalo de fechas.
+• Búsqueda por palabra clave en la barra de direcciones: escribe «edgar» seguido de un espacio y la consulta para abrir los resultados a texto completo en EDGAR o filtrar por tipo de formulario con un clic.
+• Búsqueda desde la ventana emergente: introduce palabras clave o frases exactas entre comillas, activa los filtros rápidos de formularios habituales de la SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G —incluidos los formularios SCHEDULE 13D/13G posteriores a 2024—, 424B5, 20-F y 6-K), acota el intervalo de fechas de presentación («Desde» y «Hasta»), pulsa «Buscar», abre vistas HTML legibles para Form 4 y 13F-HR, consulta el «índice de la presentación» o usa «Abrir en EDGAR ↗», con adaptación automática al modo claro u oscuro del sistema.
 • Operadores de consulta en la barra de direcciones:
-  - form:10-K / forms:10-K,8-K — limitar a uno o varios tipos de formulario de la SEC
-  - cik:0000320193 — filtrar por identificador CIK de la entidad
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — acotar fechas de presentación en formato YYYY-MM-DD
-  - "revenue recognition" — buscar una frase exacta dentro del documento
-• Cumplimiento de acceso equitativo de la SEC: opción para añadir un correo de contacto en la cabecera User-Agent, guardado únicamente en tu navegador.
+  - form:10-K / forms:10-K,8-K — limitar los resultados a uno o varios códigos de formulario de la SEC (incluidos formularios de varias palabras como DEF 14A o SC 13D)
+  - cik:0000320193 — filtrar por el identificador Central Index Key (CIK) de la SEC, con 10 dígitos o sin ceros a la izquierda
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — acotar las fechas de presentación con límites en formato ISO YYYY-MM-DD
+  - "revenue recognition" — buscar una frase exacta en el texto de los documentos
+• Cabecera User-Agent conforme al acceso equitativo de la SEC: envía por defecto una cabecera User-Agent válida; en Firefox, puedes indicar opcionalmente una dirección propia en «Correo de contacto (recomendado por la SEC)», que se guarda únicamente en el navegador.
 
-Idioma de los documentos: los registros de SEC EDGAR están indexados en su idioma original de presentación (principalmente inglés). Utiliza términos financieros en inglés para las búsquedas de texto.
+Nota sobre el idioma: Los documentos de SEC EDGAR se indexan en el idioma original en que se presentaron (principalmente inglés). Utiliza términos financieros, contables o jurídicos en inglés para las búsquedas a texto completo.
 
-Privacidad y aviso legal: Solo se conecta a sec.gov y efts.sec.gov, sin telemetría ni rastreo. Herramienta independiente no afiliada ni respaldada por la SEC de EE. UU.
+Privacidad y aviso legal: Solicita permiso de conexión únicamente para el dominio efts.sec.gov (sin permisos de historial de navegación ni de pestañas). No utiliza telemetría, analítica ni servidores externos ajenos a sec.gov y efts.sec.gov. El correo electrónico de contacto opcional (en Firefox) permanece en el almacenamiento local del navegador y solo se transmite a efts.sec.gov en la cabecera User-Agent. Herramienta independiente, sin vinculación con la SEC de EE. UU. ni respaldada por ella.

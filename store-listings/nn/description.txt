@@ -1,0 +1,15 @@
+Søk i fulltekstdatabasen EDGAR for selskapsinnleveringar hjå det amerikanske verdipapirtilsynet, U.S. Securities and Exchange Commission (SEC), direkte frå adressefeltet i nettlesaren eller sprettoppvindauget på verktøylinja. Søka går mot offentlege SEC EDGAR-endepunkt utan konto eller API-nøkkel.
+
+Hovudfunksjonar
+• Nøkkelordsøk i adressefeltet: Skriv "edgar", eit mellomrom og søket ditt for å opne fullteksttreff i EDGAR eller avgrense til skjematype med eitt klikk.
+• Søk i sprettoppvindauget på verktøylinja: Skriv inn søkjeord eller frasar i hermeteikn, vel vanlege SEC-skjematypar (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G inkludert SCHEDULE 13D/13G etter 2024, 424B5, 20-F, 6-K), filtrer på innleveringsdato, og opne ferdigformaterte HTML-visingar for Form 4 og 13F-HR. Grensesnittet følgjer lyst og mørkt systemtema automatisk.
+• Søkjeoperatorar i adressefeltet:
+  - form:10-K / forms:10-K,8-K — avgrens treffa til éin eller fleire SEC-skjemakodar (inkludert fleirordsskjema som DEF 14A og SC 13D)
+  - cik:0000320193 — filtrer etter 10-sifra SEC Central Index Key (CIK), med eller utan innleiande nullar
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — avgrens innleveringsdatoar med ISO-formatet YYYY-MM-DD
+  - "revenue recognition" — finn ein eksakt frase i innleveringsteksten
+• Støtte for SEC-krava til User-Agent (Fair Access): Sender automatisk ein standard-User-Agent som følgjer krava; i Firefox kan du om ønskeleg leggje inn di eiga kontakt-e-postadresse, som vert lagra lokalt i nettlesaren.
+
+Merknad om språk i innleveringar: Innleveringar i SEC EDGAR er indekserte i originalteksten slik dei vart sende inn (hovudsakleg på engelsk). Bruk engelske finansielle eller juridiske omgrep ved fulltekstsøk.
+
+Personvern og merknader: Utvidinga ber berre om vertstilgang til efts.sec.gov (utan løyve til nettlesarhistorikk eller faner). Ingen telemetri, analyse eller eksterne tenarar utanom sec.gov og efts.sec.gov. Ei valfri kontakt-e-postadresse (Firefox) vert verande i lokal nettlesarlagring og vert berre send til efts.sec.gov i User-Agent-hovudet. Sjølvstendig verktøy, ikkje tilknytt eller godkjent av U.S. SEC.

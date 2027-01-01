@@ -2,7 +2,7 @@
 
 ## Goal
 
-Maintain and release `sec-edgar-search-firefox` (Firefox MV3 and Chromium MV3) with accurate SEC EDGAR full-text query behavior, minimal permissions, 50-locale UI support, and deterministic build/test verification.
+Maintain and release `sec-edgar-search-firefox` (Firefox MV3 and Chromium MV3) with accurate SEC EDGAR full-text query behavior, minimal permissions, 54-locale Firefox / 50-locale Chromium UI support, and deterministic build/test verification.
 
 ## Actions & Results
 
@@ -40,7 +40,32 @@ Maintain and release `sec-edgar-search-firefox` (Firefox MV3 and Chromium MV3) w
 - `web-ext@9.1.0 lint --source-dir=dist` — PASS (0 errors, 0 notices; 2 standard React DOM `innerHTML` warnings)
 - Live browser checks — Chromium 159 MV3 live popup searches (`10-K`, `DEF 14A`, `SC 13D` -> `SCHEDULE 13D/A`, Form `4` XSL HTML HTTP 200, hidden Chromium contact-email disclosure, dark/light screenshots, 320px RTL zero overflow) and Gecko 156 live temporary add-on install, toolbar popup render, non-blocking search during consent prompt, and native Allow/Deny consent flows passed.
 
+### v1.1.1 — Wave-2 Pass-2 Native-Speaker Audit, 54 Firefox / 50 Chromium Locale Split & Store-Listing Parity
+- **English source-drift reconciliation (`4859e47..ae04759`):** Reconciled `store-listings/en/description.txt`, `store-listings/en/metadata.json`, and `store-listings/policy_revision.json` to `policy_revision: "2027-01-01-public-edgar-v1.1.1"` (`locale_count: 54`, `firefox_locale_count: 54`, `chromium_locale_count: 50`, `firefox_only_locales: ["my", "nb", "nn", "ur"]`), covering `SCHEDULE 13D/13G` post-2024 XML aliases, `424B5`, Form 4 / 13F-HR rendered HTML views, system light/dark theme, default `HTTP User-Agent` vs Firefox-only optional contact email, and minimal `efts.sec.gov`-only host permissions.
+- **Locale expansion (50 -> 54) & Firefox/Chromium bundle split (`scripts/finalize.mjs`, `tests/test_extension_i18n.py`, `test/i18n.test.tsx`):**
+  - Added 4 locales (`nb`, `nn`, `fa`, `ur`) across `_locales/` and `store-listings/`, expanding RTL coverage to 4 languages (`ar`, `he`, `fa`, `ur`) and adding authentic Norwegian Nynorsk (`nn`) alongside Bokmål (`nb`/`no`).
+  - Stripped `FIREFOX_ONLY_LOCALES = ["my", "nb", "nn", "ur"]` from `dist-chromium/_locales/` so `dist/` ships all 54 locales while `dist-chromium/` ships 50 strictly Chrome Web Store-valid locales (checked against the official 55-code CWS table).
+  - Enforced zero `U+200C` (ZWNJ) in `store-listings/fa/*` for Firefox AMO compatibility and distinct regional splits (`zh_TW`/`zh_CN`, `pt_PT`/`pt_BR`, `es`/`es_419`, `ms`/`id`, `nn` vs `nb`/`no`).
+  - Expanded `test/i18n.test.tsx` canary checks to 11 locales (`en`, `de`, `ja`, `zh_TW`, `ar`, `he`, `fa`, `ur`, `my`, `nb`, `nn`) and `tests/test_extension_i18n.py` to 9 deterministic checks.
+- **Pass-2 100%-target-language character-0 native-speaker gate (53/53 non-English locales):**
+  - Audited every non-English locale independently on `antigravity` (`gemini-4-carbon`, `thought_level: "high"`), with `nb` mirrored 1:1 from Pass-2-audited Bokmål `no`.
+  - Caught and fixed material native defects across languages, including false friends (`fr` `menu contextuel`, `de` `Vollversion` & `Nicht mit der SEC verbunden`, `ur` `تلاشیاں` [body-search/raid], `pt_BR` `arquivamentos` [legal dismissal], `el` `καταθέσεις` [bank deposits], `sl` `prijavah` [logins], `lv` `iesnieguma rādītājs` [financial indicator], `te` `సరిపోయింది` [sufficed] -> `సరిపోలింది` [matched], `hu` `a SEC ajánlásával` [SEC endorsement], `sv`/`tr`/`vi`/`bg` "not connected" offline ambiguities, `bn`/`kn`/`te` `query` -> "question"), inclusive date bounds (`startdt`/`enddt`) across UI and omnibox, RFC 2606 example domains, authentic script purity, and 1:1 UI-to-store terminology parity.
+- **Independent cross-family frontier canary check (`claudeAgent/claude-opus-5-6`, `effort: "xhigh"`):**
+  - Reviewed 20 diverse script families and regional splits (`ja`, `ar`, `he`, `fa`, `ur`, `de`, `fr`, `my`, `hi`, `zh_TW`, `zh_CN`, `nb`, `no`, `nn`, `pt_PT`, `pt_BR`, `es`, `es_419`, `ms`, `id`): `15/20 PASS`, `0 CRITICAL`, `6 MAJOR`, `2 MINOR`.
+  - Applied and re-validated all reported fixes: inclusive date bounds in `ar`, `ur`, `nn`, `ms`, and `da`; `de` popup footer `Nicht mit der SEC verbunden.` -> `Unabhängiges Tool, kein Angebot der SEC.`; `nn` `godkjend` -> `som følgjer krava`; `ar` `appDesc` genitive phrasing; and `ms` `pertanyaan` -> `carian`.
+
+## Verification (v1.1.1)
+
+- `npm run typecheck` — PASS (0 errors)
+- `npm test` — PASS (6 test files, 109/109 Vitest tests across 11-locale i18n canary)
+- `npm run build` — PASS (`dist/` Firefox MV3 [54 locales] and `dist-chromium/` Chromium MV3 [50 CWS-valid locales] verified)
+- `npm run test:i18n` — PASS (9/9 Python checks in 0.079s across all 54 locales, manifests, Persian zero-ZWNJ, Nynorsk/regional splits, `policy_revision` parity, and built bundles)
+- `npm run zip` — PASS:
+  - `sec-edgar-search-firefox-1.1.1.zip` (`197,326` bytes, 64 files, SHA-256 `c23c212c69cabaf7f433d4e61ff0595f77b452dd2442d19a3f7405d6ae5c9304`)
+  - `sec-edgar-search-chromium-1.1.1.zip` (`187,998` bytes, 60 files, SHA-256 `cd7f508ed79143d2c7658c6373a602846784625606cd1eed1adce5634ba2cd99`)
+- `npx --yes web-ext@9.1.0 lint --source-dir=dist` — PASS (0 errors, 0 notices; 2 standard React DOM `innerHTML` warnings)
+
 ## Next Steps
 
-- Complete independent pre-release review and publish `v1.1.0` on GitHub Releases.
-- Refresh all 50 `store-listings/` drafts atomically before any future Firefox Add-ons (AMO) or Chrome Web Store submission.
+- Publish `v1.1.1` on GitHub Releases and verify live downloaded ZIP assets and checksums.
+- Keep Firefox Add-ons (AMO) and Chrome Web Store listings on hold (`UNPUBLISHED`) until Michael gives explicit go-ahead to publish store listings.

@@ -1,22 +1,22 @@
 {
   "appName": {
-    "message": "Пошук SEC EDGAR",
+    "message": "Пошук у SEC EDGAR",
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Повнотекстовий пошук у звітах SEC США в базі EDGAR з адресного рядка (введіть «edgar») або спливного вікна без ключа API.",
+    "message": "Повнотекстовий пошук звітів у SEC EDGAR (США) з адресного рядка (введіть «edgar») або спливного вікна через публічні сервіси SEC.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
-    "message": "Пошук SEC EDGAR",
+    "message": "Пошук у SEC EDGAR",
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "повний сайт",
+    "message": "вебпошук EDGAR",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
-    "message": "напр., \"climate change\" або revenue recognition",
+    "message": "напр. \"climate change\" або revenue recognition",
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
@@ -28,7 +28,7 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "Після",
+    "message": "Від",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
@@ -48,7 +48,7 @@
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "Контактний email (рекомендовано SEC)",
+    "message": "Контактна ел. пошта (рекомендовано SEC)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,11 +56,11 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC просить автоматизовані інструменти ідентифікувати себе. Ваш email надсилається в заголовку User-Agent і зберігається лише в цьому браузері.",
+    "message": "SEC просить зазначати контакт для автоматизованих запитів. Ваша адреса ел. пошти передається в заголовку User-Agent і зберігається лише в цьому браузері.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "Знайдено звітів: $COUNT$",
+    "message": "Знайдено $COUNT$ звіт",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "індекс звіту",
+    "message": "файли звіту",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Дані: U.S. SEC EDGAR (публічні). Не пов’язано з SEC.",
+    "message": "Дані: SEC EDGAR США (публічні). Не пов’язано з SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "Помилка пошуку EDGAR: HTTP $STATUS$",
+    "message": "Помилка повнотекстового пошуку в EDGAR: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Повнотекстовий пошук SEC EDGAR — введіть фразу, напр. “revenue recognition” form:10-K",
+    "message": "Повнотекстовий пошук у SEC EDGAR — введіть запит, напр. “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "після $DATE$",
+    "message": "від $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {

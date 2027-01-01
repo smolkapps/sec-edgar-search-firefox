@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "ABD SEC EDGAR tam metin ve şirket bildirimlerini adres çubuğundan (\"edgar\" yazın) veya açılır pencereden arayın.",
+    "message": "ABD SEC EDGAR bildirimlerinde adres çubuğundan (\"edgar\") veya açılır pencereden kamuya açık SEC uç noktalarıyla tam metin arayın.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "tam site",
+    "message": "EDGAR web araması",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -44,7 +44,7 @@
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
-    "message": "EDGAR’da Aç ↗",
+    "message": "EDGAR’da aç ↗",
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
@@ -56,11 +56,11 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC, otomatik araçların kendilerini tanıtmasını ister. E-postanız User-Agent başlığında gönderilir ve yalnızca bu tarayıcıda saklanır.",
+    "message": "SEC, otomatik sorgu araçlarının iletişim bilgisi belirtmesini ister. E-posta adresiniz User-Agent başlığında gönderilir ve yalnızca bu tarayıcıda saklanır.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "$COUNT$ bildirim eşleşti",
+    "message": "$COUNT$ bildirim bulundu",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "$COUNT$ bildirim eşleşti",
+    "message": "$COUNT$ bildirim bulundu",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(ilk $LIMIT$ gösteriliyor)",
+    "message": "(ilk $LIMIT$ sonuç gösteriliyor)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -94,11 +94,11 @@
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Veri: ABD SEC EDGAR (kamuya açık). SEC ile bağlantılı değildir.",
+    "message": "Veri kaynağı: ABD SEC EDGAR (kamuya açık). SEC ile resmî bir bağı yoktur.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR tam metin araması başarısız: HTTP $STATUS$",
+    "message": "EDGAR tam metin araması başarısız oldu: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -112,7 +112,7 @@
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "SEC EDGAR’da Ara — $SUMMARY$",
+    "message": "SEC EDGAR’da ara — $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "$DATE$ sonrası",
+    "message": "$DATE$ ve sonrası",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "$DATE$ öncesi",
+    "message": "$DATE$ ve öncesi",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "$FORM$ formuna daralt — $QUERY$",
+    "message": "$FORM$ formuyla sınırla — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

@@ -1,9 +1,9 @@
 {
   "locale": "ru",
   "bcp47": "ru",
-  "policy_revision": "2026-12-25-public-edgar-v1",
-  "name": "Поиск SEC EDGAR",
-  "summary": "Полнотекстовый поиск по отчётам SEC США в базе EDGAR из адресной строки (введите «edgar») или всплывающего окна.",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
+  "name": "Поиск в SEC EDGAR",
+  "summary": "Полнотекстовый поиск по отчётности в SEC EDGAR США из адресной строки («edgar») или всплывающего окна через открытые сервисы SEC.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

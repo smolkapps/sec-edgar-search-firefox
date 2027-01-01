@@ -1,0 +1,16 @@
+{
+  "locale": "ur",
+  "bcp47": "ur",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
+  "name": "SEC EDGAR تلاش",
+  "summary": "ایڈریس بار (\"edgar\" لکھیں) یا پاپ اپ سے SEC کے عوامی اینڈ پوائنٹس پر امریکی SEC EDGAR میں مکمل متن اور کمپنی فائلنگز تلاش کریں۔",
+  "description_file": "description.txt",
+  "omnibox_keyword": "edgar",
+  "categories": {
+    "amo": [
+      "search-tools",
+      "bookmarks"
+    ],
+    "cws": "productivity/tools"
+  }
+}

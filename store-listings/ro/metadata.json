@@ -1,9 +1,9 @@
 {
   "locale": "ro",
   "bcp47": "ro",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "Căutare SEC EDGAR",
-  "summary": "Căutați integral în raportările U.S. SEC EDGAR din bara de adrese (tastați „edgar”) sau din fereastra pop-up fără cheie API.",
+  "summary": "Caută în textul integral al raportărilor publice SEC EDGAR (SUA) din bara de adrese (tastează „edgar”) sau din fereastra pop-up.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

@@ -1,18 +1,18 @@
 {
   "appName": {
-    "message": "SEC EDGAR-Suche",
+    "message": "SEC-EDGAR-Suche",
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Durchsuchen Sie US-SEC-EDGAR-Einreichungen im Volltext über die Adressleiste („edgar“) oder das Popup ohne API-Schlüssel.",
+    "message": "Durchsuche US-SEC-EDGAR-Einreichungen im Volltext per Adressleiste („edgar“) oder Popup über öffentliche SEC-Schnittstellen.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
-    "message": "SEC EDGAR-Suche",
+    "message": "SEC-EDGAR-Suche",
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "Vollversion",
+    "message": "EDGAR-Websuche",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "Nach dem",
+    "message": "Ab",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "Vor dem",
+    "message": "Bis",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -44,7 +44,7 @@
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
-    "message": "Auf EDGAR öffnen ↗",
+    "message": "In EDGAR öffnen ↗",
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
@@ -52,11 +52,11 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "name@beispiel.de",
+    "message": "name@example.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "Die SEC bittet automatisierte Abfragen um Identifikation. Ihre E-Mail wird im User-Agent-Header gesendet und nur lokal im Browser gespeichert.",
+    "message": "Die SEC bittet automatisierte Tools um eine Kennung. Deine E-Mail-Adresse wird im User-Agent-Header mitgesendet und nur lokal in diesem Browser gespeichert.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(erste $LIMIT$ angezeigt)",
+    "message": "(zeigt die ersten $LIMIT$)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,11 +90,11 @@
     }
   },
   "filingIndexLink": {
-    "message": "Einreichungsindex",
+    "message": "Dokumentenindex",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Daten: U.S. SEC EDGAR (öffentlich). Nicht mit der SEC verbunden.",
+    "message": "Daten: US-SEC EDGAR (öffentlich). Unabhängiges Tool, kein Angebot der SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
@@ -108,11 +108,11 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC-EDGAR-Volltextsuche — Suchbegriff eingeben, z. B. “revenue recognition” form:10-K",
+    "message": "SEC-EDGAR-Volltextsuche – Suchbegriff eingeben, z. B. \"revenue recognition\" form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
-    "message": "SEC EDGAR durchsuchen — $SUMMARY$",
+    "message": "SEC EDGAR durchsuchen – $SUMMARY$",
     "description": "Primary address-bar omnibox suggestion summarizing the parsed query and filters.",
     "placeholders": {
       "summary": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "nach $DATE$",
+    "message": "ab $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "vor $DATE$",
+    "message": "bis $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "Auf $FORM$ eingrenzen — $QUERY$",
+    "message": "Auf $FORM$ eingrenzen – $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

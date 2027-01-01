@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Maghanap ng buong teksto ng mga filing sa U.S. SEC EDGAR mula sa address bar (i-type ang \"edgar\") o popup nang walang API key.",
+    "message": "Maghanap ng filing at buong teksto sa U.S. SEC EDGAR sa address bar (i-type ang \"edgar\") o popup gamit ang pampublikong endpoint.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "Pagkatapos ng",
+    "message": "Mula",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "Bago ang",
+    "message": "Hanggang",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -56,7 +56,7 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "Hinihiling ng SEC sa mga automated tool na magpakilala. Ipinapadala ang email mo sa User-Agent header at sa browser na ito lang naka-save.",
+    "message": "Hinihiling ng SEC na magpakilala ang mga automated tool. Ipinapadala ang iyong email sa User-Agent header at sa browser na ito lang naka-save.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Maghanap sa buong teksto ng SEC EDGAR — mag-type ng parirala, hal. “revenue recognition” form:10-K",
+    "message": "Maghanap sa mga full-text filing ng SEC EDGAR — mag-type ng parirala, hal. “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "pagkatapos ng $DATE$",
+    "message": "mula $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "bago ang $DATE$",
+    "message": "hanggang $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {

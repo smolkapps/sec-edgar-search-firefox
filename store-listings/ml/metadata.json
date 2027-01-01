@@ -1,9 +1,9 @@
 {
   "locale": "ml",
   "bcp47": "ml",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "SEC EDGAR തിരയൽ",
-  "summary": "വിലാസ ബാറിൽ (\"edgar\") നിന്നോ പോപ്പ്അപ്പിൽ നിന്നോ യു.എസ്. SEC EDGAR ഫയലിംഗുകളിൽ പൂർണ്ണ-വാചക തിരയൽ നടത്തുക.",
+  "summary": "അഡ്രസ് ബാറോ (\"edgar\" നൽകുക) പോപ്പ്അപ്പോ വഴി പൊതു SEC എൻഡ്പോയിന്റുകളിൽ U.S. SEC EDGAR ഫുൾ-ടെക്സ്റ്റും കമ്പനി ഫയലിംഗുകളും തിരയുക.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

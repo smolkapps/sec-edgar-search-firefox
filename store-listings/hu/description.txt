@@ -1,15 +1,15 @@
-Keressen közvetlenül az Egyesült Államok Értékpapír- és Tőzsdefelügyeletének (SEC) teljes szövegű EDGAR-adatbázisában a böngésző címsorából vagy az eszköztár felugró ablakából. Nyilvános SEC-végpontokat használ fiók és API-kulcs nélkül.
+Keress közvetlenül az Egyesült Államok Értékpapír- és Tőzsdefelügyeletének (SEC) teljes szövegű EDGAR-adatbázisában a böngésző címsorából vagy az eszköztáron nyíló felugró ablakból. A lekérdezések nyilvános SEC EDGAR-végpontokon futnak, felhasználói fiók és API-kulcs nélkül.
 
-Főbb funkciók
-• Címsoros keresés: írja be az "edgar" szót, egy szóközt és a lekérdezést az EDGAR-találatok megnyitásához vagy azonnali űrlapszűréshez.
-• Felugró keresőablak: kulcsszavak és pontos kifejezések keresése, gyakori SEC-űrlapok (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) kijelölése és dátumtartomány megadása.
-• Címsorban használható operátorok:
-  - form:10-K / forms:10-K,8-K — szűkítés egy vagy több SEC-űrlapkódra
-  - cik:0000320193 — szűrés a kibocsátó CIK-azonosítója alapján
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — benyújtási dátumok szűrése YYYY-MM-DD formátumban
-  - "revenue recognition" — pontos kifejezés keresése a jelentés szövegében
-• SEC Fair Access megfelelés: opcionális kapcsolattartási e-mail-cím a User-Agent fejlécben, kizárólag helyben tárolva.
+Főbb lehetőségek
+• Kulcsszavas keresés a címsorból: írd be az "edgar" szót, utána egy szóközt és a keresőkifejezést a teljes szövegű EDGAR-találatok megnyitásához, vagy szűkítsd a találatokat egyetlen kattintással egy adott űrlaptípusra.
+• Felugró keresőablak az eszköztáron: keress kulcsszavakra vagy idézőjeles pontos kifejezésekre, szűrj a leggyakoribb SEC-űrlapokra (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G — beleértve a 2024 végétől használt SCHEDULE 13D/13G kódokat is —, 424B5, 20-F, 6-K), állíts be benyújtási dátumtartományt („Ettől” / „Eddig”), nyisd meg a Form 4 és 13F-HR beadványok formázott HTML-nézetét, a dokumentumjegyzéket vagy a teljes találati oldalt („Megnyitás az EDGAR-on ↗”). A felület automatikusan követi a rendszer világos és sötét témáját.
+• Címsorban használható keresési operátorok:
+  - form:10-K / forms:10-K,8-K — találatok szűkítése egy vagy több SEC-űrlapkódra (többtagú kódokra is, mint a DEF 14A vagy az SC 13D)
+  - cik:0000320193 — szűrés 10 jegyű vagy vezető nullák nélküli SEC Central Index Key (CIK) azonosítóra
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — benyújtási dátumok határolása ISO YYYY-MM-DD formátumban
+  - "revenue recognition" — pontos szókapcsolat keresése a beadvány szövegében
+• SEC-előírásoknak megfelelő User-Agent támogatás: a bővítmény automatikusan szabályos alapértelmezett User-Agent fejlécet küld; Firefoxban a „Kapcsolattartási e-mail-cím (a SEC által ajánlott)” mezőben opcionálisan saját e-mail-címet is megadhatsz, amelyet kizárólag helyben tárol a böngésződ.
 
-Megjegyzés a dokumentumok nyelvéről: a SEC EDGAR-beadványok eredeti (túlnyomórészt angol) nyelven vannak indexelve. Használjon angol pénzügyi és számviteli kifejezéseket a kereséshez.
+Megjegyzés a beadványok nyelvéről: a SEC EDGAR-adatbázis az eredetileg benyújtott (túlnyomórészt angol) szöveget indexeli. A teljes szövegű lekérdezésekhez használj angol pénzügyi vagy jogi kifejezéseket.
 
-Adatvédelem és jogi nyilatkozat: Kizárólag a sec.gov és efts.sec.gov kiszolgálókhoz csatlakozik, telemetria nélkül. Független bővítmény, nem áll kapcsolatban az amerikai SEC-kel.
+Adatvédelem és jogi nyilatkozat: A bővítmény kizárólag az efts.sec.gov kiszolgálóhoz kér hozzáférést (nem kér hozzáférést a böngészési előzményekhez vagy a megnyitott lapokhoz). Nem használ telemetriát, analitikát, és a sec.gov, illetve az efts.sec.gov címeken kívül semmilyen külső szerverhez nem csatlakozik. A Firefoxban opcionálisan megadott kapcsolattartási e-mail-cím a böngésző helyi tárhelyén marad, és a bővítmény kizárólag az efts.sec.gov felé küldi el a User-Agent fejlécben. Független eszköz; nem áll kapcsolatban az amerikai SEC-kel, és nem élvezi annak jóváhagyását.

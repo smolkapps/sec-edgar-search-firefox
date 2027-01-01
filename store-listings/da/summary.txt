@@ -1,1 +1,1 @@
-Søg i amerikanske SEC EDGAR-indberetninger i fuldtekst fra adresselinjen (skriv "edgar") eller popuppen uden API-nøgle.
+Fuldtekstsøgning i USA's SEC EDGAR-indberetninger fra adresselinjen (skriv "edgar") eller pop op-vinduet via SEC's offentlige API.

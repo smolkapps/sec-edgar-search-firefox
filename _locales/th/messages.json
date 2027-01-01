@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "ค้นหาเอกสารยื่นต่อ SEC สหรัฐฯ บน EDGAR แบบข้อความเต็มจากแถบที่อยู่ (พิมพ์ \"edgar\") หรือป๊อปอัปโดยไม่ต้องใช้คีย์ API",
+    "message": "ค้นหาเอกสารบริษัทใน SEC EDGAR สหรัฐฯ แบบเต็มข้อความจากแถบที่อยู่ (พิมพ์ \"edgar\") หรือป๊อปอัป ผ่านจุดเชื่อมต่อสาธารณะของ SEC",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "เว็บไซต์เต็ม",
+    "message": "หน้าเว็บ EDGAR",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -20,7 +20,7 @@
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "ค้นหาเอกสารยื่น SEC EDGAR",
+    "message": "ค้นหาเอกสารใน SEC EDGAR",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -44,11 +44,11 @@
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
-    "message": "เปิดบน EDGAR ↗",
+    "message": "เปิดใน EDGAR ↗",
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "อีเมลติดต่อ (แนะนำโดย SEC)",
+    "message": "อีเมลติดต่อ (ตามคำแนะนำของ SEC)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,11 +56,11 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC ขอให้เครื่องมืออัตโนมัติระบุตัวตน อีเมลของคุณจะส่งในส่วนหัว User-Agent และจัดเก็บไว้เฉพาะในเบราว์เซอร์นี้เท่านั้น",
+    "message": "SEC ขอให้เครื่องมืออัตโนมัติระบุข้อมูลติดต่อ ระบบจะส่งอีเมลของคุณในส่วนหัว User-Agent และบันทึกไว้ในเบราว์เซอร์นี้เท่านั้น",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "พบเอกสารที่ตรงกัน $COUNT$ รายการ",
+    "message": "พบเอกสาร $COUNT$ รายการ",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "พบเอกสารที่ตรงกัน $COUNT$ รายการ",
+    "message": "พบเอกสาร $COUNT$ รายการ",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "ดัชนีเอกสารยื่น",
+    "message": "ดัชนีเอกสาร",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "ข้อมูล: U.S. SEC EDGAR (สาธารณะ) ไม่มีความเกี่ยวข้องกับ SEC",
+    "message": "ข้อมูล: U.S. SEC EDGAR (ข้อมูลสาธารณะ) • ไม่มีความเกี่ยวข้องกับ SEC",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "การค้นหา EDGAR ล้มเหลว: HTTP $STATUS$",
+    "message": "ค้นหาแบบเต็มข้อความใน EDGAR ไม่สำเร็จ: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "ค้นหาข้อความเต็ม SEC EDGAR — พิมพ์วลี เช่น “revenue recognition” form:10-K",
+    "message": "ค้นหาเอกสาร SEC EDGAR แบบเต็มข้อความ — พิมพ์คำค้น เช่น “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "หลัง $DATE$",
+    "message": "ตั้งแต่ $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "ก่อน $DATE$",
+    "message": "ถึง $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {

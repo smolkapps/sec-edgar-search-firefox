@@ -1,15 +1,15 @@
-Przeszukuj pełnotekstową bazę raportów i zgłoszeń EDGAR amerykańskiej komisji SEC bezpośrednio z paska adresu lub okna rozszerzenia. Korzysta z publicznych punktów końcowych SEC — bez konta i bez klucza API.
+Przeszukuj pełnotekstową bazę raportów i zgłoszeń EDGAR amerykańskiej Komisji Papierów Wartościowych i Giełd (U.S. SEC) bezpośrednio z paska adresu przeglądarki lub okna rozszerzenia na pasku narzędzi. Zapytania trafiają bezpośrednio do publicznych interfejsów SEC EDGAR — bez zakładania konta i bez klucza API.
 
-Najważniejsze funkcje
-• Wyszukiwanie z paska adresu: wpisz „edgar”, spację i zapytanie, aby otworzyć wyniki w EDGAR lub szybko zawęzić je do wybranego formularza.
-• Okno wyszukiwania z filtrami: wpisz słowa kluczowe lub dokładne frazy, zaznacz formularze SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) i określ zakres dat.
-• Operatory zapytań w pasku adresu:
-  - form:10-K / forms:10-K,8-K — ograniczenie wyników do jednego lub kilku formularzy SEC
-  - cik:0000320193 — filtrowanie po numerze CIK emitenta
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — zakres dat złożenia raportu w formacie YYYY-MM-DD
-  - "revenue recognition" — wyszukiwanie dokładnego wyrażenia w treści dokumentu
-• Zgodność z polityką SEC Fair Access: opcjonalny adres e-mail w nagłówku User-Agent przechowywany wyłącznie lokalnie w przeglądarce.
+Najważniejsze możliwości
+• Wyszukiwanie z paska adresu: wpisz "edgar", spację i szukane hasło, aby od razu otworzyć pełnotekstowe wyniki EDGAR lub jednym kliknięciem zawęzić je do wybranego formularza (np. „Zawęź do 10-K”).
+• Okno rozszerzenia na pasku narzędzi: wpisz słowa kluczowe lub dokładne frazy w cudzysłowie, przełączaj filtry popularnych formularzy SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G wraz z wprowadzonymi po 2024 r. SCHEDULE 13D/13G, 424B5, 20-F, 6-K), ustaw zakres dat złożenia („Od” i „Do”), otwieraj czytelny widok HTML dla raportów Form 4 oraz 13F-HR albo przejdź do oficjalnej wyszukiwarki linkiem „Otwórz w EDGAR ↗”. Interfejs automatycznie dopasowuje się do jasnego i ciemnego motywu systemu.
+• Operatory wyszukiwania w pasku adresu:
+  - form:10-K / forms:10-K,8-K — zawężenie wyników do jednego lub kilku kodów formularzy SEC (także wieloczłonowych, jak DEF 14A czy SC 13D)
+  - cik:0000320193 — filtrowanie po identyfikatorze emitenta SEC Central Index Key (CIK), 10-cyfrowym lub bez zer wiodących
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — ograniczenie dat złożenia w formacie ISO YYYY-MM-DD
+  - "revenue recognition" — wyszukanie dokładnej frazy w treści dokumentu
+• Obsługa nagłówka User-Agent zgodna z zasadami SEC Fair Access: rozszerzenie automatycznie wysyła zgodny z wymogami domyślny nagłówek HTTP User-Agent; w przeglądarce Firefox w sekcji „E-mail kontaktowy (zalecany przez SEC)” możesz opcjonalnie podać własny adres e-mail zapisywany wyłącznie lokalnie w przeglądarce.
 
-Język dokumentów: raporty w systemie SEC EDGAR są indeksowane w języku oryginału (głównie po angielsku). Do zapytań pełnotekstowych używaj angielskich terminów finansowych.
+Uwaga dotycząca języka dokumentów: raporty i zgłoszenia w bazie SEC EDGAR są indeksowane w oryginalnym brzmieniu (głównie po angielsku). W zapytaniach pełnotekstowych używaj angielskich terminów finansowych i prawnych.
 
-Prywatność i zastrzeżenia: Połączenia odbywają się wyłącznie z domenami sec.gov i efts.sec.gov, bez telemetrii. Niezależne narzędzie niepowiązane z U.S. SEC.
+Prywatność i informacje prawne: rozszerzenie wymaga dostępu wyłącznie do hosta efts.sec.gov (bez uprawnień do historii przeglądania ani otwartych kart). Brak telemetrii, analityki i zewnętrznych serwerów innych niż sec.gov oraz efts.sec.gov. Opcjonalny adres e-mail kontaktowy (w Firefoxie) pozostaje w lokalnej pamięci przeglądarki i jest przesyłany wyłącznie do efts.sec.gov w nagłówku User-Agent. Niezależne narzędzie — niepowiązane z amerykańską komisją U.S. SEC ani przez nią rekomendowane.

@@ -1,9 +1,9 @@
 {
   "locale": "et",
   "bcp47": "et",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "SEC EDGARi otsing",
-  "summary": "Otsi USA SEC EDGARi aruandeid täistekstina aadressiribalt (sisesta \"edgar\") või hüpikaknast avalike SEC-liideste kaudu.",
+  "summary": "Otsi USA SEC EDGARist aruandeid ja täisteksti aadressiribalt (kirjuta \"edgar\") või hüpikaknast SEC-i avalike liideste kaudu.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

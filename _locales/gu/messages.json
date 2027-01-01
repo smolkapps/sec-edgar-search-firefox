@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "એડ્રેસ બાર (\"edgar\" લખો) અથવા પોપઅપમાંથી યુએસ SEC EDGAR ફાઇલિંગમાં પૂર્ણ-લખાણ શોધ કરો.",
+    "message": "એડ્રેસ બાર (\"edgar\" લખો) કે પોપઅપમાંથી જાહેર SEC એન્ડપોઇન્ટ્સ દ્વારા U.S. SEC EDGAR ફુલ-ટેક્સ્ટ અને કંપની ફાઇલિંગ શોધો.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,7 +12,7 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "સંપૂર્ણ સાઇટ",
+    "message": "EDGAR વેબસાઇટ",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
@@ -24,15 +24,15 @@
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
-    "message": "ફોર્મ પ્રકારો",
+    "message": "ફોર્મના પ્રકારો",
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "આ તારીખ પછી",
+    "message": "તારીખથી",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "આ તારીખ પહેલાં",
+    "message": "તારીખ સુધી",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -40,7 +40,7 @@
     "description": "Primary submit button label in the popup search form."
   },
   "searchingButton": {
-    "message": "શોધી રહ્યું છે…",
+    "message": "શોધ ચાલુ છે…",
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
@@ -48,7 +48,7 @@
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "સંપર્ક ઇમેઇલ (SEC દ્વારા ભલામણ કરેલ)",
+    "message": "સંપર્ક ઇમેઇલ (SEC દ્વારા ભલામણ કરાયેલ)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,7 +56,7 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC સ્વચાલિત સાધનોને ઓળખ આપવા જણાવે છે. તમારો ઇમેઇલ User-Agent હેડરમાં મોકલાય છે અને ફક્ત આ બ્રાઉઝરમાં જ સંગ્રહિત રહે છે.",
+    "message": "SEC સ્વચાલિત ટૂલ્સને પોતાની ઓળખ આપવા જણાવે છે. તમારો ઇમેઇલ માત્ર User-Agent હેડરમાં મોકલાય છે અને ફક્ત આ બ્રાઉઝરમાં જ સાચવેલો રહે છે.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "ફાઇલિંગ અનુક્રમણિકા",
+    "message": "ફાઇલિંગ ઇન્ડેક્સ",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "ડેટા: U.S. SEC EDGAR (જાહેર). SEC સાથે જોડાયેલ નથી.",
+    "message": "ડેટા: U.S. SEC EDGAR (જાહેર). SEC સાથે સંલગ્ન નથી.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR શોધ નિષ્ફળ: HTTP $STATUS$",
+    "message": "EDGAR ફુલ-ટેક્સ્ટ શોધ નિષ્ફળ રહી: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC EDGAR પૂર્ણ-લખાણ શોધ — શબ્દસમૂહ લખો, દા.ત. “revenue recognition” form:10-K",
+    "message": "SEC EDGAR ફુલ-ટેક્સ્ટ ફાઇલિંગ શોધો — શબ્દ કે શબ્દસમૂહ લખો, દા.ત. “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -126,7 +126,7 @@
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
-    "message": "ફોર્મ્સ: $FORMS$",
+    "message": "ફોર્મ: $FORMS$",
     "description": "Omnibox summary segment listing active SEC form filters.",
     "placeholders": {
       "forms": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "$DATE$ પછી",
+    "message": "$DATE$ થી",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "$DATE$ પહેલાં",
+    "message": "$DATE$ સુધી",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "$FORM$ પૂરતું મર્યાદિત કરો — $QUERY$",
+    "message": "ફક્ત $FORM$ માં શોધો — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

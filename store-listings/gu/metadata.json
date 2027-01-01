@@ -1,9 +1,9 @@
 {
   "locale": "gu",
   "bcp47": "gu",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "SEC EDGAR શોધ",
-  "summary": "એડ્રેસ બાર (\"edgar\" લખો) અથવા પોપઅપમાંથી યુએસ SEC EDGAR ફાઇલિંગમાં પૂર્ણ-લખાણ શોધ કરો.",
+  "summary": "એડ્રેસ બાર (\"edgar\" લખો) કે પોપઅપમાંથી જાહેર SEC એન્ડપોઇન્ટ્સ દ્વારા U.S. SEC EDGAR ફુલ-ટેક્સ્ટ અને કંપની ફાઇલિંગ શોધો.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

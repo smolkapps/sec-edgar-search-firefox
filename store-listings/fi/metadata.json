@@ -1,9 +1,9 @@
 {
   "locale": "fi",
   "bcp47": "fi",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "SEC EDGAR -haku",
-  "summary": "Hae Yhdysvaltain SEC EDGAR -ilmoituksia kokotekstihaulla osoiteriviltä (kirjoita \"edgar\") tai ponnahdusikkunasta.",
+  "summary": "Kokotekstihaku USA:n SEC EDGAR -ilmoituksiin osoiterivillä (kirjoita \"edgar\") tai ponnahdusikkunassa julkisista SEC-rajapinnoista.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

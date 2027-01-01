@@ -1,1 +1,1 @@
-Căutați integral în raportările U.S. SEC EDGAR din bara de adrese (tastați „edgar”) sau din fereastra pop-up fără cheie API.
+Caută în textul integral al raportărilor publice SEC EDGAR (SUA) din bara de adrese (tastează „edgar”) sau din fereastra pop-up.

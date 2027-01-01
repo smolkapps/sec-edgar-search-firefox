@@ -4,7 +4,7 @@
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "एड्रेस बार (\"edgar\" लिखें) या पॉपअप से अमेरिकी SEC EDGAR कंपनी फाइलिंग में पूर्ण-पाठ खोज करें।",
+    "message": "एड्रेस बार (\"edgar\" लिखें) या पॉपअप से सार्वजनिक SEC एंडपॉइंट्स द्वारा अमेरिकी SEC EDGAR फुल-टेक्स्ट व कंपनी फ़ाइलिंग खोजें।",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
@@ -12,27 +12,27 @@
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "पूरी साइट",
+    "message": "EDGAR वेब खोज",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
-    "message": "उदा. \"climate change\" या revenue recognition",
+    "message": "जैसे: \"climate change\" या revenue recognition",
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "SEC EDGAR फाइलिंग खोजें",
+    "message": "SEC EDGAR फ़ाइलिंग खोजें",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
-    "message": "फ़ॉर्म प्रकार",
+    "message": "फ़ॉर्म के प्रकार",
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "इसके बाद",
+    "message": "तारीख़ से",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "इससे पहले",
+    "message": "तारीख़ तक",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -40,7 +40,7 @@
     "description": "Primary submit button label in the popup search form."
   },
   "searchingButton": {
-    "message": "खोज जारी है…",
+    "message": "खोजा जा रहा है…",
     "description": "Submit button label shown while an EDGAR search request is in flight."
   },
   "openOnEdgar": {
@@ -48,7 +48,7 @@
     "description": "Link that opens the current query and filters on the official SEC EDGAR search web app."
   },
   "contactEmailSummary": {
-    "message": "संपर्क ईमेल (SEC द्वारा अनुशंसित)",
+    "message": "संपर्क ईमेल (SEC द्वारा सुझाया गया)",
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
@@ -56,11 +56,11 @@
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC स्वचालित टूल्स से पहचान देने का अनुरोध करता है। आपका ईमेल User-Agent हेडर में भेजा जाता है और केवल इसी ब्राउज़र में सुरक्षित रहता है।",
+    "message": "SEC स्वचालित टूल्स से अपनी पहचान बताने का अनुरोध करता है। आपका ईमेल सिर्फ़ User-Agent हेडर में भेजा जाता है और केवल इसी ब्राउज़र में सेव रहता है।",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "$COUNT$ फाइलिंग मिली",
+    "message": "$COUNT$ फ़ाइलिंग मिली",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "$COUNT$ फाइलिंग मिलीं",
+    "message": "$COUNT$ फ़ाइलिंग मिलीं",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "फाइलिंग इंडेक्स",
+    "message": "फ़ाइलिंग इंडेक्स",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "डेटा: U.S. SEC EDGAR (सार्वजनिक)। SEC से संबद्ध नहीं।",
+    "message": "डेटा: U.S. SEC EDGAR (सार्वजनिक)। SEC से संबद्ध नहीं है।",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "EDGAR खोज विफल: HTTP $STATUS$",
+    "message": "EDGAR फुल-टेक्स्ट खोज विफल रही: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "SEC EDGAR पूर्ण-पाठ खोज — वाक्यांश लिखें, उदा. “revenue recognition” form:10-K",
+    "message": "SEC EDGAR फुल-टेक्स्ट फ़ाइलिंग खोजें — शब्द या वाक्यांश लिखें, जैसे: “revenue recognition” form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -122,7 +122,7 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(सभी फाइलिंग)",
+    "message": "(सभी फ़ाइलिंग)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "$DATE$ के बाद",
+    "message": "$DATE$ से",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "$DATE$ से पहले",
+    "message": "$DATE$ तक",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -166,7 +166,7 @@
     }
   },
   "omniboxNarrowToForm": {
-    "message": "$FORM$ तक सीमित करें — $QUERY$",
+    "message": "सिर्फ़ $FORM$ में खोजें — $QUERY$",
     "description": "Omnibox dropdown suggestion offering a one-click filter for a specific SEC form code.",
     "placeholders": {
       "form": {

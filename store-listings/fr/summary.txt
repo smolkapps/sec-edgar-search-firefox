@@ -1,1 +1,1 @@
-Recherchez en texte intégral les dépôts SEC EDGAR depuis la barre d’adresse (tapez « edgar ») ou le menu contextuel.
+Recherchez en plein texte les dépôts publics SEC EDGAR américains via la barre d’adresse (« edgar ») ou la fenêtre de l’extension.

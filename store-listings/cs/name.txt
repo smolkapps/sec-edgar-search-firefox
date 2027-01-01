@@ -1,1 +1,1 @@
-Hledání SEC EDGAR
+Vyhledávání v SEC EDGAR

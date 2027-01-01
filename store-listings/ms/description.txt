@@ -1,15 +1,15 @@
-Cari pangkalan data pemfailan teks penuh EDGAR Suruhanjaya Sekuriti dan Bursa AS (SEC) terus dari bar alamat pelayar atau tetingkap timbul bar alat. Dibina atas titik akhir awam SEC tanpa akaun atau kunci API.
+Buat carian dalam pangkalan data pemfailan teks penuh EDGAR Suruhanjaya Sekuriti dan Bursa AS (SEC) terus dari bar alamat pelayar atau tetingkap timbul bar alat. Semua carian dijalankan terus melalui titik akhir awam SEC EDGAR tanpa akaun dan tanpa kunci API.
 
 Ciri utama
-• Carian kata kunci bar alamat: taip "edgar" diikuti ruang dan pertanyaan anda untuk membuka keputusan EDGAR atau menapis mengikut borang.
-• Tetingkap carian pantas: masukkan kata kunci atau frasa tepat, pilih cip borang SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) dan julat tarikh pemfailan.
-• Pengendali pertanyaan dalam bar alamat:
-  - form:10-K / forms:10-K,8-K — hadkan keputusan kepada satu atau lebih kod borang SEC
-  - cik:0000320193 — tapis mengikut nombor CIK syarikat
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — tetapkan julat tarikh pemfailan dalam format YYYY-MM-DD
-  - "revenue recognition" — padankan frasa tepat dalam teks laporan
-• Pematuhan akses saksama SEC: pilihan e-mel hubungan untuk pengepala User-Agent yang disimpan secara setempat sahaja.
+• Carian kata kunci di bar alamat: taip "edgar" diikuti jarak dan istilah carian anda untuk membuka keputusan teks penuh EDGAR atau memilih penapis borang dengan satu klik.
+• Carian tetingkap timbul bar alat: masukkan kata kunci atau frasa berpetik, pilih cip borang SEC yang lazim (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G termasuk SCHEDULE 13D/13G selepas 2024, 424B5, 20-F, 6-K), tapis mengikut julat tarikh pemfailan ("Dari tarikh" / "Hingga tarikh"), buka paparan HTML yang siap diformat untuk Form 4 dan 13F-HR, atau beralih ke carian web rasmi melalui "Buka di EDGAR ↗". Antara muka mengikut mod cerah dan gelap sistem secara automatik.
+• Operator carian terus dalam bar alamat:
+  - form:10-K / forms:10-K,8-K — hadkan keputusan kepada satu atau lebih kod borang SEC (termasuk borang berbilang perkataan seperti DEF 14A atau SC 13D)
+  - cik:0000320193 — tapis mengikut SEC Central Index Key (CIK) 10 digit atau tanpa sifar pendahulu
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — hadkan tarikh pemfailan menggunakan tarikh ISO YYYY-MM-DD
+  - "revenue recognition" — padankan frasa tepat dalam teks pemfailan
+• Sokongan User-Agent akses saksama SEC: menghantar pengepala HTTP User-Agent lalai yang patuh secara automatik; di Firefox, anda boleh memasukkan e-mel perhubungan pilihan di bawah "E-mel perhubungan (disyorkan oleh SEC)" yang disimpan secara setempat dalam pelayar anda sahaja.
 
-Nota bahasa dokumen: pemfailan SEC EDGAR diindeks dalam bahasa asal penyerahan (kebanyakannya bahasa Inggeris). Gunakan istilah kewangan bahasa Inggeris untuk carian teks penuh.
+Nota bahasa pemfailan: Pemfailan SEC EDGAR diindeks dalam teks asal yang diserahkan (kebanyakannya bahasa Inggeris). Gunakan istilah kewangan atau perundangan dalam bahasa Inggeris bagi carian teks penuh.
 
-Privasi & penafian: Hanya bersambung ke sec.gov dan efts.sec.gov tanpa penjejakan. Sambungan bebas yang tidak bergabung dengan U.S. SEC.
+Privasi & pendedahan: Hanya meminta kebenaran akses hos kepada efts.sec.gov (tiada kebenaran sejarah pelayaran atau tab). Tiada telemetri, analitik atau pelayan luaran selain sec.gov dan efts.sec.gov. Sebarang e-mel perhubungan pilihan (Firefox) kekal dalam storan setempat pelayar dan hanya dihantar ke efts.sec.gov dalam pengepala User-Agent. Alat bebas; tidak bergabung dengan atau disokong oleh SEC AS.

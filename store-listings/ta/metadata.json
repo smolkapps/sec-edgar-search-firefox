@@ -1,9 +1,9 @@
 {
   "locale": "ta",
   "bcp47": "ta",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "SEC EDGAR தேடல்",
-  "summary": "முகவரிப் பட்டை (\"edgar\") அல்லது பாப்-அப் வழியாக அமெரிக்க SEC EDGAR ஆவணங்களில் முழு-உரைத் தேடல் செய்யுங்கள்.",
+  "summary": "முகவரிப் பட்டை (\"edgar\" என உள்ளிடுக) அல்லது பாப்-அப் மூலம் பொது SEC முனைகளில் U.S. SEC EDGAR முழு-உரை, நிறுவன ஆவணங்களைத் தேடவும்.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

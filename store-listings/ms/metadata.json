@@ -1,9 +1,9 @@
 {
   "locale": "ms",
   "bcp47": "ms",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "Carian SEC EDGAR",
-  "summary": "Cari teks penuh pemfailan syarikat U.S. SEC EDGAR dari bar alamat (taip \"edgar\") atau tetingkap timbul tanpa kunci API.",
+  "summary": "Cari teks penuh dan pemfailan syarikat SEC EDGAR AS dari bar alamat (taip \"edgar\") atau tetingkap timbul melalui titik akhir awam.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

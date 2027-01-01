@@ -1,26 +1,26 @@
 {
   "appName": {
-    "message": "Поиск SEC EDGAR",
+    "message": "Поиск в SEC EDGAR",
     "description": "Extension name shown in browser add-on manager, store listing, and popup header (max 45 characters)."
   },
   "appDesc": {
-    "message": "Полнотекстовый поиск по отчётам SEC США в базе EDGAR из адресной строки (введите «edgar») или всплывающего окна.",
+    "message": "Полнотекстовый поиск по отчётности в SEC EDGAR США из адресной строки («edgar») или всплывающего окна через открытые сервисы SEC.",
     "description": "Extension short description in manifest.json and store summary (max 132 characters)."
   },
   "actionTitle": {
-    "message": "Поиск SEC EDGAR",
+    "message": "Поиск в SEC EDGAR",
     "description": "Tooltip shown when hovering over the browser toolbar button."
   },
   "fullSiteLink": {
-    "message": "полный сайт",
+    "message": "Сайт EDGAR",
     "description": "Compact header link opening the official SEC EDGAR full-text search web page."
   },
   "queryPlaceholder": {
-    "message": "напр., \"climate change\" или revenue recognition",
+    "message": "Напр. \"climate change\" или revenue recognition",
     "description": "Placeholder text inside the main full-text search input box in the popup."
   },
   "queryAriaLabel": {
-    "message": "Поиск по отчётам SEC EDGAR",
+    "message": "Поиск по документам в SEC EDGAR",
     "description": "Accessible aria-label for the main search query input."
   },
   "formTypesGroupLabel": {
@@ -28,11 +28,11 @@
     "description": "Accessible aria-label for the SEC form-type filter chip group (10-K, 10-Q, 8-K, etc.)."
   },
   "dateAfterLabel": {
-    "message": "После",
+    "message": "С даты",
     "description": "Label for the filing start-date filter input (inclusive lower date bound)."
   },
   "dateBeforeLabel": {
-    "message": "До",
+    "message": "По дату",
     "description": "Label for the filing end-date filter input (inclusive upper date bound)."
   },
   "searchButton": {
@@ -52,15 +52,15 @@
     "description": "Summary heading for the collapsible SEC User-Agent contact email disclosure."
   },
   "contactEmailPlaceholder": {
-    "message": "you@example.com",
+    "message": "name@example.com",
     "description": "Placeholder example address for the optional SEC User-Agent contact email field."
   },
   "contactEmailHint": {
-    "message": "SEC просит автоматизированные клиенты указывать контакт для связи. Email передаётся в заголовке User-Agent и хранится только в этом браузере.",
+    "message": "По правилам SEC автоматические запросы должны содержать контакт отправителя. Ваш email передаётся только в заголовке User-Agent и хранится локально в этом браузере.",
     "description": "Help text explaining why the SEC requests a contact email in the User-Agent header and that it stays local."
   },
   "resultsMatchedOne": {
-    "message": "Найдено отчётов: $COUNT$",
+    "message": "Найден $COUNT$ документ",
     "description": "Result count summary when exactly 1 SEC filing matches the query.",
     "placeholders": {
       "count": {
@@ -70,7 +70,7 @@
     }
   },
   "resultsMatchedOther": {
-    "message": "Найдено отчётов: $COUNT$",
+    "message": "Найдено документов: $COUNT$",
     "description": "Result count summary when 0 or 2+ SEC filings match the query.",
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
     }
   },
   "resultsShowingFirst": {
-    "message": "(показаны первые $LIMIT$)",
+    "message": "(показано первых результатов: $LIMIT$)",
     "description": "Appended parenthetical when total matched filings exceed the first page of inline hits.",
     "placeholders": {
       "limit": {
@@ -90,15 +90,15 @@
     }
   },
   "filingIndexLink": {
-    "message": "индекс отчёта",
+    "message": "карточка подачи",
     "description": "Link on each search result card opening the SEC Archives index page for that filing."
   },
   "footerDisclaimer": {
-    "message": "Данные: U.S. SEC EDGAR (публичные). Не связано с SEC.",
+    "message": "Данные: открытая база SEC EDGAR (США). Расширение не связано с SEC.",
     "description": "Footer disclosure stating public-domain SEC EDGAR data source and non-affiliation."
   },
   "searchFailedHttp": {
-    "message": "Ошибка поиска EDGAR: HTTP $STATUS$",
+    "message": "Ошибка полнотекстового поиска в EDGAR: HTTP $STATUS$",
     "description": "Error banner displayed when the SEC EDGAR search endpoint returns a non-OK HTTP status.",
     "placeholders": {
       "status": {
@@ -108,7 +108,7 @@
     }
   },
   "omniboxIdleHint": {
-    "message": "Полнотекстовый поиск SEC EDGAR — введите запрос, напр. “revenue recognition” form:10-K",
+    "message": "Полнотекстовый поиск в SEC EDGAR — введите запрос, напр. \"revenue recognition\" form:10-K",
     "description": "Initial address-bar omnibox helper prompt shown right after typing the keyword 'edgar '."
   },
   "omniboxDefaultSuggestion": {
@@ -122,7 +122,7 @@
     }
   },
   "omniboxAllFilings": {
-    "message": "(все отчёты)",
+    "message": "(все документы)",
     "description": "Omnibox summary token shown when the user enters only filter operators without free-text keywords."
   },
   "omniboxFormsFilter": {
@@ -146,7 +146,7 @@
     }
   },
   "omniboxAfterDate": {
-    "message": "после $DATE$",
+    "message": "с $DATE$",
     "description": "Omnibox summary segment indicating the start-date lower bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {
@@ -156,7 +156,7 @@
     }
   },
   "omniboxBeforeDate": {
-    "message": "до $DATE$",
+    "message": "по $DATE$",
     "description": "Omnibox summary segment indicating the end-date upper bound (YYYY-MM-DD).",
     "placeholders": {
       "date": {

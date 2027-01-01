@@ -1,9 +1,9 @@
 {
   "locale": "hr",
   "bcp47": "hr",
-  "policy_revision": "2026-12-25-public-edgar-v1",
-  "name": "SEC EDGAR pretraga",
-  "summary": "Pretražujte cjeloviti tekst podnesaka U.S. SEC EDGAR iz adresne trake (upišite \"edgar\") ili skočnog prozora bez API ključa.",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
+  "name": "Pretraživanje SEC EDGAR-a",
+  "summary": "Pretražujte puni tekst podnesaka tvrtki u SEC EDGAR-u iz adresne trake (upišite \"edgar\") ili skočnog prozora putem javnih sučelja.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {

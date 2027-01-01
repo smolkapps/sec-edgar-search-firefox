@@ -1,15 +1,15 @@
-Pesquise em texto completo os arquivamentos regulatórios do sistema EDGAR da SEC dos EUA diretamente pela barra de endereços ou pelo popup da barra de ferramentas. Usa apenas endpoints públicos da SEC, sem cadastro e sem chave de API.
+Pesquise em texto completo na base de documentos regulatórios EDGAR da Securities and Exchange Commission (SEC) dos Estados Unidos diretamente pela barra de endereços do navegador ou pelo popup na barra de ferramentas. Todas as consultas usam diretamente os endpoints públicos do SEC EDGAR, sem criar conta e sem chave de API.
 
-Recursos principais
-• Busca na barra de endereços: digite "edgar", espaço e sua consulta para abrir os resultados no EDGAR ou restringir rapidamente a um formulário.
-• Popup de pesquisa: combine termos livres ou frases entre aspas com filtros rápidos de formulário (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G, 20-F, 6-K) e intervalo de datas.
-• Operadores de consulta na barra de endereços:
-  - form:10-K / forms:10-K,8-K — restringir a um ou mais códigos de formulário SEC
-  - cik:0000320193 — filtrar pelo código CIK da companhia
-  - after:YYYY-MM-DD / before:YYYY-MM-DD — definir limites de data no formato YYYY-MM-DD
-  - "revenue recognition" — buscar correspondência exata de frase nos documentos
-• Identificação User-Agent solicitada pela SEC: campo opcional de e-mail de contato armazenado somente localmente no navegador.
+Principais recursos
+• Busca rápida na barra de endereços: digite "edgar", um espaço e sua consulta para abrir os resultados em texto completo no EDGAR ou filtrar por tipo de formulário com um clique.
+• Pesquisa no popup da barra de ferramentas: digite palavras-chave ou expressões exatas entre aspas, ative filtros rápidos dos principais formulários da SEC (10-K, 10-Q, 8-K, S-1, DEF 14A, 13F-HR, Form 4, SC 13D/13G — incluindo os novos SCHEDULE 13D/13G adotados a partir do fim de 2024 —, 424B5, 20-F e 6-K), defina o período de envio ("A partir de" e "Até") e clique em "Pesquisar". Você pode abrir o documento diretamente (com visualização HTML formatada para Form 4 e 13F-HR), consultar o "índice do registro" ou usar "Abrir no EDGAR ↗", com suporte automático ao tema claro ou escuro do sistema.
+• Operadores de busca na barra de endereços:
+  - form:10-K / forms:10-K,8-K — restringe os resultados a um ou mais códigos de formulário da SEC (inclusive códigos compostos com espaço, como DEF 14A ou SC 13D)
+  - cik:0000320193 — filtra pelo identificador SEC Central Index Key (CIK), com 10 dígitos ou sem zeros à esquerda
+  - after:YYYY-MM-DD / before:YYYY-MM-DD — delimita as datas de envio no formato ISO YYYY-MM-DD
+  - "revenue recognition" — busca a expressão exata no texto dos documentos
+• Cabeçalho User-Agent conforme a política de acesso justo da SEC: envia automaticamente um cabeçalho HTTP User-Agent compatível por padrão; no Firefox, você pode informar opcionalmente seu próprio endereço em "E-mail de contato (recomendado pela SEC)", que fica salvo apenas neste navegador.
 
-Idioma dos documentos: os arquivamentos do SEC EDGAR são indexados no idioma original enviado à SEC (majoritariamente inglês). Pesquise termos contábeis e financeiros em inglês.
+Observação sobre o idioma dos documentos: os documentos do SEC EDGAR são indexados no texto original enviado à SEC (predominantemente em inglês). Para obter resultados completos, pesquise usando termos financeiros, contábeis ou jurídicos em inglês.
 
-Privacidade e aviso: Conecta-se exclusivamente a sec.gov e efts.sec.gov, sem telemetria. Ferramenta independente, sem afiliação ou endosso da U.S. SEC.
+Privacidade e transparência: solicita acesso de rede apenas ao host efts.sec.gov (sem permissão para acessar histórico de navegação nem guias abertas). Não há telemetria, coleta de métricas de uso nem conexão com servidores externos além de sec.gov e efts.sec.gov. O e-mail de contato opcional (no Firefox) permanece no armazenamento local do navegador e é enviado exclusivamente a efts.sec.gov no cabeçalho HTTP User-Agent. Ferramenta independente, sem vínculo nem endosso da SEC dos Estados Unidos.

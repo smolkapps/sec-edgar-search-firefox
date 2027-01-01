@@ -1,9 +1,9 @@
 {
   "locale": "fr",
   "bcp47": "fr",
-  "policy_revision": "2026-12-25-public-edgar-v1",
+  "policy_revision": "2027-01-01-public-edgar-v1.1.1",
   "name": "Recherche SEC EDGAR",
-  "summary": "Recherchez en texte intégral les dépôts SEC EDGAR depuis la barre d’adresse (tapez « edgar ») ou le menu contextuel.",
+  "summary": "Recherchez en plein texte les dépôts publics SEC EDGAR américains via la barre d’adresse (« edgar ») ou la fenêtre de l’extension.",
   "description_file": "description.txt",
   "omnibox_keyword": "edgar",
   "categories": {
